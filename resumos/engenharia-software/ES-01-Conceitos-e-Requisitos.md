@@ -204,3 +204,16 @@ Concepção ──► Levantamento ──► Elaboração ──► Negociação
    1. **Caderno FAPEC `A–E` (10q):** [[Dia-11-30.11-Eng-Software-Requisitos|📝 Dia-11-30.11-Eng-Software-Requisitos]] *(prioridade máxima)*
    2. **Baterias `A–E` extras no PDF:** `1.9 FCC` (`págs. 222–226`), `1.10 FGV` (`págs. 227–251`), `1.11 FUNDATEC` (`págs. 252–266`) e `1.14 VUNESP` (`págs. 294–307`) — pulando questões já vistas no caderno.
    3. **Bateria `1.7 CEBRASPE` (`págs. 173–216`):** resolver 10–15 itens em modo *Flashcard de Velocidade* (caçando troca de *RF×RNF*, *Produto×Externo* e *Validação×Verificação*).
+
+---
+
+## 📊 Resultado da Prática de Questões (`30/11/2026`)
+
+- **Pontuação:** **`10/10` (`100,0%`)** no caderno [[Dia-11-30.11-Eng-Software-Requisitos|📝 Dia-11-30.11-Eng-Software-Requisitos]].
+- **Cobertura consolidada:** RF × RNF, Origem dos RNF (Produto/Organizacionais/Externos), Métricas de Confiabilidade, Estudo de Viabilidade, Tarefas da Eng. de Requisitos, Entrevistas, Etnografia, Prototipação (ciclo de vida), Verificação de Completeza e Matriz de Rastreabilidade.
+
+### 📌 Pontos para Próximas Revisões (`R1 +7d` em `07/12`)
+Para fechar a meta recomendada de **25–40 questões** por tópico `TIER S`, atacar na `R1` os subtópicos de decoreba **ainda não testados** nesta primeira bateria de 10q:
+1. **Hierarquia Ágil & QFD:** Épico × *Feature* × História (`3 C's`) e Qualidade (*Normais × Esperados × Fascinantes*).
+2. **Outras Técnicas de Elicitação/Reunião:** *JAD*, *Workshop*, *Grupo Focal*, *Análise de Protocolos* × *Apprenticing* × *VORD* × *Card Sorting* e formatos de entrevista (*Pirâmide / Funil / Diamante*).
+3. **Revisão Técnica & Rastreabilidade:** *Inspeção* (5 etapas) × *Walkthrough* (2 etapas); Rastreabilidade *Horizontal × Vertical* e *Forward × Backward*.

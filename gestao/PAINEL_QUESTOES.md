@@ -1,6 +1,6 @@
 # 📊 Painel Consolidado de Questões & Desempenho — Concurso UFMS (FAPEC)
 
-> **Última atualização:** `28/11/2026` • **Fonte:** varredura automática dos resumos em `resumos/` e do [CRONOGRAMA_ESTUDOS.md](CRONOGRAMA_ESTUDOS.md).
+> **Última atualização:** `30/11/2026` • **Fonte:** varredura automática dos resumos em `resumos/` e do [CRONOGRAMA_ESTUDOS.md](CRONOGRAMA_ESTUDOS.md).
 > *(Nota: amostras pequenas como 5–6 questões servem como termômetro inicial; o ideal é acumular 25–40 questões por tópico.)*
 
 ---
@@ -19,7 +19,8 @@
 | **Compreensão e Interpretação de Textos** | Língua Portuguesa | `5` | `5` | **100,0%** | [📄 Abrir](../resumos/lingua-portuguesa/LP-17-Interpretacao-Textos.md) |
 | **Coesão e Coerência Textual** | Língua Portuguesa | `4` | `5` | **80,0%** | [📄 Abrir](../resumos/lingua-portuguesa/LP-15-Coesao-e-Coerencia.md) |
 | **Lei nº 8.112/1990 (Regime Jurídico Único — RJU)** | Legislação | `4` | `10` | **40,0%** | [📄 Abrir](../resumos/legislacao/L8112-01-Regime-Juridico-Unico.md) |
-| **TOTAL (com placar registrado)** | **9 conteúdos** | **`77`** | **`108`** | **71,3%** | — |
+| **Conceitos e Engenharia de Requisitos (`ES-01`)** | Eng. de Software | `10` | `10` | **100,0%** | [📄 Abrir](../resumos/engenharia-software/ES-01-Conceitos-e-Requisitos.md) |
+| **TOTAL (com placar registrado)** | **10 conteúdos** | **`87`** | **`118`** | **73,7%** | — |
 
 ---
 
@@ -37,3 +38,4 @@
 | `25/11` | **Adm. Pública — CF Art. 37–41 (`DC-01`)** | `7/10` *(70,0%)* | 🟡 **Boa base normativa (`Q01, Q04–Q06, Q08–Q10`):** revisar Contrato de Gestão (`Art. 37 §8º`), responsabilidade objetiva do Estado por **atos lícitos** (`Q03`) e vedação ao efeito-repique/vinculação (`Art. 37 XIII e XIV` — `Q07`). |
 | `27/11` | **Lei nº 8.112/1990 — RJU (`L8112-01`)** | `4/10` *(40,0%)* | 🔴 **Prioridade máxima (reforço imediato):** trocar *demissão* por *exoneração* no EProb (`Q02`), distinguir *remoção × redistribuição* e *afastamento preventivo × suspensão* (`Q04`), cessação imediata de insalubridade (`Q07`), prazos do `Art. 97` (`1d` sangue, `Q08`), `procura-valer` (`5a`) × `Le-A-P-Im-Co` (`Q09`) e `Art. 144/148` (`Q10`). |
 | `28/11` | **Revisão `R1 (+7d)`: IN 94/2022 + DC-01** | `15/20` *(75,0%)* | 🟢 **`LTI-01` (`8/10` = `80%`) sólida** (ajustar Registro de Oportunidade → *Competitividade* e Fiscal Técnico × Requisitante). 🟡 **`DC-01` (`7/10` = `70%`) estável**, mas **reincidência em Responsabilidade Civil Objetiva (`Art. 37, §6º` — `Q08`)**, além de LC do ente no RPPS (`Q06`) e paridade do Executivo (`Art. 37, XII` — `Q14`). |
+| `30/11` | **Eng. Software — Conceitos e Requisitos (`ES-01`)** | `10/10` *(100,0%)* | 🟢 **Gabarito na estreia (`10/10`)!** Amostra inicial de `10q` fechada; na `R1 (+7d — 07/12)`, cobrir subtópicos ainda não testados (*3 C's, QFD, JAD/VORD/Card Sorting, Inspeção×Walkthrough, Rastreabilidade Horizontal×Vertical*). |

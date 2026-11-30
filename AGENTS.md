@@ -68,6 +68,9 @@
 > **Ordem de Execução Diária (Prioridade do Candidato):**
 > - **Bloco 1 (Prioridade 1 — Conteúdo Novo):** Começar pelo **assunto novo do dia** (Resumo de Ramp-Up + estudo teórico direcionado) para não travar o avanço do edital quando houver revisões pendentes.
 > - **Bloco 2 (Prática + Revisões):** Resolver os **exercícios das revisões vencidas/pendentes** (respeitando o teto de `45–60 min` e a regra de corte por notas `< 70%` em [gestao/PLANO_REVISAO.md](gestao/PLANO_REVISAO.md)) **+ o caderno de questões do assunto novo** estudado no Bloco 1.
+> - **Regra de Volume (`10q` no Dia 0 × Ciclo `7/15/30`):**
+>   - **Se nota no Dia 0 `≥ 80%`:** `10 questões` são suficientes como linha de base, pois o ciclo completo (**Dia 0 `10q` + `R1` `5–10q` + `R2` `10q` + `R3` `10–15q`**) acumula **~35 a 45 questões inéditas** por tópico com retenção espaçada (cobrindo nas revisões os subtópicos não testados no Dia 0).
+>   - **Se nota `< 70%` ou decoreba pura (`L8112`, `L9784`, `RLM-03`, `PMBOK 6`):** `10q` são apenas termômetro inicial — exigir reforço adicional (`+10–15q`) antes de considerar a base fechada.
 
 1. **Identificar a Aula & Dia Real:** Conferir em [gestao/CRONOGRAMA_ESTUDOS.md](gestao/CRONOGRAMA_ESTUDOS.md) a aula solicitada/pendente e verificar em [gestao/DIARIO_ESTUDOS.md](gestao/DIARIO_ESTUDOS.md) e [gestao/CONTROLE_HORAS.md](gestao/CONTROLE_HORAS.md) qual é o `Dia-XX` real de hoje.
 2. **Bloco 1 — Gerar Resumo de Ramp-Up:** Seguir integralmente [.agent/skills/skill-resumo.md](.agent/skills/skill-resumo.md) (inspecionar o PDF real com `pdftotext`/`pdfinfo`, checar divergência Edital × PDF, tabelas Pareto 80/20, Raio-X FAPEC, questões-modelo e roteiro no PDF), salvar em `resumos/<disciplina>/<SIGLA>-<NN>-<Tema>.md` com `Navegação Rápida` (`[[wikilinks]]`) e adicionar o link no `gestao/CRONOGRAMA_ESTUDOS.md` (sem marcar `[x]`). *(O Quartz gera a árvore de navegação automaticamente no deploy.)*
