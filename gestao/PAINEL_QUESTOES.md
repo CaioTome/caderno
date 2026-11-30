@@ -12,15 +12,16 @@
 | **IN SGD/ME nº 94/2022** *(Dia 01 + R1 28/11)* | Legislação de TI | `26` | `32` | **81,3%** | [📄 Abrir](../resumos/legislacao-ti/LTI-01-IN-94-2022.md) |
 | **MPS.BR — MR-MPS-SW (Nível F + E/D/C)** *(2 sessões)* | Governança de TI | `11` | `15` | **73,3%** | [📄 Abrir](../resumos/governanca-ti/GTI-04-MPS-BR.md) |
 | **PMBOK 6ª Edição (Escopo, Cronograma, Riscos, PMO)** | Governança de TI | `3` | `5` | **60,0%** | [📄 Abrir](../resumos/governanca-ti/GTI-01-PMBOK-6.md) |
-| **Equivalências Lógicas** | Raciocínio Lógico | `3` | `6` | **50,0%** | [📄 Abrir](../resumos/raciocinio-logico/RLM-03-Equivalencias-Logicas.md) |
+| **Equivalências Lógicas** *(2 sessões)* | Raciocínio Lógico | `8` | `11` | **72,7%** | [📄 Abrir](../resumos/raciocinio-logico/RLM-03-Equivalencias-Logicas.md) |
 | **Adm. Pública (Art. 37 a 41 CF/88)** *(2 sessões)* | Direito Const. | `14` | `20` | **70,0%** | [📄 Abrir](../resumos/legislacao/DC-01-Adm-Publica.md) |
 | **Estruturas Lógicas I** | Raciocínio Lógico | `—` | `—` | *Sem registro* | [📄 Abrir](../resumos/raciocinio-logico/RLM-01-Estruturas-Logicas-I.md) |
 | **Estruturas Lógicas II** | Raciocínio Lógico | `7` | `10` | **70,0%** | [📄 Abrir](../resumos/raciocinio-logico/RLM-02-Estruturas-Logicas-II.md) |
-| **Compreensão e Interpretação de Textos** | Língua Portuguesa | `5` | `5` | **100,0%** | [📄 Abrir](../resumos/lingua-portuguesa/LP-17-Interpretacao-Textos.md) |
+| **Compreensão e Interpretação de Textos** *(2 sessões)* | Língua Portuguesa | `10` | `10` | **100,0%** | [📄 Abrir](../resumos/lingua-portuguesa/LP-17-Interpretacao-Textos.md) |
 | **Coesão e Coerência Textual** | Língua Portuguesa | `4` | `5` | **80,0%** | [📄 Abrir](../resumos/lingua-portuguesa/LP-15-Coesao-e-Coerencia.md) |
-| **Lei nº 8.112/1990 (Regime Jurídico Único — RJU)** | Legislação | `4` | `10` | **40,0%** | [📄 Abrir](../resumos/legislacao/L8112-01-Regime-Juridico-Unico.md) |
+| **Classes de Palavras (`LP-03`)** | Língua Portuguesa | `4` | `5` | **80,0%** | [📄 Abrir](../resumos/lingua-portuguesa/LP-03-Classes-de-Palavras.md) |
+| **Lei nº 8.112/1990 (Regime Jurídico Único — RJU)** *(2 sessões)* | Legislação | `8` | `15` | **53,3%** | [📄 Abrir](../resumos/legislacao/L8112-01-Regime-Juridico-Unico.md) |
 | **Conceitos e Engenharia de Requisitos (`ES-01`)** | Eng. de Software | `10` | `10` | **100,0%** | [📄 Abrir](../resumos/engenharia-software/ES-01-Conceitos-e-Requisitos.md) |
-| **TOTAL (com placar registrado)** | **10 conteúdos** | **`87`** | **`118`** | **73,7%** | — |
+| **TOTAL (com placar registrado)** | **11 conteúdos** | **`105`** | **`138`** | **76,1%** | — |
 
 ---
 
@@ -39,3 +40,5 @@
 | `27/11` | **Lei nº 8.112/1990 — RJU (`L8112-01`)** | `4/10` *(40,0%)* | 🔴 **Prioridade máxima (reforço imediato):** trocar *demissão* por *exoneração* no EProb (`Q02`), distinguir *remoção × redistribuição* e *afastamento preventivo × suspensão* (`Q04`), cessação imediata de insalubridade (`Q07`), prazos do `Art. 97` (`1d` sangue, `Q08`), `procura-valer` (`5a`) × `Le-A-P-Im-Co` (`Q09`) e `Art. 144/148` (`Q10`). |
 | `28/11` | **Revisão `R1 (+7d)`: IN 94/2022 + DC-01** | `15/20` *(75,0%)* | 🟢 **`LTI-01` (`8/10` = `80%`) sólida** (ajustar Registro de Oportunidade → *Competitividade* e Fiscal Técnico × Requisitante). 🟡 **`DC-01` (`7/10` = `70%`) estável**, mas **reincidência em Responsabilidade Civil Objetiva (`Art. 37, §6º` — `Q08`)**, além de LC do ente no RPPS (`Q06`) e paridade do Executivo (`Art. 37, XII` — `Q14`). |
 | `30/11` | **Eng. Software — Conceitos e Requisitos (`ES-01`)** | `10/10` *(100,0%)* | 🟢 **Gabarito na estreia (`10/10`)!** Amostra inicial de `10q` fechada; na `R1 (+7d — 07/12)`, cobrir subtópicos ainda não testados (*3 C's, QFD, JAD/VORD/Card Sorting, Inspeção×Walkthrough, Rastreabilidade Horizontal×Vertical*). |
+| `30/11` | **Reforço Cirúrgico: `L8112-01` + `RLM-03`** | `9/10` *(90,0%)* | 🟢 **`RLM-03` recuperada (`5/5` = `100%`, acumulado `72,7%`)!** 🟡 **`L8112-01` subiu para `53,3%` (`4/5` hoje)** — erro único em `Q09` (`Art. 76, p.ú.`: *"considerada no"* × *"acrescida do"*); manter `R1` em `04/12` p/ passar de `70%`. |
+| `30/11` | **Classes de Palavras + Interpretação (`LP-03` + `LP-17`)** | `9/10` *(90,0%)* | 🟢 **`LP-17` segue `100%` (`10/10`) e `LP-03` fechou com `4/5` (`80,0%`)!** Único erro em `Q03` (*inversão Substantivo + Adjetivo com mudança de classe e sentido*: *barbeiro turco* × *turco barbeiro*). |

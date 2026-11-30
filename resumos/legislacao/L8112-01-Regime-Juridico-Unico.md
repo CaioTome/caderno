@@ -328,3 +328,9 @@
 6. **Q10 — Denúncia identificada (`Art. 144`) & PAD × Sindicância (`Arts. 145 e 148`):** Denúncias exigem **identificação, endereço, forma escrita e confirmação de autenticidade** (`Art. 144`). A definição *"apurar responsabilidade de servidor por infração praticada no exercício de suas atribuições..."* pertence ao **PAD** (`Art. 148`), não à sindicância.
 - **Meta de Reforço:** Resolver **20 a 25 questões extras** das págs. `164–224` do PDF antes de iniciar a Lei nº 9.784/99 (`Aula 02`).
 
+### 🔄 Reforço Cirúrgico (`30/11/2026` — Dia 11 Real)
+- **Caderno:** [[Dia-11-30.11-Rev-L8112-e-RLM03|📝 Dia-11-30.11-Rev-L8112-e-RLM03]] *(5 ímpares de Lei 8.112/90)*
+- **Placar da Sessão:** **`4/5` (`80,0%`)** — acertos: Q01, Q03 *(repetida de Dia-07 Q05)*, Q05, Q07; erro: **Q09**.
+- **Acumulado Atualizado:** **`8/15` (`53,3%`)** *(subiu de `40,0%` para `53,3%`)*.
+- **Ponto de Atenção (`Q09` — Art. 76, parágrafo único):** O texto literal da lei diz que a vantagem de função/cargo em comissão *"será **considerada no** cálculo do adicional de férias"*, e não *"acrescida do cálculo do adicional"* (pegadinha de literalidade em IV). Em `Art. 75`, lembrar sempre do horário noturno: **`22h` às `5h`** com **`+25%`** (não `6h` nem `50%`).
+

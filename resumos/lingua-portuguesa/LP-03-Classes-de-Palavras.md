@@ -103,3 +103,13 @@
 2. **Mapa Mental:** [3.1 Mapa Mental — Classes de Palavras.pdf](file:///home/caio/Documentos/github/00.caderno/materias/L%C3%ADngua%20Portuguesa%20para%20UFMS/Classes%20de%20palavras_%20identifica%C3%A7%C3%A3o%2C%20classifica%C3%A7%C3%A3o%2C%20flex%C3%A3o%20e%20emprego/3.1%20Considera%C3%A7%C3%B5es%20Iniciais%20-%20Mapa%20Mental%20-%20L%C3%ADngua%20Portuguesa%20%28Portugu%C3%AAs%29%20-%20Felipe%20Luccas%20-%20Classes%20de%20Palavras.pdf)
 3. **O que ler / pular:** Leia este Ramp-Up e, se precisar consultar tabelas completas, vá direto às **págs. `120–135`** (*Palavras Especiais + Resumo*).
 4. **Ataque 50/50:** Resolva [[Dia-11-30.11-Classes-Palavras-Interpretacao|📝 Dia-11-30.11-Classes-Palavras-Interpretacao]] (5 questões de `LP-03` + 5 questões de `LP-17` intercaladas).
+
+---
+
+## 📊 Resultado da Prática de Questões (`30/11/2026` — Dia 11 Real)
+
+- **Caderno:** [[Dia-11-30.11-Classes-Palavras-Interpretacao|📝 Dia-11-30.11-Classes-Palavras-Interpretacao]]
+- **Placar Total:** **`9/10` (`90,0%`)** — **`LP-03`: `4/5` (`80,0%`)** *(Q01, Q05, Q07, Q09 certas; erro em **Q03**)* | **`LP-17`: `5/5` (`100,0%`)**.
+
+### 📌 Pontos de Revisão Sugeridos
+1. **Inversão Substantivo + Adjetivo com troca de classe (`Q03`):** Em *"diversas crônicas"* (pronome indefinido) × *"crônicas diversas"* (adjetivo), há mudança de **sentido e classe**. O mesmo ocorre em *"barbeiro turco"* (`barbeiro` = substantivo, `turco` = adjetivo) × *"turco barbeiro"* (`turco` = substantivo, `barbeiro` = adjetivo). Em *"pobre homem"* × *"homem pobre"* e *"grande sujeito"* × *"sujeito grande"*, muda apenas o sentido, mantendo a classe.

@@ -7,17 +7,16 @@
 ## 🎯 Radar Atual — Problemas & Oportunidades (`30/11/2026`)
 
 ### 🔴 Problemas & Gargalos (Onde Agir nas Revisões)
-1. **Lei nº 8.112/1990 — RJU (`L8112-01`) com `40,0%` (`4/10`):** Menor aproveitamento do painel até aqui (`27/11`). Os 6 erros (`Q02, Q04, Q07, Q08, Q09, Q10`) concentraram-se em **troca de conceitos vizinhos** e **prazos/regras literais**. **Ação em andamento:** bateria de reforço preparada no Bloco 2 de hoje ([Dia-11-30.11-Rev-L8112-e-RLM03.md](../questoes/revisoes/Dia-11-30.11-Rev-L8112-e-RLM03.md)).
-2. **Equivalências Lógicas (`RLM-03`) com `50,0%` (`3/6`):** Erros concentrados em direção da condicional (`p → q` e *"somente se"*), negação de `⊻` com termo negado e fatoração distributiva `(p → q) ∧ (p → ~r)`. **Ação em andamento:** bateria de reforço preparada no Bloco 2 de hoje ([Dia-11-30.11-Rev-L8112-e-RLM03.md](../questoes/revisoes/Dia-11-30.11-Rev-L8112-e-RLM03.md)).
+1. **Lei nº 8.112/1990 — RJU (`L8112-01`) subiu para `53,3%` (`8/15`), ainda abaixo da meta (`70%`):** No reforço de hoje (`30/11`), o rendimento saltou para **`4/5` (`80,0%`)** (único erro: `Q09` — literalidade do `Art. 76, p.ú.`, *"considerada no"* vs. *"acrescida do"*). **Ação:** manter a `R1 (+7d)` em `04/12` com mais `10–15` questões inéditas para consolidar acima de `70%`.
+2. **PMBOK 6ª Edição (`GTI-01`) com amostra pequena (`3/5` = `60,0%`):** Confusão pontual entre Grupo de Integração (`4.1 TAP`) vs. Escopo e fórmulas de Valor Agregado (`SPI = VA / VP`). **Ação:** completar mais 10–15 questões em `01/12` (`R1 +7d`).
 3. **Aula concluída no cronograma ainda sem placar registrado no [PAINEL_QUESTOES.md](PAINEL_QUESTOES.md):**
    - **Raciocínio Lógico — Estruturas Lógicas I (`RLM-01`)** segue marcada `[x]` sem bateria registrada no painel (`R1` venceu em `28–29/11`).
-4. **PMBOK 6ª Edição (`GTI-01`) com amostra pequena (`3/5` = `60,0%`):** Confusão pontual entre Grupo de Integração (`4.1 TAP`) vs. Escopo e fórmulas de Valor Agregado (`SPI = VA / VP`). **Ação:** completar mais 10–15 questões em `01/12` (`R1 +7d`).
-5. **Domingo (`29/11`) sem registro + Pendências antigas:** Revisão Espaçada #2 (`29/11`), itens da Revisão #1 (`22/11`) e checklist de **MPS.BR (`GTI-04`)** no Dia 05 do cronograma seguem `[ ]`.
+4. **Pendências antigas & `GTI-04 (R1)`:** Itens da Revisão #1 (`22/11`), Revisão #2 (`29/11`), checklist de **MPS.BR (`GTI-04`)** no Dia 05 do cronograma e `GTI-04 (R1)` prevista para hoje (`30/11`) seguem pendentes.
 
 ### 🟢 Oportunidades & Adiantamentos
-1. **Semana 1 e 2 fechadas em dia (`10/53` aulas):** Início da Semana 3 exatamente na data prevista (`30/11`, Dia 11) com **Engenharia de Software — Requisitos (`ES-01`)**.
-2. **Nova ordem diária (Bloco 1 → Bloco 2) + Links Obsidian/Quartz:** Prioridade para iniciar pelo conteúdo novo (`Bloco 1`) e consolidar exercícios das revisões críticas + tema do dia no `Bloco 2`, agora com **wikilinks bidirecionais (`[[...]]`)** entre todos os resumos e cadernos no site.
-3. **Interpretação de Textos (`LP-17`) calibrada em `100%` (`5/5`):** A estratégia de intercalar 50/50 nas sessões de Português está mantendo alta precisão sem precisar gastar um dia inteiro só em leitura.
+1. **Recuperação completa em `RLM-03` (`50,0%` → `72,7%`):** Gabarito **`5/5` (`100,0%`)** no reforço de hoje (`8/11` acumulado), superando a meta de `70%`!
+2. **Adiantamento de `LP-03` (`Classes de Palavras`) já concluída em `30/11`:** Com **`9/10` (`90,0%`)** (`4/5` `LP-03` + `5/5` `LP-17`), a aula prevista para amanhã (`01/12`) está fechada (`12/53`), abrindo janela livre amanhã para atacar **`GTI-01` (`R1 +7d`, 60%)** + **`RLM-04` (`Diagramas Lógicos`)** ou aferir **`RLM-01`**!
+3. **Estreia perfeita em `ES-01` (`10/10` = `100,0%`) e `LP-17` (`10/10` = `100,0%`):** Interpretação de Textos segue invicta via estratégia 50/50.
 
 ---
 
@@ -35,7 +34,7 @@
 | **Dia 08 — `27/11` (Sex)** | **LP-15:** Coesão e Coerência *(já concluída no Dia 06)* | Concluída **L8112-01 (Lei 8.112/90 — RJU)** *(prevista p/ `28/11` — Dia 09)* com bateria de 10 questões `A–E` | `4/10` (`40,0%`) • *`07:00–12:00` / `13:30–16:20` (`07:50` totais; líq. n/r)* | 🔴 **Adiantado (+1 dia), alerta crítico em nota** | **Problema:** `40,0%` indica lacuna de retenção em prazos e conceitos vizinhos (`Q02, Q04, Q07–Q10`). **Oportunidade:** ainda há folga antes de domingo para reforço de `L8112-01` e `RLM-03`. |
 | **Dia 09 — `28/11` (Sáb)** | **L8112-01** + **RLM-02** *(ambas já concluídas antes!)* | Criado [PLANO_REVISAO.md](PLANO_REVISAO.md) (`7/15/30`) e executada **Revisão `R1 (+7d)`** de **LTI-01 (IN 94/2022)** + **DC-01 (CF Art. 37–41)** (`20q` intercaladas) | `15/20` (`75,0%`: `8/10` LTI + `7/10` DC) • *`10:00–14:00` (`04:00` totais; líq. n/r)* | 🟢 **Em dia + Revisão R1 ativa** | **Positivo:** `IN 94/2022` mantém **`81,3%`** (`26/32`) após 7 dias! **Alerta:** reincidência em **Responsabilidade Objetiva (`Art. 37, §6º`)** em `DC-01`. |
 | **Dia 10 — `29/11` (Dom)** | **Revisão Espaçada #2:** `RLM-03` (`R1`) + `RLM-01` (`R1`) + Caderno de Erros | *Sem registro de estudo no dia* | *—* • *Horas n/r* | 🟡 **Saldo pendente** | Reforço de `RLM-03` e `L8112-01` absorvido pelo **Bloco 2** de segunda (`30/11`). |
-| **Dia 11 — `30/11` (Seg)** *(em andamento)* | **ES-01:** Conceitos de Eng. Software e Engenharia de Requisitos + `GTI-04` (`R1`) | Concluída **ES-01** (`10/10` = `100,0%`); adiantado material de **LP-03** ([LP-03-Classes-de-Palavras.md](../resumos/lingua-portuguesa/LP-03-Classes-de-Palavras.md) + [Dia-11-30.11-Classes-Palavras-Interpretacao.md](../questoes/lingua-portuguesa/Dia-11-30.11-Classes-Palavras-Interpretacao.md)); preparado reforço ([Dia-11-30.11-Rev-L8112-e-RLM03.md](../questoes/revisoes/Dia-11-30.11-Rev-L8112-e-RLM03.md)) e padronizados **wikilinks (`[[...]]`)** | `10/10` (`100,0%`) • *Início: `07:30`* *(aguardando reforço + LP-03)* | 🟢 **Adiantado (`11/53` + `LP-03` pronta)** | **Positivo:** estreia perfeita em `ES-01` (`100%`) e `LP-03` adiantada. **Alerta:** priorizar fechar o reforço `L8112-01 + RLM-03` ainda hoje. |
+| **Dia 11 — `30/11` (Seg)** *(encerrado às `16:00`)* | **ES-01:** Conceitos de Eng. Software e Engenharia de Requisitos + `GTI-04` (`R1`) | Concluída **ES-01** (`10/10` = `100,0%`); concluído reforço **L8112-01 + RLM-03** (`9/10` = `90,0%`: `4/5` L8112 + `5/5` RLM-03); adiantada e concluída **LP-03 + LP-17** (`9/10` = `90,0%`: `4/5` LP-03 + `5/5` LP-17) | `28/30` (`93,3%` no dia) • *`07:30–10:27` / `14:00–16:00` (`04:57` totais; líq. n/r)* | 🟢 **Adiantado (`12/53` + `RLM-03` recuperada)** | **Positivo:** `ES-01` (`100%`), `RLM-03` (`100%` hoje, `72,7%` geral) e `LP-03` (`90%`) adiantada de `01/12`. **Atenção:** `Q03` da revisão repetiu `Dia-07 Q05`; fazer `GTI-01 (R1)` + `GTI-04 (R1)` amanhã. |
 
 ---
 
@@ -99,7 +98,12 @@
 ### `Dia 10 — 29/11/2026 (Domingo)`
 - **Status:** Sem registro de estudo no dia; saldo de revisões (`RLM-03`, `L8112-01`) transferido para o **Bloco 2** de `30/11`.
 
-### `Dia 11 — 30/11/2026 (Segunda-feira)` *(iniciado às `07:30`)*
-- **Foco:** Abertura da Semana 3 com **Bloco 1** em Engenharia de Software ([ES-01-Conceitos-e-Requisitos.md](../resumos/engenharia-software/ES-01-Conceitos-e-Requisitos.md)) e **Bloco 2** com questões de `ES-01` ([Dia-11-30.11-Eng-Software-Requisitos.md](../questoes/engenharia-software/Dia-11-30.11-Eng-Software-Requisitos.md)) + reforço de `L8112-01` e `RLM-03` ([Dia-11-30.11-Rev-L8112-e-RLM03.md](../questoes/revisoes/Dia-11-30.11-Rev-L8112-e-RLM03.md)).
+### `Dia 11 — 30/11/2026 (Segunda-feira)` *(encerrado às `16:00`)*
+- **Foco:** Abertura da Semana 3 com **Bloco 1** em Engenharia de Software ([ES-01-Conceitos-e-Requisitos.md](../resumos/engenharia-software/ES-01-Conceitos-e-Requisitos.md)) e **Bloco 2** com questões de `ES-01`, reforço de `L8112-01` e `RLM-03`, além do adiantamento de `LP-03` (prevista para `01/12`).
+- **Horário:** `07:30–10:27` (`02:57`) + `14:00–16:00` (`02:00`) → **`04:57` totais** *(líquido não registrado — cronômetro perdido)*.
+- **Feito no dia (`28/30` = `93,3%`):**
+  - **Engenharia de Software (`ES-01`):** Resumo + [Dia-11-30.11-Eng-Software-Requisitos.md](../questoes/engenharia-software/Dia-11-30.11-Eng-Software-Requisitos.md) com **`10/10` (`100,0%`)**.
+  - **Reforço `L8112-01` + `RLM-03`:** [Dia-11-30.11-Rev-L8112-e-RLM03.md](../questoes/revisoes/Dia-11-30.11-Rev-L8112-e-RLM03.md) com **`9/10` (`90,0%`)** — **`RLM-03`: `5/5` (`100,0%`)** (recuperada de `50,0%` para `72,7%` geral!) e **`L8112-01`: `4/5` (`80,0%`)** (subiu de `40,0%` para `53,3%` geral; único erro em `Q09`, literalidade do `Art. 76, p.ú.`; `Q03` repetida de `Dia-07 Q05`).
+  - **Língua Portuguesa (`LP-03` + `LP-17` — adiantada de `01/12`):** Resumo [LP-03-Classes-de-Palavras.md](../resumos/lingua-portuguesa/LP-03-Classes-de-Palavras.md) + [Dia-11-30.11-Classes-Palavras-Interpretacao.md](../questoes/lingua-portuguesa/Dia-11-30.11-Classes-Palavras-Interpretacao.md) com **`9/10` (`90,0%`)** (`4/5` `LP-03` — erro em `Q03`, inversão Subst.+Adj.; `5/5` `LP-17`). Aula 03 marcada `[x]` no cronograma.
 - **Infraestrutura do Vault/Site:** Atualizado [AGENTS.md](../AGENTS.md) com a nova ordem de blocos e padronizados **wikilinks bidirecionais (`[[...]]`)** em todos os resumos e cadernos de questões, validados no build do Quartz (`v5.2.2`).
 

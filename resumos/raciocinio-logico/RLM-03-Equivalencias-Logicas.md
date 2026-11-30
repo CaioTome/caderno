@@ -168,3 +168,9 @@
 2. **Negação de `⊻` quando já existe `~` (Q3):** negar os **dois** lados (`p ⊻ ~q` → `~p ⊻ q`) gera uma **equivalência** (`(!p != q) == (p != !q)`). Para negar `⊻`, inverta **exatamente um** lado (`~p ⊻ ~q` ou `p ⊻ q`).
 3. **Fatoração booleana em `(p→q) ∧ (p→~r)` (Q4):** abra para `(~p ∨ q) ∧ (~p ∨ ~r)`, coloque `~p ∨` em evidência para obter `~p ∨ (q ∧ ~r)` e volte para `p → (q ∧ ~r)` (atenção para não inverter `∨` de fora com `∧` de dentro).
 4. **Pré-requisito no cronograma:** você sentiu falta da **Aula 02 (Estruturas Lógicas II — Tabela-Verdade e Negações)** antes da Aula 03 (Equivalências). O cronograma será reorganizado para respeitar a ordem natural das matérias com pré-requisitos!
+
+### 🔄 Reforço Cirúrgico (`30/11/2026` — Dia 11 Real)
+- **Caderno:** [[Dia-11-30.11-Rev-L8112-e-RLM03|📝 Dia-11-30.11-Rev-L8112-e-RLM03]] *(5 pares de `RLM-03`)*
+- **Placar da Sessão:** **`5/5` (`100,0%`)** — acertos: Q02, Q04, Q06, Q08, Q10 (`D, D, A, B, E`).
+- **Acumulado Atualizado:** **`8/11` (`72,7%`)** *(recuperação completa de `50,0%` para `72,7%`, superando a meta de `70%`!)*.
+- **Destaque:** Domínio consolidado em contrapositiva (`Q02`), idempotência `~p → (p ∨ q) ≡ p ∨ q` (`Q04`), negação de conjunção em condicional (`Q06`), negação de `⊻` (`Q08`) e equivalência `a ↔ g ≡ g ⊻ ~a` (`Q10`).
