@@ -53,12 +53,27 @@
 
 ---
 
+## 3.1 🔗 Convenção de Links Internos (Obsidian + Quartz)
+
+- O repositório funciona simultaneamente como **Vault do Obsidian** e site **Quartz v5** (`markdownLinkResolution: shortest`, `@quartz-community/obsidian-flavored-markdown`, `backlinks` e `graph` ativos em `site/quartz.config.yaml`).
+- **Sintaxe padrão entre notas publicadas (`gestao/`, `resumos/`, `questoes/`):** usar **wikilinks com alias** `[[Nome-Do-Arquivo|Rótulo Amigável]]` *(sem `.md` e sem depender de `../../`)*. O Quartz resolve pelo nome único do arquivo e habilita **popovers de pré-visualização, backlinks automáticos e grafo de conexões** no site. *(Links `file://` para PDFs em `materias/` ficam restritos ao Roteiro Prático para uso local, pois `materias/` não é publicado no GitHub Pages.)*
+- **Linkagem bidirecional obrigatória no cabeçalho (`> **🔗 Navegação Rápida:** ...`):**
+  - **Todo Resumo** (`resumos/<disciplina>/<SIGLA>-<NN>-<Tema>.md`) deve conter no topo o link para o(s) **Caderno(s) de Questões** daquela aula (`[[Dia-XX-DD.MM-<Tema>|📝 Caderno de Questões]]`), além de `[[CRONOGRAMA_ESTUDOS|📅 Cronograma]]` e `[[PAINEL_QUESTOES|📊 Painel de Questões]]`.
+  - **Todo Caderno de Questões** (`questoes/<disciplina>/Dia-XX-...md` ou `questoes/revisoes/...`) deve conter no topo o link de volta para o(s) **Resumo(s) correspondente(s)** (`[[<SIGLA>-<NN>-<Tema>|🚀 Resumo de Ramp-Up]]`), além de `[[CRONOGRAMA_ESTUDOS|📅 Cronograma]]` e `[[PAINEL_QUESTOES|📊 Painel de Questões]]` *(e `[[PLANO_REVISAO|🔁 Plano de Revisão]]` nos cadernos de revisão)*.
+
+---
+
 ## 4. 🔄 Fluxo Padrão de Cada Sessão de Estudo
 
+> **Ordem de Execução Diária (Prioridade do Candidato):**
+> - **Bloco 1 (Prioridade 1 — Conteúdo Novo):** Começar pelo **assunto novo do dia** (Resumo de Ramp-Up + estudo teórico direcionado) para não travar o avanço do edital quando houver revisões pendentes.
+> - **Bloco 2 (Prática + Revisões):** Resolver os **exercícios das revisões vencidas/pendentes** (respeitando o teto de `45–60 min` e a regra de corte por notas `< 70%` em [gestao/PLANO_REVISAO.md](gestao/PLANO_REVISAO.md)) **+ o caderno de questões do assunto novo** estudado no Bloco 1.
+
 1. **Identificar a Aula & Dia Real:** Conferir em [gestao/CRONOGRAMA_ESTUDOS.md](gestao/CRONOGRAMA_ESTUDOS.md) a aula solicitada/pendente e verificar em [gestao/DIARIO_ESTUDOS.md](gestao/DIARIO_ESTUDOS.md) e [gestao/CONTROLE_HORAS.md](gestao/CONTROLE_HORAS.md) qual é o `Dia-XX` real de hoje.
-2. **Gerar Resumo de Ramp-Up:** Seguir integralmente [.agent/skills/skill-resumo.md](.agent/skills/skill-resumo.md) (inspecionar o PDF real com `pdftotext`/`pdfinfo`, checar divergência Edital × PDF, tabelas Pareto 80/20, Raio-X FAPEC, questões-modelo e roteiro no PDF), salvar em `resumos/<disciplina>/<SIGLA>-<NN>-<Tema>.md` e adicionar o link no `gestao/CRONOGRAMA_ESTUDOS.md` (sem marcar `[x]`). *(O Quartz gera a árvore de navegação automaticamente no deploy.)*
-3. **Gerar Caderno de Questões (enquanto o candidato lê o resumo):**
-   - Seguir [.agent/skills/skill-questoes.md](.agent/skills/skill-questoes.md): **10 questões no formato FAPEC (`A–E`)**, com checkboxes `- [ ]` e **gabarito seco no final (sem comentários)**, salvas em `questoes/<disciplina>/Dia-XX-DD.MM-<Tema>.md`.
+2. **Bloco 1 — Gerar Resumo de Ramp-Up:** Seguir integralmente [.agent/skills/skill-resumo.md](.agent/skills/skill-resumo.md) (inspecionar o PDF real com `pdftotext`/`pdfinfo`, checar divergência Edital × PDF, tabelas Pareto 80/20, Raio-X FAPEC, questões-modelo e roteiro no PDF), salvar em `resumos/<disciplina>/<SIGLA>-<NN>-<Tema>.md` com `Navegação Rápida` (`[[wikilinks]]`) e adicionar o link no `gestao/CRONOGRAMA_ESTUDOS.md` (sem marcar `[x]`). *(O Quartz gera a árvore de navegação automaticamente no deploy.)*
+3. **Bloco 2 — Gerar Caderno de Questões & Exercícios de Revisão:**
+   - Seguir [.agent/skills/skill-questoes.md](.agent/skills/skill-questoes.md): **10 questões no formato FAPEC (`A–E`)**, com checkboxes `- [ ]`, link bidirecional no topo para o resumo (`[[...]]`) e **gabarito seco no final (sem comentários)**, salvas em `questoes/<disciplina>/Dia-XX-DD.MM-<Tema>.md` (atualizando o resumo com o wikilink do caderno criado).
+   - Se houver revisões vencidas/pendentes em [gestao/PLANO_REVISAO.md](gestao/PLANO_REVISAO.md), incluir os exercícios de revisão no Bloco 2 junto à prática do tema do dia.
    - *(Se o candidato pedir prática interativa no chat em vez de caderno, enviar 1 questão por vez sem gabarito, conforme seção 5 de `skill-resumo.md`.)*
 4. **Regra Especial de Língua Portuguesa:**
    - **Sempre** que a matéria do dia for **Língua Portuguesa**, intercalar **50% de questões do assunto do dia + 50% de Compreensão e Interpretação de Textos (Aula 17)**, pois Interpretação equivale a ~40% da prova de Português.

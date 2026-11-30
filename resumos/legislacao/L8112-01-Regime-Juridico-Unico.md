@@ -1,6 +1,8 @@
 # 🚀 Ramp-Up & Guia de Decorebas — Dia 07 Real (26/11/2026) | Cronograma: Dia 09 (`28/11/2026`)
 ## ⚖️ Legislação: Lei nº 8.112/1990 — Regime Jurídico Único (RJU) dos Servidores Públicos Civis da União
 
+> **🔗 Navegação Rápida:** [[Dia-07-26.11-Lei-8112-90|📝 Caderno de Questões (Dia 07)]] • [[Dia-11-30.11-Rev-L8112-e-RLM03|🔁 Reforço (Dia 11)]] • [[CRONOGRAMA_ESTUDOS|📅 Cronograma]] • [[PAINEL_QUESTOES|📊 Painel de Questões]]
+
 > **🎯 Foco Estratégico (`TIER S` — Altíssima Incidência):** O PDF principal tem **224 páginas** divididas em: **Teoria (`págs. 3–147`)** — *1.1 Disposições Preliminares, Provimento, Vacância, Remoção, Redistribuição e Substituição (`págs. 3–41`); 1.2 Direitos e Vantagens (`págs. 41–81`); 1.3 Regime Disciplinar (`págs. 82–111`); 1.4 Processo Administrativo Disciplinar e Direito de Petição (`págs. 112–136`); 1.5 Seguridade Social e Disposições Gerais (`págs. 136–147`)* —, **Resumo Oficial do PDF (`págs. 148–164`)** e **49 Questões Comentadas Multibancas (`págs. 164–224`)**.  
 > **Auditoria de Bancas no PDF:** **0 questões da FAPEC** no material, mas forte presença de **bancas de Universidades e Institutos Federais (`CCV-UFC`, `UFAM`, `IF Sertão-PE`, `Colégio Pedro II`)** e **CONSULPLAN/IDECAN**, com o mesmo perfil literal `A–E` cobrado pela **FAPEC/UFMS**.  
 > **Modo de Estudo:** `🎯 Estudo Reverso + Tabelas de Prazos & Literalidade Seca` — decore **prazos, competências, exceções e classificações literais** e ataque o caderno [Dia-07-26.11-Lei-8112-90.md](../../questoes/legislacao/Dia-07-26.11-Lei-8112-90.md).

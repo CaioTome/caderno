@@ -1,5 +1,7 @@
 # 🚀 Ramp-Up & Guia de Decorebas — Dia 06 (`25/11/2026`) *(Dia 09 do Cronograma)*
 
+> **🔗 Navegação Rápida:** [[Dia-06-25.11-Estruturas-Logicas-II|📝 Caderno de Questões (Dia 06)]] • [[RLM-01-Estruturas-Logicas-I|🚀 Anterior: RLM-01]] • [[RLM-03-Equivalencias-Logicas|🚀 Próximo: RLM-03 (Equivalências)]] • [[CRONOGRAMA_ESTUDOS|📅 Cronograma]] • [[PAINEL_QUESTOES|📊 Painel de Questões]]
+
 > **Disciplina:** Raciocínio Lógico • **Aula 02:** Estruturas Lógicas II *(Conversão de Linguagem, Tabela-Verdade, Tautologia, Contradição e Contingência)*  
 > 🎯 **Foco Estratégico:** **TIER S (Pré-requisito de RLM!)** • **PDF:** 140 páginas (`págs. 3–16` Conversão; `págs. 31–54` Tabela-Verdade; `págs. 84–113` Tautologia/Contradição/Contingência/Implicação; restante = `37` questões comentadas) • **Modo:** `⚡ Fast-Track (Lógica Booleana)`
 

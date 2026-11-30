@@ -1,6 +1,8 @@
 # 🚀 Ramp-Up & Guia de Decorebas — Dia 04 (23/11/2026)
 ## 📘 Língua Portuguesa (LP): Aula 17 — Compreensão e Interpretação de Textos
 
+> **🔗 Navegação Rápida:** [[Dia-06-25.11-Coesao-Coerencia-Interpretacao|📝 Caderno Intercalado (Dia 06)]] • [[CRONOGRAMA_ESTUDOS|📅 Cronograma]] • [[PAINEL_QUESTOES|📊 Painel de Questões]]
+
 > **🎯 Foco Estratégico (TIER S — Top 1 em Provas):** Interpretação de texto é o maior bloco de pontos da prova de Língua Portuguesa. O PDF tem **236 páginas**, mas **só ~17 são teoria** (págs. 3 a 17). **As págs. 18 a 236 são só questões comentadas** (a grande maioria do **Centro de Seleção e de Promoção de Eventos — CEBRASPE**, no formato Certo/Errado). Por isso o modo da aula é **`⚡ Prática Direta por Questões`**: leia este resumo (15 min) e vá resolver questões.
 
 ---

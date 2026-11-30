@@ -55,6 +55,7 @@ Todo resumo gerado deve conter estas seções (adaptando o número de blocos te�
 1. **Cabeçalho & Raio-X da Aula:**
    - `# 🚀 Ramp-Up & Guia de Decorebas — Dia XX (DD/MM/AAAA)`
    - Subtítulo com disciplina e nome da aula.
+   - Linha de links internos Obsidian/Quartz: `> **🔗 Navegação Rápida:** [[Dia-XX-DD.MM-<Tema>|📝 Caderno de Questões]] • [[CRONOGRAMA_ESTUDOS|📅 Cronograma]] • [[PAINEL_QUESTOES|📊 Painel de Questões]]` *(adicionar o link do caderno assim que criado)*.
    - Bloco `> 🎯 Foco Estratégico`: Tier (S/A/B/C), total de páginas do PDF, **quais páginas são teoria × resumo × questões**, e o modo de estudo.
 2. **Alerta de Edital × PDF (quando aplicável):**
    - Destaque imediato se houver atualização de norma/versão ou diferença de foco entre o PDF e a FAPEC.

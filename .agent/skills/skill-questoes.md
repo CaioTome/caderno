@@ -39,7 +39,8 @@ Todo caderno deve seguir exatamente esta estrutura:
 
 1. **Cabeçalho:**
    - Título `# 📝 Caderno de Questões ... — <Disciplina> (Estilo FAPEC A–E)`
-   - Bloco `>` com **Sessão** (`Dia XX (DD/MM/AAAA)`), **Disciplina**, **Conteúdos** e **Instruções** (*"Marque sua resposta com `[x]` nos checkboxes abaixo e confira o Gabarito apenas ao final."*).
+   - Bloco `>` com **Sessão** (`Dia XX (DD/MM/AAAA)`), **Disciplina**, **Conteúdos**, **🔗 Navegação Rápida** com wikilinks Obsidian/Quartz (`[[<SIGLA>-<NN>-<Tema>|🚀 Resumo de Ramp-Up]] • [[CRONOGRAMA_ESTUDOS|📅 Cronograma]] • [[PAINEL_QUESTOES|📊 Painel de Questões]]`) e **Instruções** (*"Marque sua resposta com `[x]` nos checkboxes abaixo e confira o Gabarito apenas ao final."*).
+   - Garantir que o resumo correspondente também receba o wikilink `[[Dia-XX-DD.MM-<Tema>|📝 Caderno de Questões]]` no cabeçalho.
 2. **Questões numeradas (`01` a `10`):**
    - Subtítulo: `## Questão XX — <Subtópico> *(<Banca / Órgão — Ano>)*`
    - Texto de apoio completo (ou excerto necessário para resolver sem depender de página externa) em `blockquote` (`>`), seguido do enunciado.

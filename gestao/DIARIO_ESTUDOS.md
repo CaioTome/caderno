@@ -4,24 +4,19 @@
 
 ---
 
-## 🎯 Radar Atual — Problemas & Oportunidades (`28/11/2026`)
+## 🎯 Radar Atual — Problemas & Oportunidades (`30/11/2026`)
 
 ### 🔴 Problemas & Gargalos (Onde Agir nas Revisões)
-1. **Lei nº 8.112/1990 — RJU (`L8112-01`) com `40,0%` (`4/10`):** Menor aproveitamento do painel até aqui (`27/11`). Os 6 erros (`Q02, Q04, Q07, Q08, Q09, Q10`) concentraram-se em **troca de conceitos vizinhos** (*demissão × exoneração*, *remoção × redistribuição × substituição*, *afastamento preventivo × suspensão*, *PAD × sindicância*) e **prazos/regras literais** (*cessação imediata da insalubridade*, *doação de sangue `1d`*, *`procura-valer` `5a` × `Le-A-P-Im-Co`*, *denúncia identificada*). **Ação:** bateria de reforço de **20–25 questões** no PDF (`págs. 164–224`) + revisão das tabelas antes de abrir a Lei 9.784/99.
-2. **Equivalências Lógicas (`RLM-03`) com `50,0%` (`3/6`):** Erros concentrados em direção da condicional (`p → q` e *"somente se"*), negação de `⊻` com termo negado e fatoração distributiva `(p → q) ∧ (p → ~r)`. **Ação:** bateria de reforço de 15–20 questões no domingo (`29/11`) ou antes.
-2. **Aula concluída no cronograma ainda sem placar registrado no [PAINEL_QUESTOES.md](PAINEL_QUESTOES.md):**
-   - **Raciocínio Lógico — Estruturas Lógicas I (`RLM-01`)** segue marcada `[x]` sem bateria registrada no painel. *(Obs.: `DC-01` foi aferida hoje com `7/10`.)*
-3. **PMBOK 6ª Edição (`GTI-01`) com amostra pequena (`3/5` = `60,0%`):** Confusão pontual entre Grupo de Integração (`4.1 TAP`) vs. Escopo e fórmulas de Valor Agregado (`SPI = VA / VP`). **Ação:** completar mais 10–15 questões para consolidar a amostra.
-4. **Pendências de Checklist / Revisão Espaçada #1 (`22/11`):**
-   - Os itens *Repetição Espaçada (25–30 questões erradas)* e *Buffer de Segurança* do Dia 03 (`22/11`) seguem `[ ]`.
-   - O checklist de **MPS.BR (`GTI-04`)** está `[ ]` na linha do Dia 05 no cronograma, embora a aula esteja `[x]` com 2 sessões (`11/15` = `73,3%`). **Ação:** confirmar se falta fechar o ciclo de questões do Nível F ou marcar o checklist.
-5. **Lacuna de registro de horas (`20/11` a `23/11`):** Os dias `20/11`, `21/11` e `22/11` estão sem horário no [CONTROLE_HORAS.md](CONTROLE_HORAS.md), e `23/11` tem apenas horário bruto (`10:19`), sem líquido informado.
+1. **Lei nº 8.112/1990 — RJU (`L8112-01`) com `40,0%` (`4/10`):** Menor aproveitamento do painel até aqui (`27/11`). Os 6 erros (`Q02, Q04, Q07, Q08, Q09, Q10`) concentraram-se em **troca de conceitos vizinhos** e **prazos/regras literais**. **Ação em andamento:** bateria de reforço preparada no Bloco 2 de hoje ([Dia-11-30.11-Rev-L8112-e-RLM03.md](../questoes/revisoes/Dia-11-30.11-Rev-L8112-e-RLM03.md)).
+2. **Equivalências Lógicas (`RLM-03`) com `50,0%` (`3/6`):** Erros concentrados em direção da condicional (`p → q` e *"somente se"*), negação de `⊻` com termo negado e fatoração distributiva `(p → q) ∧ (p → ~r)`. **Ação em andamento:** bateria de reforço preparada no Bloco 2 de hoje ([Dia-11-30.11-Rev-L8112-e-RLM03.md](../questoes/revisoes/Dia-11-30.11-Rev-L8112-e-RLM03.md)).
+3. **Aula concluída no cronograma ainda sem placar registrado no [PAINEL_QUESTOES.md](PAINEL_QUESTOES.md):**
+   - **Raciocínio Lógico — Estruturas Lógicas I (`RLM-01`)** segue marcada `[x]` sem bateria registrada no painel (`R1` venceu em `28–29/11`).
+4. **PMBOK 6ª Edição (`GTI-01`) com amostra pequena (`3/5` = `60,0%`):** Confusão pontual entre Grupo de Integração (`4.1 TAP`) vs. Escopo e fórmulas de Valor Agregado (`SPI = VA / VP`). **Ação:** completar mais 10–15 questões em `01/12` (`R1 +7d`).
+5. **Domingo (`29/11`) sem registro + Pendências antigas:** Revisão Espaçada #2 (`29/11`), itens da Revisão #1 (`22/11`) e checklist de **MPS.BR (`GTI-04`)** no Dia 05 do cronograma seguem `[ ]`.
 
 ### 🟢 Oportunidades & Adiantamentos
-1. **Adiantamento acumulado no ritmo real:**
-   - **Português — Coesão e Coerência (`LP-15`)**, prevista apenas para **`27/11` (Dia 08)**, já foi fechada hoje (**`25/11`**) com **`9/10` (`90,0%`)** (`5/5` em Interpretação + `4/5` em Coesão).
-   - **Raciocínio Lógico — Estruturas Lógicas II (`RLM-02`)**, prevista para **`28/11` (Dia 09)**, já foi **adiantada hoje (`25/11`)**, fechando a trilha de Lógica Proposicional (`01 → 02 → 03`) antes de **Diagramas (`04`)** e **Argumentação (`05`)**.
-2. **Janela livre estratégica em `26/11`–`28/11`:** Como `RLM-03` (`25/11`), `LP-15` (`27/11`) e `RLM-02` (`28/11`) foram antecipadas, sobrará fôlego esta semana para atacar **Lei 8.112/90 (`Aula 01`)**, recuperar a bateria de **Equivalências Lógicas (`RLM-03`)** e ampliar a amostra de **PMBOK 6 (`GTI-01`)**.
+1. **Semana 1 e 2 fechadas em dia (`10/53` aulas):** Início da Semana 3 exatamente na data prevista (`30/11`, Dia 11) com **Engenharia de Software — Requisitos (`ES-01`)**.
+2. **Nova ordem diária (Bloco 1 → Bloco 2) + Links Obsidian/Quartz:** Prioridade para iniciar pelo conteúdo novo (`Bloco 1`) e consolidar exercícios das revisões críticas + tema do dia no `Bloco 2`, agora com **wikilinks bidirecionais (`[[...]]`)** entre todos os resumos e cadernos no site.
 3. **Interpretação de Textos (`LP-17`) calibrada em `100%` (`5/5`):** A estratégia de intercalar 50/50 nas sessões de Português está mantendo alta precisão sem precisar gastar um dia inteiro só em leitura.
 
 ---
@@ -39,6 +34,8 @@
 | **Dia 07 — `26/11` (Qui)** | **GTI-01:** PMBOK 6ª Edição *(já iniciada no Dia 05)* | Gerado Resumo de Ramp-Up **L8112-01** + Caderno de 10 questões `A–E` *(prevista p/ `28/11` — Dia 09)* | *Preparação de material* • *Horas n/r* | 🟢 **Adiantado (+2 dias)** | **Oportunidade:** material da **Lei 8.112/90** pronto com antecedência para ataque no dia seguinte. |
 | **Dia 08 — `27/11` (Sex)** | **LP-15:** Coesão e Coerência *(já concluída no Dia 06)* | Concluída **L8112-01 (Lei 8.112/90 — RJU)** *(prevista p/ `28/11` — Dia 09)* com bateria de 10 questões `A–E` | `4/10` (`40,0%`) • *`07:00–12:00` / `13:30–16:20` (`07:50` totais; líq. n/r)* | 🔴 **Adiantado (+1 dia), alerta crítico em nota** | **Problema:** `40,0%` indica lacuna de retenção em prazos e conceitos vizinhos (`Q02, Q04, Q07–Q10`). **Oportunidade:** ainda há folga antes de domingo para reforço de `L8112-01` e `RLM-03`. |
 | **Dia 09 — `28/11` (Sáb)** | **L8112-01** + **RLM-02** *(ambas já concluídas antes!)* | Criado [PLANO_REVISAO.md](PLANO_REVISAO.md) (`7/15/30`) e executada **Revisão `R1 (+7d)`** de **LTI-01 (IN 94/2022)** + **DC-01 (CF Art. 37–41)** (`20q` intercaladas) | `15/20` (`75,0%`: `8/10` LTI + `7/10` DC) • *`10:00–14:00` (`04:00` totais; líq. n/r)* | 🟢 **Em dia + Revisão R1 ativa** | **Positivo:** `IN 94/2022` mantém **`81,3%`** (`26/32`) após 7 dias! **Alerta:** reincidência em **Responsabilidade Objetiva (`Art. 37, §6º`)** em `DC-01`. |
+| **Dia 10 — `29/11` (Dom)** | **Revisão Espaçada #2:** `RLM-03` (`R1`) + `RLM-01` (`R1`) + Caderno de Erros | *Sem registro de estudo no dia* | *—* • *Horas n/r* | 🟡 **Saldo pendente** | Reforço de `RLM-03` e `L8112-01` absorvido pelo **Bloco 2** de segunda (`30/11`). |
+| **Dia 11 — `30/11` (Seg)** *(em andamento)* | **ES-01:** Conceitos de Eng. Software e Engenharia de Requisitos + `GTI-04` (`R1`) | Padronizados **wikilinks bidirecionais (`[[...]]`)** no Obsidian/Quartz; gerado **Bloco 1** ([ES-01-Conceitos-e-Requisitos.md](../resumos/engenharia-software/ES-01-Conceitos-e-Requisitos.md)) e **Bloco 2** ([Dia-11-30.11-Eng-Software-Requisitos.md](../questoes/engenharia-software/Dia-11-30.11-Eng-Software-Requisitos.md) + [Dia-11-30.11-Rev-L8112-e-RLM03.md](../questoes/revisoes/Dia-11-30.11-Rev-L8112-e-RLM03.md)) | *Início: `07:30`* *(aguardando resolução)* | 🟢 **Em dia (Semana 3 iniciada)** | **Oportunidade:** material de Bloco 1 + Bloco 2 pronto no início da manhã para ataque direto em `ES-01` e recuperação de `L8112-01` (`40%`) / `RLM-03` (`50%`). |
 
 ---
 
@@ -98,4 +95,11 @@
 - **Horário:** `10:00–14:00` → **`04:00` totais** *(líquido não informado)*.
 - **Feito:** Resolvido [Dia-09-28.11-Rev-R1-IN94-e-DC01.md](../questoes/revisoes/Dia-09-28.11-Rev-R1-IN94-e-DC01.md) com **`15/20` (`75,0%`)** (`LTI-01`: `8/10 = 80,0%`, consolidado `26/32 = 81,3%`; `DC-01`: `7/10 = 70,0%`, consolidado `14/20 = 70,0%`). `R1 (+7d)` marcado `[x]` para ambas em `PLANO_REVISAO.md`.
 - **Próximo foco (domingo `29/11`):** **`RLM-03` Equivalências (`50%`)** + **`RLM-01` Estruturas I (`R1 +7d` — aferição 10q)**.
+
+### `Dia 10 — 29/11/2026 (Domingo)`
+- **Status:** Sem registro de estudo no dia; saldo de revisões (`RLM-03`, `L8112-01`) transferido para o **Bloco 2** de `30/11`.
+
+### `Dia 11 — 30/11/2026 (Segunda-feira)` *(iniciado às `07:30`)*
+- **Foco:** Abertura da Semana 3 com **Bloco 1** em Engenharia de Software ([ES-01-Conceitos-e-Requisitos.md](../resumos/engenharia-software/ES-01-Conceitos-e-Requisitos.md)) e **Bloco 2** com questões de `ES-01` ([Dia-11-30.11-Eng-Software-Requisitos.md](../questoes/engenharia-software/Dia-11-30.11-Eng-Software-Requisitos.md)) + reforço de `L8112-01` e `RLM-03` ([Dia-11-30.11-Rev-L8112-e-RLM03.md](../questoes/revisoes/Dia-11-30.11-Rev-L8112-e-RLM03.md)).
+- **Infraestrutura do Vault/Site:** Atualizado [AGENTS.md](../AGENTS.md) com a nova ordem de blocos e padronizados **wikilinks bidirecionais (`[[...]]`)** em todos os resumos e cadernos de questões, validados no build do Quartz (`v5.2.2`).
 

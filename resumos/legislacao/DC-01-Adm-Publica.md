@@ -1,6 +1,8 @@
 # 🚀 Guia Completo & Decorebas de Banca — Dia 02 (21/11/2026)
 ## ⚖️ Direito Constitucional: Da Administração Pública (Artigos 37 a 41 da Constituição Federal de 1988 — CF/88)
 
+> **🔗 Navegação Rápida:** [[Dia-06-25.11-Adm-Publica-Art37-41|📝 Caderno Inicial (Dia 06)]] • [[Dia-09-28.11-Rev-R1-IN94-e-DC01|🔁 Revisão R1 (Dia 09)]] • [[CRONOGRAMA_ESTUDOS|📅 Cronograma]] • [[PAINEL_QUESTOES|📊 Painel de Questões]]
+
 > **🎯 Foco Estratégico (TIER S — Altíssima Incidência):** Este **único PDF (148 páginas)** cobre **100% do conteúdo de Direito Constitucional** do edital! Na banca **Fundação de Apoio à Pesquisa, ao Ensino e à Cultura (FAPEC)** e demais bancas, as questões cobram **literalidade do texto constitucional**, **Súmulas Vinculantes (SV)** do **Supremo Tribunal Federal (STF)**, **exceções às regras** (como acumulação de cargos, estabilidade, responsabilidade civil) e **atualizações recentes** (como a **Emenda Constitucional nº 135/2024** e a **Ação Direta de Inconstitucionalidade nº 2.135/DF**).
 
 ---

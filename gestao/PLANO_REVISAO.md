@@ -21,7 +21,7 @@
 
 ## 2. ⚙️ Regras de Execução (Protocolo Anti-Bola-de-Neve)
 
-1. **Bloco Fixo no Início do Dia (`45` a `60` minutos):** Antes de abrir a aula nova do dia, execute as revisões vencidas na agenda abaixo. **Nunca deixe a revisão passar de 1h em dias úteis** para não travar o avanço do edital.
+1. **Bloco 2 Fixo no Dia (`45` a `60` minutos):** Priorize iniciar o dia pelo **conteúdo novo** (**Bloco 1**). Em seguida, no **Bloco 2**, execute os **exercícios das revisões vencidas** abaixo junto às questões do assunto do dia. **Nunca deixe a revisão passar de 1h em dias úteis** para não travar o avanço do edital.
 2. **Protocolo por Etapa (Sempre Recuperação Ativa — nunca leitura passiva!):**
    - **🚨 `+24h` (Opcional / Obrigatório só se nota `< 65%`):** Reforço imediato de `10` questões inéditas + revisão cirúrgica dos erros (ex.: hoje em **Lei 8.112 — `40%`**).
    - **`R1 (+7 dias)` — `15 a 25 min`:** Passar o olho nas tabelas de decoreba do resumo + resolver **`5 a 10` questões** (ou refazer os erros da 1ª bateria sem olhar gabarito).
@@ -58,9 +58,9 @@
 
 | Data | Dia | Revisões do Dia (`Teto: 45–60 min`) | Aula Nova Planejada |
 | :---: | :---: | :--- | :--- |
-| **`28/11`** | **Sáb** *(Hoje!)* | **`LTI-01` (`R1 +7d`)** + **`DC-01` (`R1 +7d`)** — [Caderno 20q Intercaladas](../questoes/revisoes/Dia-09-28.11-Rev-R1-IN94-e-DC01.md) | *Sem aula nova (folga do adiantamento!)* |
-| **`29/11`** | **Dom** | 🔴 **`RLM-03` (`R1` antecipada — 10q reforço)** • **`RLM-01` (`R1 +7d` — aferição 10q)** • Caderno de Erros Semana 2 | *Revisão Espaçada #2* |
-| **`30/11`** | **Seg** | **`GTI-04` MPS.BR (`R1 +7d` — 15 min + 5q)** | `ES-01` Eng. Software (Requisitos) |
+| **`28/11`** | **Sáb** | **`LTI-01` (`R1 +7d`)** + **`DC-01` (`R1 +7d`)** — [Caderno 20q Intercaladas](../questoes/revisoes/Dia-09-28.11-Rev-R1-IN94-e-DC01.md) *(Concluída: `15/20`)* | *Sem aula nova (folga do adiantamento!)* |
+| **`29/11`** | **Dom** | *Sem registro de estudo (saldo transferido p/ `30/11` Bloco 2)* | *Revisão Espaçada #2* |
+| **`30/11`** | **Seg** *(Hoje!)* | 🔴 **`L8112-01` (`40%`) + `RLM-03` (`50%`) — Reforço 10q** ([Caderno Bloco 2](../questoes/revisoes/Dia-11-30.11-Rev-L8112-e-RLM03.md)) • *`GTI-04` (`R1`, 73,3% — secundária)* | **Bloco 1:** `ES-01` Eng. Software (Requisitos) |
 | **`01/12`** | **Ter** | 🟡 **`GTI-01` PMBOK 6 (`R1 +7d` — +10q amostra)** | `LP-03` Classes de Palavras |
 | **`02/12`** | **Qua** | **`RLM-02` Estruturas II (`R1 +7d`)** • `LP-15` *(opcional, 5 min)* | `RLM-04` Diagramas Lógicos |
 | **`03/12`** | **Qui** | *Folga de revisão (buffer se algo atrasou)* | `GTI-02` Processos (BPM) |

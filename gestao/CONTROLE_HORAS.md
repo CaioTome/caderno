@@ -14,7 +14,7 @@
 | 8 | sexta-feira | 27/11 | Aula 01 — Lei 8.112/1990 (RJU) — Resumo + Caderno 10q | 07:00 | 12:00 | 13:30 | 16:20 | 07:50 | *n/r* |
 | 9 | sábado | 28/11 | Revisão R1 (+7d): LTI-01 (IN 94/2022) + DC-01 (CF Art. 37–41) — 20q | 10:00 | | | 14:00 | 04:00 | *n/r* |
 | 10 | domingo | 29/11 | | | | | | 0 | |
-| 11 | segunda-feira | 30/11 | | | | | | 0 | |
+| 11 | segunda-feira | 30/11 | Bloco 1: ES-01 (Eng. Software & Requisitos) + Bloco 2: Caderno ES-01 & Revisão L8112-01 + RLM-03 *(em andamento)* | 07:30 | | | | | |
 | 12 | terça-feira | 1/12 | | | | | | 0 | |
 | 13 | quarta-feira | 2/12 | | | | | | 0 | |
 | 14 | quinta-feira | 3/12 | | | | | | 0 | |
