@@ -1,7 +1,7 @@
 # 🚀 Ramp-Up & Guia de Decorebas — Dia 02 (21/11/2026)
 ## 📐 Raciocínio Lógico-Matemático (RLM) — Aula 01: Estruturas Lógicas I (*Fast-Track Engenheiro de Software*)
 
-> **🔗 Navegação Rápida:** *Caderno de aferição ainda não gerado* • [[RLM-02-Estruturas-Logicas-II|🚀 Próximo: RLM-02 (Estruturas II)]] • [[CRONOGRAMA_ESTUDOS|📅 Cronograma]] • [[PAINEL_QUESTOES|📊 Painel de Questões]]
+> **🔗 Navegação Rápida:** [[Dia-12-01.12-Rev-RLM01-02-03|🔁 Revisão Misturada I–III (Dia 12)]] • [[RLM-02-Estruturas-Logicas-II|🚀 Próximo: RLM-02 (Estruturas II)]] • [[CRONOGRAMA_ESTUDOS|📅 Cronograma]] • [[PAINEL_QUESTOES|📊 Painel de Questões]]
 
 > **⚡ Modo Fast-Track (Você é de Computação!):** As tabelas-verdade dos operadores booleanos (`AND`, `OR`, `XOR`, `IF-THEN`, `IFF`, `NOT`) você já domina de cor. O segredo para gabaritar na banca **Fundação de Apoio à Pesquisa, ao Ensino e à Cultura (FAPEC)** não é decorar o cálculo booleano, mas dominar as **armadilhas da Língua Portuguesa traduzida para a Lógica Proposicional Formal**!
 

@@ -1,7 +1,7 @@
 # 🚀 Ramp-Up & Guia de Decorebas — Dia 05 (23/11/2026)
 ## 💻 Governança de TI: Aula 04 — Melhoria de Processo do Software Brasileiro (MPS.BR) — Guia de Implementação Nível F do MR-MPS-SW:2012
 
-> **🔗 Navegação Rápida:** *Caderno próprio ainda não gerado (15q via chat)* • [[CRONOGRAMA_ESTUDOS|📅 Cronograma]] • [[PAINEL_QUESTOES|📊 Painel de Questões]]
+> **🔗 Navegação Rápida:** [[Dia-12-01.12-Rev-R1-GTI01-e-GTI04|🔁 Revisão R1 (Dia 12)]] • [[CRONOGRAMA_ESTUDOS|📅 Cronograma]] • [[PAINEL_QUESTOES|📊 Painel de Questões]]
 
 > **🎯 Foco Estratégico (TIER S — Altíssima Incidência):** O PDF principal tem **153 páginas**: **págs. 3 a 41** são teoria, **págs. 42 a 46** são resumo, **pág. 46** indica o mapa mental e **págs. 48 a 153** são questões comentadas (incluindo **2 questões literais da prova anterior FAPEC/UFMS 2022 para o seu exato cargo** nas págs. 111–113!). Modo da aula: **`🎯 Teoria Direcionada + Mapa Mental`**.
 

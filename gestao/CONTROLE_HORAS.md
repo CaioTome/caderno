@@ -15,7 +15,7 @@
 | 9 | sábado | 28/11 | Revisão R1 (+7d): LTI-01 (IN 94/2022) + DC-01 (CF Art. 37–41) — 20q | 10:00 | | | 14:00 | 04:00 | *n/r* |
 | 10 | domingo | 29/11 | | | | | | 0 | |
 | 11 | segunda-feira | 30/11 | Bloco 1: ES-01 (Eng. Software & Requisitos) + Bloco 2: Caderno ES-01, Reforço L8112-01 + RLM-03 e LP-03 + LP-17 (50/50) | 07:30 | 10:27 | 14:00 | 16:00 | 04:57 | *n/r* |
-| 12 | terça-feira | 1/12 | | | | | | 0 | |
+| 12 | terça-feira | 1/12 | Bloco 1: RLM-04 (Diagramas Lógicos) + Bloco 2: Caderno RLM-04 (10q), Rev. Misturada RLM-01/02/03 (15q) e Rev. R1 GTI-01 + GTI-04 (15q) *(em andamento)* | 10:00 | | | | 0 | |
 | 13 | quarta-feira | 2/12 | | | | | | 0 | |
 | 14 | quinta-feira | 3/12 | | | | | | 0 | |
 | 15 | sexta-feira | 4/12 | | | | | | 0 | |

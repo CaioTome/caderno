@@ -1,7 +1,7 @@
 # 🚀 Ramp-Up & Guia de Decorebas — Dia 05 (24/11/2026)
 ## 💻 Governança de TI: Aula 01 — Gerenciamento de Projetos, PMBOK 6ª Edição, Escopo, Tempo, Riscos e PMO
 
-> **🔗 Navegação Rápida:** *Caderno próprio ainda não gerado (5q via chat)* • [[CRONOGRAMA_ESTUDOS|📅 Cronograma]] • [[PAINEL_QUESTOES|📊 Painel de Questões]]
+> **🔗 Navegação Rápida:** [[Dia-12-01.12-Rev-R1-GTI01-e-GTI04|🔁 Revisão R1 (Dia 12)]] • [[CRONOGRAMA_ESTUDOS|📅 Cronograma]] • [[PAINEL_QUESTOES|📊 Painel de Questões]]
 
 > 🎯 **Foco Estratégico (TIER S — Altíssima Incidência):** Modo **`⚡ Estudo Reverso + Mapa Mental`** • PDF principal de **202 páginas** (`págs. 3–89` Teoria, `págs. 90–96` Resumo, `págs. 97–98` Mapa Mental, `págs. 99–202` Questões Comentadas).
 > **Divisão exata das baterias de questões no PDF:**

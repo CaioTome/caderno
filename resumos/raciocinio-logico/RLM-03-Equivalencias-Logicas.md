@@ -1,7 +1,7 @@
 # 🚀 Ramp-Up & Guia de Decorebas — Dia 06 (25/11/2026)
 ## 📐 Raciocínio Lógico-Matemático (RLM) — Aula 03: Equivalências Lógicas (*Mapa Mental + Bateria Pesada de Questões*)
 
-> **🔗 Navegação Rápida:** [[Dia-11-30.11-Rev-L8112-e-RLM03|🔁 Reforço (Dia 11)]] • [[RLM-02-Estruturas-Logicas-II|🚀 Base: RLM-02 (Estruturas II)]] • [[CRONOGRAMA_ESTUDOS|📅 Cronograma]] • [[PAINEL_QUESTOES|📊 Painel de Questões]]
+> **🔗 Navegação Rápida:** [[Dia-11-30.11-Rev-L8112-e-RLM03|🔁 Reforço (Dia 11)]] • [[Dia-12-01.12-Rev-RLM01-02-03|🔁 Revisão Misturada I–III (Dia 12)]] • [[RLM-02-Estruturas-Logicas-II|🚀 Base: RLM-02 (Estruturas II)]] • [[CRONOGRAMA_ESTUDOS|📅 Cronograma]] • [[PAINEL_QUESTOES|📊 Painel de Questões]]
 
 > 🎯 **Foco Estratégico:** **TIER S** (tema nº 1 de RLM em provas) • PDF de **173 págs** • Modo `🎯 Mapa Mental + Bateria Pesada de Questões`.
 > **Divisão real do PDF (extraída do sumário):**
