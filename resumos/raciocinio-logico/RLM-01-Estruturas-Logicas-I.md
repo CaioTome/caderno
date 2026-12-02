@@ -132,3 +132,14 @@ Na condicional $p \to q$, memorizem os nomes oficiais de cada lado:
      2. Traduzir frases em Português com **"mas", "nem", "somente se", "condição necessária/suficiente"** para símbolos lógicos;
      3. Descobrir o valor lógico de proposições compostas quando uma das parcelas é dada no enunciado.
 
+---
+
+## 📊 Resultado da Prática de Questões (`01/12/2026` — Dia 12 Real)
+
+- **Caderno:** [[Dia-12-01.12-Rev-RLM01-02-03|🔁 Dia-12-01.12-Rev-RLM01-02-03]] *(5 questões de `RLM-01` embaralhadas: Q02, Q05, Q08, Q12, Q15)*
+- **Placar:** **`3/5` (`60,0%`)** — acertos: Q02, Q08, Q15; erros/dúvidas: **Q05** (`C` × Gabarito `B`) e **Q12** (`❓` × Gabarito `D`).
+
+### 📌 Pontos de Revisão Sugeridos
+1. **`"p somente se q"` = `p → q` (`Q05`):** O `"somente se"` aponta para a **condição necessária** (lado direito). Logo, `p` (*Ana é engenheira*) é **condição suficiente** para `q` (*Bianca é arquiteta*), e `q` é **condição necessária** para `p` — nunca o inverso!
+2. **Condicional com antecedente falso (`F → F = V`, `Q12`):** Em `(B_falsa ∧ C_verdadeira) → M_falsa`, a conjunção no antecedente fica **`F ∧ V = F`**, portanto a condicional inteira é **`F → F = V`** (verdadeira!). Não dispense uma alternativa só porque o consequente é falso; cheque antes se o antecedente também não ficou falso!
+

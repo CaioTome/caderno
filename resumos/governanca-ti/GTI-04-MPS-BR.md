@@ -299,3 +299,11 @@ Enquanto **G e F** olham para **projetos individuais**, **E, D e C** padronizam 
    - **Prioridade 3 — CEBRASPE (pág. 48 a 59):** Modo *Flashcard de Velocidade* (Certo/Errado) para caçar palavras trocadas em 10 segundos.
 4. **Ao terminar:** Me envie os seus acertos e as questões que errou para montarmos o **Caderno de Erros** e marcarmos o `[x]` do **Dia 05** no [CRONOGRAMA_ESTUDOS.md](../../gestao/CRONOGRAMA_ESTUDOS.md)!
 
+### 🔁 Revisão `R1 (+7d)` — `01/12/2026` (Dia 12 Real)
+- **Caderno:** [[Dia-12-01.12-Rev-R1-GTI01-e-GTI04|🔁 Dia-12-01.12-Rev-R1-GTI01-e-GTI04]] *(5 questões de `GTI-04`: Q03, Q06, Q09, Q12, Q15)*
+- **Placar da Sessão:** **`4/5` (`80,0%`)** — acertos: Q03, Q06, Q12, Q15; erro: **Q09** (`E` × Gabarito `B`).
+- **Acumulado Atualizado:** **`15/20` (`75,0%`)**.
+- **Pontos de Revisão:**
+  1. **Escala `AP 1.1` a `AP 4.2` (`Q09`):** `AP 4.1` e `AP 4.2` (*análise/controle quantitativo*) caracterizam o **Nível B (Gerenciado Quantitativamente)**, e não o Nível E (`AP 3.1/3.2`).
+  2. **Gerência de Requisitos (`Q12` — acertada!):** Sim, **Gerência de Requisitos (`GRE`)** é do **Nível G (Parcialmente Gerenciado)**!
+

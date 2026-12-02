@@ -4,19 +4,17 @@
 
 ---
 
-## 🎯 Radar Atual — Problemas & Oportunidades (`30/11/2026`)
+## 🎯 Radar Atual — Problemas & Oportunidades (`01/12/2026`)
 
 ### 🔴 Problemas & Gargalos (Onde Agir nas Revisões)
-1. **Lei nº 8.112/1990 — RJU (`L8112-01`) subiu para `53,3%` (`8/15`), ainda abaixo da meta (`70%`):** No reforço de hoje (`30/11`), o rendimento saltou para **`4/5` (`80,0%`)** (único erro: `Q09` — literalidade do `Art. 76, p.ú.`, *"considerada no"* vs. *"acrescida do"*). **Ação:** manter a `R1 (+7d)` em `04/12` com mais `10–15` questões inéditas para consolidar acima de `70%`.
-2. **PMBOK 6ª Edição (`GTI-01`) com amostra pequena (`3/5` = `60,0%`):** Confusão pontual entre Grupo de Integração (`4.1 TAP`) vs. Escopo e fórmulas de Valor Agregado (`SPI = VA / VP`). **Ação:** completar mais 10–15 questões em `01/12` (`R1 +7d`).
-3. **Aula concluída no cronograma ainda sem placar registrado no [PAINEL_QUESTOES.md](PAINEL_QUESTOES.md):**
-   - **Raciocínio Lógico — Estruturas Lógicas I (`RLM-01`)** segue marcada `[x]` sem bateria registrada no painel (`R1` venceu em `28–29/11`).
-4. **Pendências antigas & `GTI-04 (R1)`:** Itens da Revisão #1 (`22/11`), Revisão #2 (`29/11`), checklist de **MPS.BR (`GTI-04`)** no Dia 05 do cronograma e `GTI-04 (R1)` prevista para hoje (`30/11`) seguem pendentes.
+1. **Lei nº 8.112/1990 — RJU (`L8112-01`) em `53,3%` (`8/15`), ainda abaixo da meta (`70%`):** Subiu de `40,0%` para `80,0%` no reforço de `30/11`, mas precisa de mais `10–15` questões inéditas na `R1 (+7d)` de `04/12` para consolidar acima de `70%`.
+2. **Estruturas Lógicas I (`RLM-01`) aferida com `60,0%` (`3/5`):** Amostra curta com 2 pontos cirúrgicos para corrigir: tradução de `"p somente se q"` (`Q05`) e condicional com antecedente falso `F → F = V` (`Q12`).
+3. **Pendências antigas:** Itens da Revisão #1 (`22/11`), Revisão #2 (`29/11`) e checklist de **MPS.BR (`GTI-04`)** no Dia 05 do cronograma seguem `[ ]`.
 
 ### 🟢 Oportunidades & Adiantamentos
-1. **Recuperação completa em `RLM-03` (`50,0%` → `72,7%`):** Gabarito **`5/5` (`100,0%`)** no reforço de hoje (`8/11` acumulado), superando a meta de `70%`!
-2. **Adiantamento de `LP-03` (`Classes de Palavras`) já concluída em `30/11`:** Com **`9/10` (`90,0%`)** (`4/5` `LP-03` + `5/5` `LP-17`), a aula prevista para amanhã (`01/12`) está fechada (`12/53`), abrindo janela livre amanhã para atacar **`GTI-01` (`R1 +7d`, 60%)** + **`RLM-04` (`Diagramas Lógicos`)** ou aferir **`RLM-01`**!
-3. **Estreia perfeita em `ES-01` (`10/10` = `100,0%`) e `LP-17` (`10/10` = `100,0%`):** Interpretação de Textos segue invicta via estratégia 50/50.
+1. **Salto em Governança de TI (`GTI-01`: `60,0%` → `73,3%` e `GTI-04`: `75,0%`):** `R1 (+7d)` concluída hoje (`12/15` = `80,0%`), zerando os dois alertas de Governança!
+2. **Núcleo de Lógica (`RLM-02`, `RLM-03`, `RLM-04`) acima de `80%`:** `RLM-04` gabaritada na estreia (`10/10` = `100,0%`, adiantada de `02/12` — `13/53` no cronograma!), `RLM-02` em `80,0%` (`12/15`) e `RLM-03` em `81,3%` (`13/16`).
+3. **Placar geral em alta (`140/178` = `78,7%`):** Subiu de `76,1%` para `78,7%` com `35/40` (`87,5%`) nas questões de hoje. Como `RLM-04` já foi fechada hoje, amanhã (`02/12`) abre janela para atacar **`GTI-02` (Processos / BPM)** com folga!
 
 ---
 
@@ -35,7 +33,7 @@
 | **Dia 09 — `28/11` (Sáb)** | **L8112-01** + **RLM-02** *(ambas já concluídas antes!)* | Criado [PLANO_REVISAO.md](PLANO_REVISAO.md) (`7/15/30`) e executada **Revisão `R1 (+7d)`** de **LTI-01 (IN 94/2022)** + **DC-01 (CF Art. 37–41)** (`20q` intercaladas) | `15/20` (`75,0%`: `8/10` LTI + `7/10` DC) • *`10:00–14:00` (`04:00` totais; líq. n/r)* | 🟢 **Em dia + Revisão R1 ativa** | **Positivo:** `IN 94/2022` mantém **`81,3%`** (`26/32`) após 7 dias! **Alerta:** reincidência em **Responsabilidade Objetiva (`Art. 37, §6º`)** em `DC-01`. |
 | **Dia 10 — `29/11` (Dom)** | **Revisão Espaçada #2:** `RLM-03` (`R1`) + `RLM-01` (`R1`) + Caderno de Erros | *Sem registro de estudo no dia* | *—* • *Horas n/r* | 🟡 **Saldo pendente** | Reforço de `RLM-03` e `L8112-01` absorvido pelo **Bloco 2** de segunda (`30/11`). |
 | **Dia 11 — `30/11` (Seg)** *(encerrado às `16:00`)* | **ES-01:** Conceitos de Eng. Software e Engenharia de Requisitos + `GTI-04` (`R1`) | Concluída **ES-01** (`10/10` = `100,0%`); concluído reforço **L8112-01 + RLM-03** (`9/10` = `90,0%`: `4/5` L8112 + `5/5` RLM-03); adiantada e concluída **LP-03 + LP-17** (`9/10` = `90,0%`: `4/5` LP-03 + `5/5` LP-17) | `28/30` (`93,3%` no dia) • *`07:30–10:27` / `14:00–16:00` (`04:57` totais; líq. n/r)* | 🟢 **Adiantado (`12/53` + `RLM-03` recuperada)** | **Positivo:** `ES-01` (`100%`), `RLM-03` (`100%` hoje, `72,7%` geral) e `LP-03` (`90%`) adiantada de `01/12`. **Atenção:** `Q03` da revisão repetiu `Dia-07 Q05`; fazer `GTI-01 (R1)` + `GTI-04 (R1)` amanhã. |
-| **Dia 12 — `01/12` (Ter)** *(em andamento — início `10:00`)* | **LP-03** *(já concluída em `30/11`!)* + `GTI-01` (`R1`) + `GTI-04` (`R1` saldo) | Preparados **Bloco 1** (**RLM-04 — Diagramas Lógicos**, adiantada de `02/12`) e **Bloco 2** (`10q` `RLM-04` + `15q` misturadas `RLM-01/02/03` + `15q` `R1` `GTI-01`/`GTI-04`), consolidados na raiz do site (`site/index.md`) | *Aguardando resolução (`40q`)* • *Início `10:00`* | 🟡 **Em andamento (adiantando `RLM-04`)** | **Oportunidade:** janela livre de `LP-03` usada para adiantar `RLM-04`, aferir `RLM-01` e zerar `R1` de `GTI-01`/`GTI-04`. |
+| **Dia 12 — `01/12` (Ter)** *(encerrado às `16:43`)* | **LP-03** *(já concluída em `30/11`!)* + `GTI-01` (`R1`) + `GTI-04` (`R1` saldo) | Concluída **RLM-04** (`10/10` = `100,0%`, adiantada de `02/12`); concluída **Rev. Misturada `RLM-01/02/03`** (`13/15` = `86,7%`); concluída **Rev. `R1` `GTI-01 + GTI-04`** (`12/15` = `80,0%`) | `35/40` (`87,5%` no dia) • *`10:00–11:20` / `15:30–16:43` (`02:33` bruto; `~02:33` líq.)* | 🟢 **Adiantado (`13/53` + `R1` zeradas)** | **Positivo:** `RLM-04` (`100%`), `RLM-02/03` (`100%` hoje) e `GTI-01` subiu para `73,3%`. **Atenção:** revisar `RLM-01` (`3/5` = `60%`: `"somente se"` e `F→F=V`) e EVM (`PV, EV, AC`). |
 
 ---
 
@@ -108,7 +106,11 @@
   - **Língua Portuguesa (`LP-03` + `LP-17` — adiantada de `01/12`):** Resumo [LP-03-Classes-de-Palavras.md](../resumos/lingua-portuguesa/LP-03-Classes-de-Palavras.md) + [Dia-11-30.11-Classes-Palavras-Interpretacao.md](../questoes/lingua-portuguesa/Dia-11-30.11-Classes-Palavras-Interpretacao.md) com **`9/10` (`90,0%`)** (`4/5` `LP-03` — erro em `Q03`, inversão Subst.+Adj.; `5/5` `LP-17`). Aula 03 marcada `[x]` no cronograma.
 - **Infraestrutura do Vault/Site:** Atualizado [AGENTS.md](../AGENTS.md) com a nova ordem de blocos e padronizados **wikilinks bidirecionais (`[[...]]`)** em todos os resumos e cadernos de questões, validados no build do Quartz (`v5.2.2`).
 
-### `Dia 12 — 01/12/2026 (Terça-feira)` *(em andamento — início `10:00`)*
-- **Foco:** Adiantamento de **Diagramas Lógicos** ([RLM-04-Diagramas-Logicos.md](../resumos/raciocinio-logico/RLM-04-Diagramas-Logicos.md)) no **Bloco 1** + **Bloco 2** com `40` questões inéditas (`10` `RLM-04`, `15` misturadas `RLM-01/02/03` e `15` `R1` `GTI-01 + GTI-04`).
-- **Painel do Dia:** Checklist consolidado criado na página inicial do site ([index.md](../site/index.md)) com metas de tempo, blocos e links diretos.
+### `Dia 12 — 01/12/2026 (Terça-feira)` *(encerrado às `16:43`)*
+- **Horário:** `10:00–11:20` (`01:20` líq.) + `15:30–16:43` (`01:13` bruto, cronômetro perdido à tarde) → **`02:33` totais (`~02:33` líquidos)**.
+- **Feito no dia (`35/40` = `87,5%`):**
+  - **Raciocínio Lógico (`RLM-04` — adiantada de `02/12`):** Resumo + [Dia-12-01.12-Diagramas-Logicos.md](../questoes/raciocinio-logico/Dia-12-01.12-Diagramas-Logicos.md) com **`10/10` (`100,0%`)**. Aula 04 marcada `[x]` no cronograma (`13/53`).
+  - **Revisão Misturada (`RLM-01/02/03`):** [Dia-12-01.12-Rev-RLM01-02-03.md](../questoes/revisoes/Dia-12-01.12-Rev-RLM01-02-03.md) com **`13/15` (`86,7%`)** — `RLM-02`: `5/5` (`80,0%` geral), `RLM-03`: `5/5` (`81,3%` geral) e `RLM-01` aferida pela 1ª vez: `3/5` (`60,0%`, erros em `Q05` e `Q12`).
+  - **Revisão `R1` Governança (`GTI-01` + `GTI-04`):** [Dia-12-01.12-Rev-R1-GTI01-e-GTI04.md](../questoes/revisoes/Dia-12-01.12-Rev-R1-GTI01-e-GTI04.md) com **`12/15` (`80,0%`)** — `GTI-01`: `8/10` (`73,3%` geral, superando `70%`!) e `GTI-04`: `4/5` (`75,0%` geral). Incluída tabela completa de **EVM (`PV, EV, AC, SPI, CPI`)** em [GTI-01-PMBOK-6.md](../resumos/governanca-ti/GTI-01-PMBOK-6.md).
+- **Painel do Dia:** Checklist consolidado na página inicial do site ([index.md](../site/index.md)) fechado com `100%` das tarefas concluídas.
 

@@ -162,3 +162,7 @@ Considere `(P → Q) ∨ (R ↔ P)` e analise:
 2. **Q02 — Precedência / Conectivo principal (`N-EO-X-SE-SSE`):** "Qual tipo de proposição é a fórmula" = identifique o **último conectivo** a ser executado fora dos parênteses (`~`, depois `∧`/`∨`, depois `⊻`, depois `→`, por último `↔`).
 3. **Q08 — Teste completo da linha falsa na condicional (`V → F`):** Não assumir que `(... → ~P)` é tautologia sem testar forçar consequente falso (`~P = F ⇒ P = V`) e verificar se existe valor de `Q` que torne o antecedente verdadeiro (`Q = F` torna `P ∧ ~Q = V`).
 4. **Próximo passo (`Equivalências Lógicas — RLM-03`):** Com a base de tabela-verdade e valoração consolidada agora, refazer 10–15 questões de `RLM-03` usando teste de valoração `V/F` para subir dos `50%` atuais.
+
+### 🔁 Revisão Misturada (`01/12/2026` — Dia 12 Real)
+- **Caderno:** [[Dia-12-01.12-Rev-RLM01-02-03|🔁 Dia-12-01.12-Rev-RLM01-02-03]] *(5 questões de `RLM-02`: Q01, Q04, Q07, Q10, Q13)*
+- **Placar da Sessão:** **`5/5` (`100,0%`)** — acumulado **`12/15` (`80,0%`)**.

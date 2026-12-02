@@ -166,6 +166,23 @@ Orgânica/Simples → Funcional → Matricial Fraca → Matricial Equilibrada �
   - **Reserva de Contingência:** para riscos **conhecidos/identificados** (*known-unknowns*); faz parte da **linha de base dos custos** e fica sob gestão do **GP**.
   - **Reserva Gerencial:** para riscos **desconhecidos** (*unknown-unknowns*); **não** integra a linha de base de custos (soma ao orçamento total) e exige aprovação gerencial/patrocinador.
 
+### D) Gerenciamento de Custos & Valor Agregado (EVM — *Earned Value Management*)
+> **Regra de Ouro:** **SEMPRE** coloque o **Valor Agregado (`EV` / `VA`) no numerador** (ou na esquerda das subtrações)!
+
+| Sigla | Nome | O que mede | Fórmula / Leitura Rápida |
+| :---: | :--- | :--- | :--- |
+| **`PV`** *(VP)* | **Valor Planejado** | Quanto deveria ter sido feito até hoje | Linha de base do cronograma |
+| **`EV`** *(VA)* | **Valor Agregado** | Quanto do trabalho **realmente foi entregue** | Valor orçado do trabalho executado |
+| **`AC`** *(CR)* | **Custo Real** | Quanto dinheiro **foi gasto de fato** | Custo real incorrido |
+| **`SV`** *(VPR)* | **Variação de Prazo** | Adianto/atraso em dinheiro | **`EV - PV`** (`< 0` = atrasado; `> 0` = adiantado) |
+| **`CV`** *(VC)* | **Variação de Custo** | Economia/estouro | **`EV - AC`** (`< 0` = acima do orçamento; `> 0` = abaixo) |
+| **`SPI`** *(IDP)* | **Índice de Desempenho de Prazo** | Eficiência de prazo | **`EV / PV`** (`< 1` = **atrasado**; `> 1` = adiantado) |
+| **`CPI`** *(IDC)* | **Índice de Desempenho de Custo** | Eficiência de custo | **`EV / AC`** (`< 1` = **acima do orçamento**; `> 1` = dentro) |
+
+- **Exemplo clássico de prova (`EV < PV` e `EV < AC`):** Se `PV = 500k`, `EV = 400k` e `AC = 600k`:
+  - **Prazo:** `EV (400k) < PV (500k)` → `SPI = 400/500 = 0,80 (< 1)` → **ATRASADO**!
+  - **Custo:** `EV (400k) < AC (600k)` → `CPI = 400/600 = 0,67 (< 1)` → **ACIMA DO ORÇAMENTO** (gastou 600k para entregar só 400k)!
+
 ---
 
 ## 5. 🚨 Raio-X FAPEC / Pegadinhas Clássicas do Tema
@@ -252,4 +269,13 @@ Orgânica/Simples → Funcional → Matricial Fraca → Matricial Equilibrada �
    - **`SPI = Valor Agregado (VA) / Valor Planejado (VP)`** (mede **prazo**): `SPI = 1,0 (100%)` = exatamente no prazo; `SPI = 0,5 (50%)` = entregando metade do previsto → levará o **dobro do tempo** se mantiver o ritmo.
    - **`CPI = Valor Agregado (VA) / Custo Real (CR)`** (mede **custo**): `< 1` = estouro de orçamento; `> 1` = abaixo do orçamento.
 3. **Pontos fortes:** você dominou bem as classes de dependências (`OB-AR-EX-IN`), processos de Cronograma e a diferença entre *Crashing* (mais custo/recurso, mantendo escopo) e *Fast-Tracking* (paralelismo).
+
+### 🔁 Revisão `R1 (+7d)` — `01/12/2026` (Dia 12 Real)
+- **Caderno:** [[Dia-12-01.12-Rev-R1-GTI01-e-GTI04|🔁 Dia-12-01.12-Rev-R1-GTI01-e-GTI04]] *(10 questões de `GTI-01`: Q01, Q02, Q04, Q05, Q07, Q08, Q10, Q11, Q13, Q14)*
+- **Placar da Sessão:** **`8/10` (`80,0%`)** — acertos: Q02, Q04, Q05, Q07, Q08, Q10, Q11, Q14; erros/dúvidas: **Q01** (`❓`) e **Q13** (`D` × Gabarito `B`).
+- **Acumulado Atualizado:** **`11/15` (`73,3%`)** *(subiu de `60,0%` para `73,3%`, superando a meta de `70%`!)*.
+- **Cálculo da Q04 (`VME` — acertada!):** $\text{VME} = (0{,}60 \times +500\text{ mil}) + (0{,}40 \times -500\text{ mil}) = 300 - 200 = \mathbf{+100\text{ mil}}$ *(Lucro de 100 mil reais)*.
+- **Pontos de Revisão:**
+  1. **Programa × Portfólio (`Q01`):** Gerenciamento de **Programas** foca nas interdependências entre projetos para resolver **restrições e conflitos** entre eles (`E`). Seleção de combinação ideal, alinhamento estratégico e ROI organizacional são papéis do **Portfólio** (`A, B, C, D`).
+  2. **EVM (`Q13`):** Adicionada tabela completa de **`PV, EV, AC, SPI, CPI`** na Seção 4D acima.
 

@@ -130,3 +130,11 @@
    - **Ataque direto:** resolva primeiro as **10 questões `A–E`** selecionadas em [[Dia-12-01.12-Diagramas-Logicos|📝 Caderno de Questões RLM-04 (Dia 12)]].
    - **Reforço no PDF (se necessário):** baterias **4.2** (`págs. 23–38`) e **4.4** (`págs. 46–67`), além dos PDFs extras de Quadrix da pasta de apoio.
 4. **Meta de hoje:** fechar **10 questões de `RLM-04`** + as **15 questões misturadas de `RLM-01/02/03`** ([[Dia-12-01.12-Rev-RLM01-02-03|🔁 Revisão Lógica I–III]]).
+
+---
+
+## 📊 Resultado da Prática de Questões (`01/12/2026` — Dia 12 Real)
+
+- **Caderno:** [[Dia-12-01.12-Diagramas-Logicos|📝 Dia-12-01.12-Diagramas-Logicos]]
+- **Placar:** **`10/10` (`100,0%`)** — gabarito completo na estreia (`Q01–Q10` certas).
+- **Próximo passo (`R1 +7d — 08/12`):** manter atenção em contrapositivas com quantificadores (`Q06`) e silogismos com *"nem todo"* (`Q09`) em baterias inéditas.

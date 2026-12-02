@@ -174,3 +174,7 @@
 - **Placar da Sessão:** **`5/5` (`100,0%`)** — acertos: Q02, Q04, Q06, Q08, Q10 (`D, D, A, B, E`).
 - **Acumulado Atualizado:** **`8/11` (`72,7%`)** *(recuperação completa de `50,0%` para `72,7%`, superando a meta de `70%`!)*.
 - **Destaque:** Domínio consolidado em contrapositiva (`Q02`), idempotência `~p → (p ∨ q) ≡ p ∨ q` (`Q04`), negação de conjunção em condicional (`Q06`), negação de `⊻` (`Q08`) e equivalência `a ↔ g ≡ g ⊻ ~a` (`Q10`).
+
+### 🔁 Revisão Misturada (`01/12/2026` — Dia 12 Real)
+- **Caderno:** [[Dia-12-01.12-Rev-RLM01-02-03|🔁 Dia-12-01.12-Rev-RLM01-02-03]] *(5 questões de `RLM-03`: Q03, Q06, Q09, Q11, Q14)*
+- **Placar da Sessão:** **`5/5` (`100,0%`)** — acumulado **`13/16` (`81,3%`)** *(segunda bateria seguida gabaritada!)*.

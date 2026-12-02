@@ -41,13 +41,13 @@
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :--- |
 | **LTI-01** | IN SGD/ME nº 94/2022 | `20/11` | `81,3%` *(26/32)* | `[x]` `28/11` *(8/10)* | `[ ]` `05/12` | `[ ]` `20/12` | Registro de Oportunidade (*Competitividade*) e Fiscal Técnico × Requisitante. |
 | **DC-01** | Adm. Pública (CF Art. 37–41) | `21/11` | `70,0%` *(14/20)* | `[x]` `28/11` *(7/10)* | `[ ]` `06/12` | `[ ]` `21/12` | Responsabilidade Objetiva (`§6º` — reincidente!), LC do ente no RPPS (`§4º-C`) e Paridade (`XII`). |
-| **RLM-01** | Estruturas Lógicas I | `21/11` | *Sem placar* 🟡 | `[ ]` `28/11` | `[ ]` `06/12` | `[ ]` `21/12` | Aferir com 10q `A–E` (proposições simples/compostas e conectivos). |
+| **RLM-01** | Estruturas Lógicas I | `21/11` | `60,0%` *(3/5)* 🟡 | `[x]` `01/12` *(aferida 3/5)* | `[ ]` `06/12` | `[ ]` `21/12` | `"p somente se q"` (`p→q`) e valoração `F → F = V` (`Q05, Q12`). |
 | **LP-17** | Interpretação de Textos | `22/11` | `100,0%` *(10/10)* | *(Treino contínuo 50/50)* | *(Contínuo)* | *(Contínuo)* | Mantida automaticamente via regra 50/50 em todas as aulas de LP. |
-| **GTI-04** | MPS.BR (Nível F) | `23/11` | `73,3%` *(11/15)* | `[ ]` `30/11` | `[ ]` `08/12` | `[ ]` `23/12` | `CP-F` (`AP 2.2`), `GQA` e os 5 processos do Nível F (`GPR/GQA/GPP/GCO/AQU`). |
-| **GTI-01** | PMBOK 6ª Edição | `24/11` | `60,0%` *(3/5)* 🟡 | `[ ]` `01/12` | `[ ]` `09/12` | `[ ]` `24/12` | Ampliar amostra (+10q): `4.1 TAP` (Integração) e fórmulas EVM (`SPI=VA/VP`). |
-| **RLM-03** | Equivalências Lógicas | `24/11` | **`72,7%`** *(8/11)* 🟢 | `[x]` `30/11` *(5/5 — reforço!)* | `[ ]` `09/12` | `[ ]` `24/12` | Consolidada! Manter contrapositiva, negação de `⊻` e distributiva em `R2`. |
+| **GTI-04** | MPS.BR (Nível F) | `23/11` | `75,0%` *(15/20)* | `[x]` `01/12` *(4/5)* | `[ ]` `08/12` | `[ ]` `23/12` | `AP 4.1/4.2` = Nível B (`Q09`), `CP-F` (`AP 2.2`) e 5 processos Nível F. |
+| **GTI-01** | PMBOK 6ª Edição | `24/11` | `73,3%` *(11/15)* 🟢 | `[x]` `01/12` *(8/10)* | `[ ]` `09/12` | `[ ]` `24/12` | Programa × Portfólio (`Q01`), EVM (`PV, EV, AC` — `Q13`) e `4.1 TAP`. |
+| **RLM-03** | Equivalências Lógicas | `24/11` | **`81,3%`** *(13/16)* 🟢 | `[x]` `30/11` *(5/5 + 5/5)* | `[ ]` `09/12` | `[ ]` `24/12` | Consolidada (`10/10` nas últimas 2 sessões)! |
 | **LP-15** | Coesão e Coerência | `25/11` | `80,0%` *(4/5)* | `[ ]` `02/12` | `[ ]` `10/12` | `[ ]` `25/12` | Pronome plural retomando dois antecedentes no singular (`Q03`). |
-| **RLM-02** | Estruturas Lógicas II | `25/11` | `70,0%` *(7/10)* | `[ ]` `02/12` | `[ ]` `10/12` | `[ ]` `25/12` | Proibição de simplificar `(p→q)∧(q→r)`, precedência `N-EO-X-SE-SSE` e teste `V→F`. |
+| **RLM-02** | Estruturas Lógicas II | `25/11` | `80,0%` *(12/15)* | `[x]` `01/12` *(5/5 — antecip.)* | `[ ]` `10/12` | `[ ]` `25/12` | Consolidada (`5/5` hoje)! |
 | **L8112-01** | Lei nº 8.112/1990 (RJU) | `27/11` | **`53,3%`** *(8/15)* 🔴 | `[ ]` `04/12` *(+7d — reforço 15q!)* | `[ ]` `12/12` | `[ ]` `27/12` | Subiu p/ `80%` no reforço (`4/5`); revisar `Art. 76 p.ú.` (*"considerada no"*), `Art. 68/97/137/144/148`. |
 
 ---
@@ -61,7 +61,7 @@
 | **`28/11`** | **Sáb** | **`LTI-01` (`R1 +7d`)** + **`DC-01` (`R1 +7d`)** — [Caderno 20q Intercaladas](../questoes/revisoes/Dia-09-28.11-Rev-R1-IN94-e-DC01.md) *(Concluída: `15/20`)* | *Sem aula nova (folga do adiantamento!)* |
 | **`29/11`** | **Dom** | *Sem registro de estudo (saldo transferido p/ `30/11` Bloco 2)* | *Revisão Espaçada #2* |
 | **`30/11`** | **Seg** *(Hoje!)* | ✅ **`L8112-01` + `RLM-03` — Reforço 10q** ([Caderno Bloco 2](../questoes/revisoes/Dia-11-30.11-Rev-L8112-e-RLM03.md): `9/10`!) • *`GTI-04` (`R1`) → transferida p/ `01/12`* | **Bloco 1:** `ES-01` (`10/10`) + **Adiantada:** `LP-03` (`9/10`) |
-| **`01/12`** | **Ter** | 🟡 **`GTI-01` PMBOK 6 (`R1 +7d` — +10q)** + **`GTI-04` MPS.BR (`R1`, saldo)** | *`LP-03` já concluída em `30/11` (janela p/ `RLM-04` ou `RLM-01`!)* |
+| **`01/12`** | **Ter** | ✅ **`GTI-01` + `GTI-04` (`12/15`)** + **`RLM-01/02/03` (`13/15`)** | **Adiantada:** `RLM-04` Diagramas Lógicos (`10/10`) |
 | **`02/12`** | **Qua** | **`RLM-02` Estruturas II (`R1 +7d`)** • `LP-15` *(opcional, 5 min)* | `RLM-04` Diagramas Lógicos |
 | **`03/12`** | **Qui** | *Folga de revisão (buffer se algo atrasou)* | `GTI-02` Processos (BPM) |
 | **`04/12`** | **Sex** | 🔴 **`L8112-01` Lei 8.112 (`R1 +7d` — 10q)** | `LP-04` Conjunção e Preposição |
@@ -84,7 +84,7 @@
 | :--- | :--- | :---: | :---: | :---: | :---: |
 | **ES-01** | Eng. Software — Conceitos e Requisitos | `30/11` | `07/12` | `15/12` | `30/12` |
 | **LP-03** | LP — Classes de Palavras *(adiantada!)* | `30/11` | `07/12` | `15/12` | `30/12` |
-| **RLM-04** | RLM — Diagramas Lógicos | `02/12` | `09/12` | `17/12` | `01/01` |
+| **RLM-04** | RLM — Diagramas Lógicos *(adiantada!)* | `01/12` | `08/12` | `16/12` | `31/12` |
 | **GTI-02** | GTI — Análise/Gestão de Processos (BPM) | `03/12` | `10/12` | `18/12` | `02/01` |
 | **LP-04** | LP — Conjunção e Preposição *(TIER S)* | `04/12` | `11/12` | `19/12` | `03/01` |
 | **L9784-02** | Lei nº 9.784/1999 *(TIER S)* | `05/12` | `12/12` | `20/12` | `04/01` |
