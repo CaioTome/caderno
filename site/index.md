@@ -8,15 +8,15 @@ title: 📚 Caderno de Estudos — UFMS (Analista de TI)
 
 ### ⏱️ Registro Rápido do Dia
 - **Hora Início:** `08:00` | **Pausa Almoço:** `—` | **Retorno Tarde:** `—` | **Fim:** `—` | **Líquido:** `—`
-- **Meta de Questões Hoje:** **`25 questões`** (`10` assunto novo + `15` revisões)
+- **Meta de Questões Hoje:** **`30 questões`** (`10` assunto novo + `20` revisões — padrão `10q/assunto`)
 
 ### 📚 Bloco 1 — Conteúdo Novo (`GTI-02`, adiantado de `03/12`)
 - [ ] Ler o Ramp-Up **[[GTI-02-Gestao-de-Processos-BPM|🚀 GTI-02 — Análise, Desenho, Desempenho, Transformação e Tecnologias de BPM]]** (`165 págs` • `Estudo Reverso`)
 - [ ] Consultar visualmente o Mapa Mental (`pág. 64` do PDF) e o Resumo (`págs. 57–63`) apenas se precisar
 
-### 🔁 Bloco 2 — Prática & Revisões Espaçadas (`25 questões`)
+### 🔁 Bloco 2 — Prática & Revisões Espaçadas (`30 questões`)
 - [ ] **Assunto Novo (`10q`):** Resolver **[[Dia-13-02.12-Gestao-de-Processos-BPM|📝 Caderno GTI-02 — Gestão de Processos / BPM (10q)]]**
-- [ ] **Revisão `R1 (+7d)` LP + Reforço Lógica (`15q`):** Resolver **[[Dia-13-02.12-Rev-R1-LP15-e-RLM01|🔁 Caderno R1 Coesão/Coerência (LP-15, 5q) + Interpretação (LP-17, 5q) + Reforço Lógica I (RLM-01, 5q)]]** *(meta: subir `RLM-01` dos `60,0%` atuais e fechar `R1` de `LP-15`)*
+- [ ] **Revisão (`20q` = `10q` LP 50/50 + `10q` Lógica Proposicional):** Resolver **[[Dia-13-02.12-Rev-R1-LP15-e-RLM01|🔁 Caderno R1 Coesão/Coerência (LP-15, 5q) + Interpretação (LP-17, 5q) + Lógica I–III (RLM-01/02/03, 10q)]]** *(foco nos gargalos de `RLM-01`)*
 - [ ] Enviar gabaritos marcados e tempo líquido para correção e fechamento do Dia 13
 
 ---

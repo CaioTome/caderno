@@ -12,17 +12,15 @@
 | **IN SGD/ME nº 94/2022** *(Dia 01 + R1 28/11)* | Legislação de TI | `26` | `32` | **81,3%** | [📄 Abrir](../resumos/legislacao-ti/LTI-01-IN-94-2022.md) |
 | **MPS.BR — MR-MPS-SW (Nível F + E/D/C)** *(3 sessões)* | Governança de TI | `15` | `20` | **75,0%** | [📄 Abrir](../resumos/governanca-ti/GTI-04-MPS-BR.md) |
 | **PMBOK 6ª Edição (Escopo, Cronograma, Riscos, PMO)** *(2 sessões)* | Governança de TI | `11` | `15` | **73,3%** | [📄 Abrir](../resumos/governanca-ti/GTI-01-PMBOK-6.md) |
-| **Equivalências Lógicas** *(3 sessões)* | Raciocínio Lógico | `13` | `16` | **81,3%** | [📄 Abrir](../resumos/raciocinio-logico/RLM-03-Equivalencias-Logicas.md) |
+| **Lógica Proposicional (`RLM-01/02/03` unificada)** *(I: `3/5` \| II: `12/15` \| III: `13/16`)* | Raciocínio Lógico | `28` | `36` | **77,8%** | [RLM-01](../resumos/raciocinio-logico/RLM-01-Estruturas-Logicas-I.md) • [02](../resumos/raciocinio-logico/RLM-02-Estruturas-Logicas-II.md) • [03](../resumos/raciocinio-logico/RLM-03-Equivalencias-Logicas.md) |
 | **Adm. Pública (Art. 37 a 41 CF/88)** *(2 sessões)* | Direito Const. | `14` | `20` | **70,0%** | [📄 Abrir](../resumos/legislacao/DC-01-Adm-Publica.md) |
-| **Estruturas Lógicas I** | Raciocínio Lógico | `3` | `5` | **60,0%** | [📄 Abrir](../resumos/raciocinio-logico/RLM-01-Estruturas-Logicas-I.md) |
-| **Estruturas Lógicas II** *(2 sessões)* | Raciocínio Lógico | `12` | `15` | **80,0%** | [📄 Abrir](../resumos/raciocinio-logico/RLM-02-Estruturas-Logicas-II.md) |
 | **Diagramas Lógicos (`RLM-04`)** | Raciocínio Lógico | `10` | `10` | **100,0%** | [📄 Abrir](../resumos/raciocinio-logico/RLM-04-Diagramas-Logicos.md) |
 | **Compreensão e Interpretação de Textos** *(2 sessões)* | Língua Portuguesa | `10` | `10` | **100,0%** | [📄 Abrir](../resumos/lingua-portuguesa/LP-17-Interpretacao-Textos.md) |
 | **Coesão e Coerência Textual** | Língua Portuguesa | `4` | `5` | **80,0%** | [📄 Abrir](../resumos/lingua-portuguesa/LP-15-Coesao-e-Coerencia.md) |
 | **Classes de Palavras (`LP-03`)** | Língua Portuguesa | `4` | `5` | **80,0%** | [📄 Abrir](../resumos/lingua-portuguesa/LP-03-Classes-de-Palavras.md) |
 | **Lei nº 8.112/1990 (Regime Jurídico Único — RJU)** *(2 sessões)* | Legislação | `8` | `15` | **53,3%** | [📄 Abrir](../resumos/legislacao/L8112-01-Regime-Juridico-Unico.md) |
 | **Conceitos e Engenharia de Requisitos (`ES-01`)** | Eng. de Software | `10` | `10` | **100,0%** | [📄 Abrir](../resumos/engenharia-software/ES-01-Conceitos-e-Requisitos.md) |
-| **TOTAL (com placar registrado)** | **13 conteúdos** | **`140`** | **`178`** | **78,7%** | — |
+| **TOTAL (com placar registrado)** | **11 blocos/conteúdos** | **`140`** | **`178`** | **78,7%** | — |
 
 ---
 

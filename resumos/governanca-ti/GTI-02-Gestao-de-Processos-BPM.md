@@ -201,5 +201,5 @@ Diagrama (baixo detalhe)  <  Mapa (médio detalhe)  <  Modelo (máximo detalhe)
    - **Pule** a leitura linear das `págs. 3–56` (este Ramp-Up já cobre 100% da teoria). Use o **Resumo (`págs. 57–63`)** e o **Mapa Mental (`pág. 64`)** apenas se precisar de consulta visual rápida.
 3. **Ataque Direto no Bloco 2:**
    - **Prioridade 1 (Assunto Novo — `10q`):** Resolva [[Dia-13-02.12-Gestao-de-Processos-BPM|📝 Caderno GTI-02 (10q inéditas A–E)]].
-   - **Prioridade 2 (Revisão do Dia — `15q`):** Resolva [[Dia-13-02.12-Rev-R1-LP15-e-RLM01|🔁 Revisão R1 LP-15 (5q) + LP-17 (5q) + Reforço RLM-01 (5q)]].
+   - **Prioridade 2 (Revisão do Dia — `20q`):** Resolva [[Dia-13-02.12-Rev-R1-LP15-e-RLM01|🔁 Revisão R1 LP-15 (5q) + LP-17 (5q) + Lógica Proposicional RLM-01/02/03 (10q)]].
    - **Reforço extra (opcional):** Bateria `2.6 FGV` (`págs. 120–141`) e `2.8 Instituto AOCP` (`págs. 147–165`).
