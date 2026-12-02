@@ -16,7 +16,7 @@
 | 10 | domingo | 29/11 | | | | | | 0 | |
 | 11 | segunda-feira | 30/11 | Bloco 1: ES-01 (Eng. Software & Requisitos) + Bloco 2: Caderno ES-01, Reforço L8112-01 + RLM-03 e LP-03 + LP-17 (50/50) | 07:30 | 10:27 | 14:00 | 16:00 | 04:57 | *n/r* |
 | 12 | terça-feira | 1/12 | Bloco 1: RLM-04 (Diagramas Lógicos) ✅ + Bloco 2: Caderno RLM-04 (10q), Rev. Misturada RLM-01/02/03 (15q) e Rev. R1 GTI-01 + GTI-04 (15q) ✅ | 10:00 | 11:20 | 15:30 | 16:43 | 02:33 | ~02:33 *(01:20 manhã + tarde s/ cron.)* |
-| 13 | quarta-feira | 2/12 | | | | | | 0 | |
+| 13 | quarta-feira | 2/12 | Bloco 1: GTI-02 (Gestão de Processos / BPM) + Bloco 2: Caderno GTI-02 (10q) e Rev. R1 LP-15 + LP-17 + RLM-01 (15q) *(em andamento)* | 08:00 | | | | 0 | |
 | 14 | quinta-feira | 3/12 | | | | | | 0 | |
 | 15 | sexta-feira | 4/12 | | | | | | 0 | |
 | 16 | sábado | 5/12 | | | | | | 0 | |

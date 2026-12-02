@@ -2,23 +2,22 @@
 title: 📚 Caderno de Estudos — UFMS (Analista de TI)
 ---
 
-# 🎯 Estudo de Hoje — Dia 12 (`01/12/2026` • Terça-feira)
+# 🎯 Estudo de Hoje — Dia 13 (`02/12/2026` • Quarta-feira)
 
 > *Painel diário de organização (reescrito a cada sessão; os resumos e cadernos de questões ficam salvos permanentemente em `resumos/` e `questoes/`).*
 
 ### ⏱️ Registro Rápido do Dia
-- **Hora Início:** `10:00` | **Pausa Almoço:** `11:20` | **Retorno Tarde:** `15:30` | **Fim:** `16:43` | **Líquido:** `~02:33` *(01:20 manhã + tarde s/ cronômetro)*
-- **Meta de Questões Hoje:** **`40 questões`** — **Concluído: `35/40` (`87,5%`)** ✅
+- **Hora Início:** `08:00` | **Pausa Almoço:** `—` | **Retorno Tarde:** `—` | **Fim:** `—` | **Líquido:** `—`
+- **Meta de Questões Hoje:** **`25 questões`** (`10` assunto novo + `15` revisões)
 
-### 📚 Bloco 1 — Conteúdo Novo (`RLM-04`, adiantado de `02/12`) ✅
-- [x] Ler o Ramp-Up **[[RLM-04-Diagramas-Logicos|🚀 RLM-04 — Diagramas Lógicos e Proposições Quantificadas]]** (`68 págs` • `Fast-Track`)
-- [x] Consultar visualmente o Mapa Mental (`4 págs` — Quadrado das Oposições e diagramas `A, E, I, O`) se necessário
+### 📚 Bloco 1 — Conteúdo Novo (`GTI-02`, adiantado de `03/12`)
+- [ ] Ler o Ramp-Up **[[GTI-02-Gestao-de-Processos-BPM|🚀 GTI-02 — Análise, Desenho, Desempenho, Transformação e Tecnologias de BPM]]** (`165 págs` • `Estudo Reverso`)
+- [ ] Consultar visualmente o Mapa Mental (`pág. 64` do PDF) e o Resumo (`págs. 57–63`) apenas se precisar
 
-### 🔁 Bloco 2 — Prática & Revisões Espaçadas (`40 questões`) ✅
-- [x] **Assunto Novo (`10/10` — `100,0%`):** Resolver **[[Dia-12-01.12-Diagramas-Logicos|📝 Caderno RLM-04 — Diagramas Lógicos (10q)]]**
-- [x] **Revisão Misturada Lógica I–III (`13/15` — `86,7%`):** Resolver **[[Dia-12-01.12-Rev-RLM01-02-03|🔁 Caderno Misturado RLM-01 + RLM-02 + RLM-03 (15q)]]** *(inclui aferição de `RLM-01`)*
-- [x] **Revisão `R1` Governança de TI (`12/15` — `80,0%`):** Resolver **[[Dia-12-01.12-Rev-R1-GTI01-e-GTI04|🔁 Caderno R1 PMBOK 6 (10q) + MPS.BR (5q)]]** *(`GTI-01` subiu para `73,3%` e `GTI-04` fechou `75,0%`)*
-- [x] Enviar gabaritos marcados e tempo líquido para correção e fechamento do Dia 12
+### 🔁 Bloco 2 — Prática & Revisões Espaçadas (`25 questões`)
+- [ ] **Assunto Novo (`10q`):** Resolver **[[Dia-13-02.12-Gestao-de-Processos-BPM|📝 Caderno GTI-02 — Gestão de Processos / BPM (10q)]]**
+- [ ] **Revisão `R1 (+7d)` LP + Reforço Lógica (`15q`):** Resolver **[[Dia-13-02.12-Rev-R1-LP15-e-RLM01|🔁 Caderno R1 Coesão/Coerência (LP-15, 5q) + Interpretação (LP-17, 5q) + Reforço Lógica I (RLM-01, 5q)]]** *(meta: subir `RLM-01` dos `60,0%` atuais e fechar `R1` de `LP-15`)*
+- [ ] Enviar gabaritos marcados e tempo líquido para correção e fechamento do Dia 13
 
 ---
 

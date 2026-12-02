@@ -142,7 +142,7 @@ Como os PDFs do curso trazem baterias divididas entre **CEBRASPE**, **FGV** e **
 ##### Dia 14 — 03/12/2026 (Quinta-feira) • *[Acumulado: 14/53 aulas]*
 - [ ] **⚡ TIER A (Base antes de BPMN!)** | **💻 TI - Específica — Governança de TI**: [📄 Aula 02 — Análise de processos /  desenho de processos /  gerenciamento de desempenho de processos /... (165 págs)](Mat%C3%A9rias/Governan%C3%A7a%20de%20TI%20para%20UFMS%20%28Analista%20de%20Tecnologia%20da%20Informa%C3%A7%C3%A3o_Gest%C3%A3o%20de%20Projetos%20de%20Software%29/2%20An%C3%A1lise%20de%20processos_%20desenho%20de%20processos_%20gerenciamento%20de%20desempenho%20de%20processos_%20transforma%C3%A7%C3%A3o%20de%20processos_%20tecnologias%20de....pdf)
   - 💡 **Modo `⚡ Estudo Reverso + Questões`:** Base conceitual de BPM (CBOK) antes da notação BPMN (`03`): ciclo de vida BPM, modelagem As-Is vs To-Be, indicadores de desempenho (KPIs) e transformação de processos.
-  - [ ] **Checklist da Aula:** Resolver bateria de questões comentadas do PDF principal e registrar erros/decorebas
+  - [ ] **Checklist da Aula:** [🚀 Resumo de Ramp-Up (Dia 13 Real — Adiantado)](../resumos/governanca-ti/GTI-02-Gestao-de-Processos-BPM.md) • Resolver bateria de questões comentadas do PDF principal e registrar erros/decorebas
 
 ##### Dia 15 — 04/12/2026 (Sexta-feira) • *[Acumulado: 15/53 aulas]*
 - [ ] **🔥 TIER S (Cadeia Gramatical 2/9)** | **📘 Básica — Língua Portuguesa**: [📄 Aula 04 — Classes de palavras /  conjunção e preposição (109 págs)](Mat%C3%A9rias/L%C3%ADngua%20Portuguesa%20para%20UFMS/4%20Classes%20de%20palavras_%20conjun%C3%A7%C3%A3o%20e%20preposi%C3%A7%C3%A3o.pdf)
