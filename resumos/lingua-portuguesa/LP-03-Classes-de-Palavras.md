@@ -108,8 +108,8 @@
 
 ## 📊 Resultado da Prática de Questões (`30/11/2026` — Dia 11 Real)
 
-- **Caderno:** [[Dia-11-30.11-Classes-Palavras-Interpretacao|📝 Dia-11-30.11-Classes-Palavras-Interpretacao]]
-- **Placar Total:** **`9/10` (`90,0%`)** — **`LP-03`: `4/5` (`80,0%`)** *(Q01, Q05, Q07, Q09 certas; erro em **Q03**)* | **`LP-17`: `5/5` (`100,0%`)**.
+- **Caderno 1 (`30/11`):** [[Dia-11-30.11-Classes-Palavras-Interpretacao|📝 Dia-11-30.11-Classes-Palavras-Interpretacao]] — **`9/10` (`90,0%`)** (`LP-03`: `4/5` = `80,0%` *(erro em **Q03**)* | `LP-17`: `5/5` = `100,0%`).
+- **Caderno 2 (`03/12` — Reforço `5q`):** [[Dia-14-03.12-Reforco-LP04-e-LP03|📝 Dia-14-03.12-Reforco-LP04-e-LP03]] — **`5/5` (`100,0%` 🟢)** (`Q11–Q15` gabaritadas) — **Acumulado `LP-03`: `9/10` (`90,0%`)**.
 
 ### 📌 Pontos de Revisão Sugeridos
 1. **Inversão Substantivo + Adjetivo com troca de classe (`Q03`):** Em *"diversas crônicas"* (pronome indefinido) × *"crônicas diversas"* (adjetivo), há mudança de **sentido e classe**. O mesmo ocorre em *"barbeiro turco"* (`barbeiro` = substantivo, `turco` = adjetivo) × *"turco barbeiro"* (`turco` = substantivo, `barbeiro` = adjetivo). Em *"pobre homem"* × *"homem pobre"* e *"grande sujeito"* × *"sujeito grande"*, muda apenas o sentido, mantendo a classe.

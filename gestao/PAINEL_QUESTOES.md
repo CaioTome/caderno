@@ -18,11 +18,11 @@
 | **Diagramas Lógicos (`RLM-04`)** | Raciocínio Lógico | `10` | `10` | **100,0%** | [📄 Abrir](../resumos/raciocinio-logico/RLM-04-Diagramas-Logicos.md) |
 | **Compreensão e Interpretação de Textos** *(4 sessões)* | Língua Portuguesa | `19` | `20` | **95,0%** | [📄 Abrir](../resumos/lingua-portuguesa/LP-17-Interpretacao-Textos.md) |
 | **Coesão e Coerência Textual** *(2 sessões)* | Língua Portuguesa | `9` | `10` | **90,0%** | [📄 Abrir](../resumos/lingua-portuguesa/LP-15-Coesao-e-Coerencia.md) |
-| **Classes de Palavras (`LP-03`)** | Língua Portuguesa | `4` | `5` | **80,0%** | [📄 Abrir](../resumos/lingua-portuguesa/LP-03-Classes-de-Palavras.md) |
-| **Conjunção e Preposição (`LP-04`)** | Língua Portuguesa | `2` | `5` | **40,0%** | [📄 Abrir](../resumos/lingua-portuguesa/LP-04-Conjuncao-e-Preposicao.md) |
+| **Classes de Palavras (`LP-03`)** *(2 sessões)* | Língua Portuguesa | `9` | `10` | **90,0%** | [📄 Abrir](../resumos/lingua-portuguesa/LP-03-Classes-de-Palavras.md) |
+| **Conjunção e Preposição (`LP-04`)** *(2 sessões)* | Língua Portuguesa | `10` | `15` | **66,7%** | [📄 Abrir](../resumos/lingua-portuguesa/LP-04-Conjuncao-e-Preposicao.md) |
 | **Lei nº 8.112/1990 (Regime Jurídico Único — RJU)** *(3 sessões)* | Legislação | `14` | `25` | **56,0%** | [📄 Abrir](../resumos/legislacao/L8112-01-Regime-Juridico-Unico.md) |
 | **Conceitos e Engenharia de Requisitos (`ES-01`)** | Eng. de Software | `10` | `10` | **100,0%** | [📄 Abrir](../resumos/engenharia-software/ES-01-Conceitos-e-Requisitos.md) |
-| **TOTAL (com placar registrado)** | **13 blocos/conteúdos** | **`179`** | **`228`** | **78,5%** | — |
+| **TOTAL (com placar registrado)** | **13 blocos/conteúdos** | **`192`** | **`243`** | **79,0%** | — |
 
 ---
 
@@ -50,3 +50,4 @@
 | `02/12` | **Revisão `R1`: `LP-15` + `LP-17` (50/50) + Lógica (`RLM-01/02/03`)** | `17/20` *(85,0%)* | 🟢 **`LP-15` fechou `5/5` (`90,0%` geral)**, **`RLM-02/03` invictas (`4/4` hoje)** e **`LP-17` (`4/5`, `93,3%` geral)**! 🟡 **`RLM-01` subiu p/ `63,6%` (`4/6` hoje):** revisar contrapositiva de condicional falsa (`Q12`) e disfarce da bicondicional (`Q15`). |
 | `03/12` | **Conjunção e Preposição + Interpretação (`LP-04` + `LP-17`)** | `7/10` *(70,0%)* | 🔴 **`LP-17` (`5/5` = `100%`, `95,0%` geral), mas `LP-04` isolado ficou em `2/5` (`40,0%`):** reforço `+24h` obrigatório antes de seguir na cadeia gramatical! Revisar coordenativas × subordinativas (`Q01`), `"agora"` adversativo (`Q05`) e `"sob"`/`"como"` (`Q07`). |
 | `03/12` | **Revisão `R1 (+7d)`: Lei nº 8.112/1990 (`L8112-01`)** | `6/10` *(60,0%)* | 🔴 **Subiu p/ `56,0%` (`14/25`), ainda abaixo de `70%`:** revisar Licenças `Arts. 84/86/91` (`Q04`), Prefeito `Art. 94` (`Q06`), Pós-graduação `Art. 96-A` (`Q07`) e dever de apuração `Art. 143` × afastamento preventivo `Art. 147` (`Q09`). |
+| `03/12` | **Lista Adicional PT-BR (`LP-04` 10q + `LP-03` 5q)** | `13/15` *(86,7%)* | 🟢 **`LP-03` fechou `5/5` (`90,0%` geral)!** 🟡 **`LP-04` recuperou p/ `8/10` (`80,0%` tarde; `66,7%` geral):** revisar `"e"` consecutivo/conclusivo (`Q06`) e preposição `"a"` antes de nome próprio sem artigo (`Q08`). |

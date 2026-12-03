@@ -62,7 +62,7 @@
 | **`30/11`** | **Seg** | ✅ **`L8112-01` + `RLM-03` — Reforço 10q** ([Caderno Bloco 2](../questoes/revisoes/Dia-11-30.11-Rev-L8112-e-RLM03.md): `9/10`!) • *`GTI-04` (`R1`) → transferida p/ `01/12`* | **Bloco 1:** `ES-01` (`10/10`) + **Adiantada:** `LP-03` (`9/10`) |
 | **`01/12`** | **Ter** | ✅ **`GTI-01` + `GTI-04` (`12/15`)** + **`RLM-01/02/03` (`13/15`)** | **Adiantada:** `RLM-04` Diagramas Lógicos (`10/10`) |
 | **`02/12`** | **Qua** | ✅ **`LP-15` + `LP-17` (`9/10`)** + **`RLM-01/02/03` (`8/10`)** ([Caderno 20q](../questoes/revisoes/Dia-13-02.12-Rev-R1-LP15-e-RLM01.md): `17/20`) | **Adiantada:** `GTI-02` Processos / BPM (`9/10`) |
-| **`03/12`** | **Qui** *(Hoje!)* | ✅ **`L8112-01` (`R1`: `6/10`)** • **Tarde (`13:30`):** releitura `8.112` + [Lista Adicional 15q (`LP-04` + `LP-03`)](../questoes/lingua-portuguesa/Dia-14-03.12-Reforco-LP04-e-LP03.md) | **Adiantada:** `LP-04` (`2/5` 🔴) + `LP-17` (`5/5`) = `7/10` |
+| **`03/12`** | **Qui** *(Hoje!)* | ✅ **`L8112-01` (`R1`: `6/10`)** + Releitura `8.112` ✅ + [Lista Adicional 15q (`LP-04` `8/10` + `LP-03` `5/5`)](../questoes/lingua-portuguesa/Dia-14-03.12-Reforco-LP04-e-LP03.md) ✅ | **Adiantada:** `LP-04` (`2/5` manhã → `8/10` tarde = `66,7%`) + `LP-17` (`5/5`) |
 | **`04/12`** | **Sex** | *Buffer / consolidação conforme desempenho da tarde* | `L9784-02` *(se fechar `LP-04` hoje)* |
 | **`05/12`** | **Sáb** | **`LTI-01` IN 94/2022 (`R2 +15d` — 10q)** | `L9784-02` Lei 9.784 + `ING-01` |
 | **`06/12`** | **Dom** | **`DC-01` (`R2 +15d` — 10q)** • Saldo Semana 3 | *Revisão Espaçada #3* |
@@ -85,7 +85,7 @@
 | **LP-03** | LP — Classes de Palavras *(adiantada!)* | `30/11` | `07/12` | `15/12` | `30/12` |
 | **RLM-04** | RLM — Diagramas Lógicos *(adiantada!)* | `01/12` | `08/12` | `16/12` | `31/12` |
 | **GTI-02** | GTI — Análise/Gestão de Processos (BPM) *(adiantada!)* | `02/12` | `09/12` | `17/12` | `01/01` |
-| **LP-04** | LP — Conjunção e Preposição *(TIER S — 🔴 Reforçar!)* | `03/12` | `10/12` *(+24h em `04/12`)* | `18/12` | `02/01` |
+| **LP-04** | LP — Conjunção e Preposição *(TIER S — `10/15` = `66,7%`)* | `03/12` | `10/12` *(reforço `8/10` em `03/12`)* | `18/12` | `02/01` |
 | **L9784-02** | Lei nº 9.784/1999 *(TIER S)* | `05/12` | `12/12` | `20/12` | `04/01` |
 | **ING-01** | Inglês — Noções Iniciais | `05/12` | `12/12` | `20/12` | `04/01` |
 | **ES-07** | Eng. Software — Scrum *(TIER S)* | `07/12` | `14/12` | `22/12` | `06/01` |

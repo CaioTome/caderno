@@ -4,16 +4,16 @@
 
 ---
 
-## 🎯 Radar Atual — Problemas & Oportunidades (`03/12/2026` — Parcial Manhã)
+## 🎯 Radar Atual — Problemas & Oportunidades (`03/12/2026` — Fechamento Dia 14)
 
 ### 🔴 Problemas & Gargalos (Onde Agir nas Revisões)
-1. **Lei nº 8.112/1990 — RJU (`L8112-01`) em `56,0%` (`14/25`), ainda abaixo da meta (`70%`):** Hoje na `R1` subiu de `53,3%` para `56,0%` (`6/10`), com erros concentrados em **Licenças (`Arts. 84/86/91`)**, **Prefeito (`Art. 94`)**, **Pós-graduação (`Art. 96-A`)** e **Dever de Apuração (`Art. 143`)**. **Ação imediata (hoje às `13:30`):** releitura focada no resumo/quadros da 8.112 + `10–15q` do PDF nos pontos errados.
-2. **Conjunção e Preposição (`LP-04`) em `40,0%` (`2/5`) — mascarada pelos `70%` da lista 50/50:** A média da lista pareceu `70%` apenas porque **`LP-17` fechou `5/5` (`100%`, `95,0%` geral)**! Em `LP-04` puro foram `3` erros em `5` questões (`Q01, Q05, Q07`). **Ação:** criada a lista adicional de `15q` sem interpretação (`10q LP-04 + 5q LP-03`) para resolver hoje à tarde após a releitura da `8.112`.
+1. **Lei nº 8.112/1990 — RJU (`L8112-01`) em `56,0%` (`14/25`), ainda abaixo da meta (`70%`):** Hoje na `R1` subiu de `53,3%` para `56,0%` (`6/10`), com erros concentrados em **Licenças (`Arts. 84/86/91`)**, **Prefeito (`Art. 94`)**, **Pós-graduação (`Art. 96-A`)** e **Dever de Apuração (`Art. 143`)**. Releitura dirigida realizada à tarde; manter prioridade 🔴 na `R2` (`12/12`).
+2. **Conjunção e Preposição (`LP-04`) recuperada para `66,7%` (`10/15`):** Após os `40,0%` (`2/5`) da manhã, a lista adicional da tarde fechou **`8/10` (`80,0%`)**, reduzindo o déficit para apenas 2 erros pontuais (`Q06` `"e"` consecutivo/conclusivo e `Q08` `"a"` preposição × artigo).
 3. **Subtópico `RLM-01` (`63,6%`, `7/11`) e `DC-01` (`70,0%`, `14/20`):** Manter no radar de `R2` (`06/12` para `DC-01`; `09/12` para `Lógica I–III`).
 
 ### 🟢 Oportunidades & Adiantamentos
 1. **`LP-17` (Interpretação de Textos) consolidada em `95,0%` (`19/20`) — pausa estratégica:** Diante da constância em 4 sessões (`95,0%`), `LP-17` foi **pausada** da intercalação 50/50 até a Sprint 4/simulados, liberando `100%` do foco de Português para gramática (`LP-04` e cadeia `05–12`).
-2. **`LP-04` adiantada (`15/53`):** Apesar da lacuna inicial em `LP-04`, o adiantamento garantiu a tarde livre (`13:30`) para atacar **`L8112-01`** + **Lista Adicional `15q` (`LP-04 + LP-03`)**.
+2. **`LP-03` em `90,0%` (`9/10`) e `LP-04` recuperada (`8/10` à tarde):** O adiantamento de `LP-04` (`15/53`) aliado à lista adicional de `15q` permitiu fechar o Dia 14 com **`26/35` (`74,3%`)** e **`04:02` líquidos** (`01:52` manhã + `02:10` tarde), liberando amanhã (`04/12`) para **`L9784-02`**.
 
 ---
 
@@ -34,7 +34,7 @@
 | **Dia 11 — `30/11` (Seg)** *(encerrado às `16:00`)* | **ES-01:** Conceitos de Eng. Software e Engenharia de Requisitos + `GTI-04` (`R1`) | Concluída **ES-01** (`10/10` = `100,0%`); concluído reforço **L8112-01 + RLM-03** (`9/10` = `90,0%`: `4/5` L8112 + `5/5` RLM-03); adiantada e concluída **LP-03 + LP-17** (`9/10` = `90,0%`: `4/5` LP-03 + `5/5` LP-17) | `28/30` (`93,3%` no dia) • *`07:30–10:27` / `14:00–16:00` (`04:57` totais; líq. n/r)* | 🟢 **Adiantado (`12/53` + `RLM-03` recuperada)** | **Positivo:** `ES-01` (`100%`), `RLM-03` (`100%` hoje, `72,7%` geral) e `LP-03` (`90%`) adiantada de `01/12`. **Atenção:** `Q03` da revisão repetiu `Dia-07 Q05`; fazer `GTI-01 (R1)` + `GTI-04 (R1)` amanhã. |
 | **Dia 12 — `01/12` (Ter)** *(encerrado às `16:43`)* | **LP-03** *(já concluída em `30/11`!)* + `GTI-01` (`R1`) + `GTI-04` (`R1` saldo) | Concluída **RLM-04** (`10/10` = `100,0%`, adiantada de `02/12`); concluída **Rev. Misturada `RLM-01/02/03`** (`13/15` = `86,7%`); concluída **Rev. `R1` `GTI-01 + GTI-04`** (`12/15` = `80,0%`) | `35/40` (`87,5%` no dia) • *`10:00–11:20` / `15:30–16:43` (`02:33` bruto; `~02:33` líq.)* | 🟢 **Adiantado (`13/53` + `R1` zeradas)** | **Positivo:** `RLM-04` (`100%`), `RLM-02/03` (`100%` hoje) e `GTI-01` subiu para `73,3%`. **Atenção:** revisar `RLM-01` (`3/5` = `60%`: `"somente se"` e `F→F=V`) e EVM (`PV, EV, AC`). |
 | **Dia 13 — `02/12` (Qua)** *(encerrado às `14:19`)* | **RLM-04** *(já concluída em `01/12`!)* + `RLM-02` (`R1`, já feita!) + `LP-15` (`R1`) | Concluída **GTI-02 (BPM)** (`9/10` = `90,0%`, adiantada de `03/12`); concluída **Rev. `20q`** (`LP-15`: `5/5`; `LP-17`: `4/5`; `Lógica I–III`: `8/10`) | `26/30` (`86,7%` no dia) • *`08:00–n/r` / `13:30–14:19` (`00:49` tarde líq.; manhã n/r)* | 🟢 **Adiantado (`14/53` + `R1` `LP-15` fechada)** | **Positivo:** `GTI-02` (`90%`), `LP-15` (`90%` geral), `RLM-02/03` (`100%` hoje). **Atenção:** `RLM-01` (`63,6%`) e `L8112-01` (`53,3%`) seguem como focos de reforço. |
-| **Dia 14 — `03/12` (Qui)** *(manhã `07:00–10:40`; retorno `13:30`)* | **GTI-02** *(já concluída em `02/12`!)* + Folga de revisão | **Manhã:** Adiantada **LP-04 + LP-17** (`7/10` = `70,0%`: `2/5` `LP-04` + `5/5` `LP-17`) e concluída **Rev. `R1` `L8112-01`** (`6/10` = `60,0%`) | `13/20` (`65,0%` manhã) • **Líquido manhã: `01:52`** *(`07:00–10:40`)* | 🔴 **Adiantado (`15/53`), mas alerta em `LP-04` (`40%`) e `L8112-01` (`56%`)** | **Atenção:** `LP-17` (`100%`) mascarou `LP-04` (`40%`)! À tarde (`13:30`): reler `8.112` + reforçar `LP-04` antes de abrir tema novo (`L9784-02`). |
+| **Dia 14 — `03/12` (Qui)** *(encerrado às `17:00`)* | **GTI-02** *(já concluída em `02/12`!)* + Folga de revisão | **Manhã:** Adiantada **LP-04 + LP-17** (`7/10`) e **Rev. `R1` `L8112-01`** (`6/10`). **Tarde:** Releitura `8.112` + **Lista Adicional `15q`** (`LP-04`: `8/10`; `LP-03`: `5/5`) | `26/35` (`74,3%` no dia) • **Líquido: `04:02`** *(`01:52` manhã + `02:10` tarde; `07:10` bruto)* | 🟢 **Adiantado (`15/53`) + `LP-04` recuperada (`8/10` tarde)** | **Positivo:** `LP-04` subiu para `80%` à tarde (`66,7%` geral) e `LP-03` fechou `5/5` (`90%` geral). **Atenção:** manter `L8112-01` (`56%`) como prioridade 🔴 na `R2` (`12/12`). |
 
 ---
 
@@ -115,14 +115,12 @@
   - **Revisão `R1` Governança (`GTI-01` + `GTI-04`):** [Dia-12-01.12-Rev-R1-GTI01-e-GTI04.md](../questoes/revisoes/Dia-12-01.12-Rev-R1-GTI01-e-GTI04.md) com **`12/15` (`80,0%`)** — `GTI-01`: `8/10` (`73,3%` geral, superando `70%`!) e `GTI-04`: `4/5` (`75,0%` geral). Incluída tabela completa de **EVM (`PV, EV, AC, SPI, CPI`)** em [GTI-01-PMBOK-6.md](../resumos/governanca-ti/GTI-01-PMBOK-6.md).
 - **Painel do Dia:** Checklist consolidado na página inicial do site ([index.md](../site/index.md)) fechado com `100%` das tarefas concluídas.
 
-### `Dia 14 — 03/12/2026 (Quinta-feira)` *(manhã encerrada às `10:40` • retorno `13:30`)*
-- **Horário:** `07:00–10:40` → **`01:52` líquidos pela manhã** *(retorno previsto às **`13:30`**)*.
-- **Feito pela manhã (`13/20` = `65,0%`):**
-  - **Língua Portuguesa (`LP-04` + `LP-17` — adiantada de `04/12`):** Resumo [LP-04-Conjuncao-e-Preposicao.md](../resumos/lingua-portuguesa/LP-04-Conjuncao-e-Preposicao.md) + [Dia-14-03.12-Conjuncao-Preposicao-Interpretacao.md](../questoes/lingua-portuguesa/Dia-14-03.12-Conjuncao-Preposicao-Interpretacao.md) com **`7/10` (`70,0%`)** — **`LP-17`: `5/5` (`100,0%`**, consolidado `19/20 = 95,0%`!) e **`LP-04`: `2/5` (`40,0%` 🔴)** *(acertos: Q03, Q09; erros: **Q01, Q05, Q07**)*. Aula 04 marcada `[x]` com alerta de reforço no cronograma (`15/53`).
+### `Dia 14 — 03/12/2026 (Quinta-feira)` *(encerrado às `17:00`)*
+- **Horário:** `07:00–10:40` (`01:52` líq.) + `13:30–17:00` (`02:10` líq.) → **`04:02` líquidos no dia** *(`07:10` totais)*.
+- **Feito no dia (`26/35` = `74,3%`):**
+  - **Língua Portuguesa (`LP-04` + `LP-17` — adiantada de `04/12`):** Resumo [LP-04-Conjuncao-e-Preposicao.md](../resumos/lingua-portuguesa/LP-04-Conjuncao-e-Preposicao.md) + [Dia-14-03.12-Conjuncao-Preposicao-Interpretacao.md](../questoes/lingua-portuguesa/Dia-14-03.12-Conjuncao-Preposicao-Interpretacao.md) com **`7/10` (`70,0%`)** — **`LP-17`: `5/5` (`100,0%`**, consolidado `19/20 = 95,0%`!) e **`LP-04`: `2/5` (`40,0%`)** *(acertos: Q03, Q09; erros: **Q01, Q05, Q07**)*. Aula 04 marcada `[x]` no cronograma (`15/53`).
   - **Revisão `R1 (+7d)` — Lei nº 8.112/1990 (`L8112-01`, adiantada de `04/12`):** [Dia-14-03.12-Rev-R1-L8112.md](../questoes/revisoes/Dia-14-03.12-Rev-R1-L8112.md) com **`6/10` (`60,0%` 🔴)** *(erros: **Q04, Q06, Q07 `?`, Q09**; consolidado subiu para **`14/25 = 56,0%`**)*.
-- **Plano para a tarde (`13:30`):**
-  1. Releitura dirigida da **Lei nº 8.112/1990** (focada em Licenças `Arts. 84/86/91`, Prefeito `Art. 94`, Pós-graduação `Art. 96-A` e PAD `Arts. 143–147`).
-  2. Resolver a lista adicional [Dia-14-03.12-Reforco-LP04-e-LP03.md](../questoes/lingua-portuguesa/Dia-14-03.12-Reforco-LP04-e-LP03.md) (`10q LP-04 + 5q LP-03`, já sem `LP-17`).
+  - **Tarde (`13:30–17:00`):** Releitura dirigida da **Lei nº 8.112/1990** (Licenças `Arts. 84/86/91`, Prefeito `Art. 94`, Pós-graduação `Art. 96-A` e PAD `Arts. 143–147`) + [Dia-14-03.12-Reforco-LP04-e-LP03.md](../questoes/lingua-portuguesa/Dia-14-03.12-Reforco-LP04-e-LP03.md) com **`13/15` (`86,7%`)** — **`LP-04`: `8/10` (`80,0%` 🟢**, acumulado `10/15 = 66,7%`, erros apenas em **Q06** e **Q08**) e **`LP-03`: `5/5` (`100,0%` 🟢**, acumulado `9/10 = 90,0%`).
 
 ### `Dia 13 — 02/12/2026 (Quarta-feira)` *(encerrado às `14:19`)*
 - **Horário:** Início `08:00` *(pausa do almoço não informada)* + `13:30–14:19` (`00:49` líquidos à tarde).
@@ -130,13 +128,4 @@
   - **Governança de TI (`GTI-02` — adiantada de `03/12`):** Resumo + [Dia-13-02.12-Gestao-de-Processos-BPM.md](../questoes/governanca-ti/Dia-13-02.12-Gestao-de-Processos-BPM.md) com **`9/10` (`90,0%`)** (erro único em `Q06`: `V/F` de indicadores). Aula 02 marcada `[x]` no cronograma (`14/53`).
   - **Revisão `20q` (`LP-15` + `LP-17` + Lógica `RLM-01/02/03`):** [Dia-13-02.12-Rev-R1-LP15-e-RLM01.md](../questoes/revisoes/Dia-13-02.12-Rev-R1-LP15-e-RLM01.md) com **`17/20` (`85,0%`)** — `LP-15`: `5/5` (`90,0%` geral); `LP-17`: `4/5` (`93,3%` geral, erro `Q06`); `Lógica Proposicional`: `8/10` (`RLM-01`: `4/6 = 66,7%`, erros `Q12` e `Q15`; `RLM-02`: `2/2`; `RLM-03`: `2/2` → consolidado `36/46` = `78,3%`).
 - **Painel do Dia:** Checklist consolidado na página inicial do site ([index.md](../site/index.md)) fechado com `100%` das tarefas concluídas.
-
-### `Dia 14 — 03/12/2026 (Quinta-feira)` *(manhã encerrada às `10:40` • retorno `13:30`)*
-- **Horário:** `07:00–10:40` → **`01:52` líquidos pela manhã** *(retorno previsto às **`13:30`**)*.
-- **Feito pela manhã (`13/20` = `65,0%`):**
-  - **Língua Portuguesa (`LP-04` + `LP-17` — adiantada de `04/12`):** Resumo [LP-04-Conjuncao-e-Preposicao.md](../resumos/lingua-portuguesa/LP-04-Conjuncao-e-Preposicao.md) + [Dia-14-03.12-Conjuncao-Preposicao-Interpretacao.md](../questoes/lingua-portuguesa/Dia-14-03.12-Conjuncao-Preposicao-Interpretacao.md) com **`7/10` (`70,0%`)** — **`LP-17`: `5/5` (`100,0%`**, consolidado `19/20 = 95,0%`!) e **`LP-04`: `2/5` (`40,0%` 🔴)** *(acertos: Q03, Q09; erros: **Q01, Q05, Q07**)*. Aula 04 marcada `[x]` com alerta de reforço no cronograma (`15/53`).
-  - **Revisão `R1 (+7d)` — Lei nº 8.112/1990 (`L8112-01`, adiantada de `04/12`):** [Dia-14-03.12-Rev-R1-L8112.md](../questoes/revisoes/Dia-14-03.12-Rev-R1-L8112.md) com **`6/10` (`60,0%` 🔴)** *(erros: **Q04, Q06, Q07 `?`, Q09**; consolidado subiu para **`14/25 = 56,0%`**)*.
-- **Plano para a tarde (`13:30`):**
-  1. Releitura dirigida da **Lei nº 8.112/1990** (focada em Licenças `Arts. 84/86/91`, Prefeito `Art. 94`, Pós-graduação `Art. 96-A` e PAD `Arts. 143–147`).
-  2. Resolver a lista adicional [Dia-14-03.12-Reforco-LP04-e-LP03.md](../questoes/lingua-portuguesa/Dia-14-03.12-Reforco-LP04-e-LP03.md) (`10q LP-04 + 5q LP-03`, já sem `LP-17`).
 

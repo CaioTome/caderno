@@ -7,8 +7,8 @@ title: 📚 Caderno de Estudos — UFMS (Analista de TI)
 > *Painel diário de organização (reescrito a cada sessão; os resumos e cadernos de questões ficam salvos permanentemente em `resumos/` e `questoes/`).*
 
 ### ⏱️ Registro Rápido do Dia
-- **Hora Início:** `07:00` | **Pausa Almoço:** `10:40` | **Retorno Tarde:** `13:30` *(prev.)* | **Fim:** `—` | **Líquido:** **`01:52`** *(manhã; tarde em andamento)*
-- **Meta de Questões Hoje (Manhã Concluída):** **`13/20` (`65,0%`)** — `LP-04 + LP-17`: `7/10` | `L8112-01 R1`: `6/10`
+- **Hora Início:** `07:00` | **Pausa Almoço:** `10:40` | **Retorno Tarde:** `13:30` | **Fim:** `17:00` | **Líquido:** **`04:02`** *(`01:52` manhã + `02:10` tarde)*
+- **Meta de Questões Hoje (Dia Fechado):** **`26/35` (`74,3%`)** — `LP-04 + LP-17`: `7/10` | `L8112-01 R1`: `6/10` | `Reforço LP-04 + LP-03`: `13/15` (`8/10` + `5/5`)
 
 ### 📚 Bloco 1 — Conteúdo Novo (`LP-04`, adiantado de `04/12` • `🔥 TIER S`) ✅
 - [x] Ler o Ramp-Up **[[LP-04-Conjuncao-e-Preposicao|🚀 LP-04 — Classes de Palavras: Conjunção e Preposição]]** (`109 págs` • `Decoreba de Tabela + Questões`)
@@ -18,10 +18,10 @@ title: 📚 Caderno de Estudos — UFMS (Analista de TI)
 - [x] **Assunto Novo (`7/10` — `LP-04`: `2/5` 🔴 | `LP-17`: `5/5` 🟢):** **[[Dia-14-03.12-Conjuncao-Preposicao-Interpretacao|📝 Caderno LP-04 + LP-17]]**
 - [x] **Revisão `R1` Prioridade 🔴 (`6/10` — `56,0%` geral):** **[[Dia-14-03.12-Rev-R1-L8112|🔁 Caderno R1 Lei nº 8.112/1990 — RJU]]**
 
-### 🎯 Bloco 3 — Plano da Tarde (`13:30`)
-- [ ] **1. Lei nº 8.112/1990 (Releitura Dirigida):** revisar os blocos de erro em [[L8112-01-Regime-Juridico-Unico|🚀 Resumo L8112-01]] + `págs. 148–164` do PDF (*Licenças `Arts. 84/86/91`, Mandato Eletivo `Art. 94`, Pós-graduação `Art. 96-A` e PAD `Arts. 143–147`*)
-- [ ] **2. Lista Adicional de Português (`15q` — sem Interpretação):** resolver **[[Dia-14-03.12-Reforco-LP04-e-LP03|📝 Lista Adicional PT-BR (`10q` LP-04 Conjunção/Preposição + `5q` LP-03 Classes de Palavras)]]** *(nota: `LP-17` pausada após `95,0%` até a Sprint 4)*
-- [ ] Enviar gabaritos marcados da lista adicional e tempo líquido da tarde para fechamento do Dia 14
+### 🎯 Bloco 3 — Plano da Tarde (`13:30–17:00` • `02:10` líq.) ✅
+- [x] **1. Lei nº 8.112/1990 (Releitura Dirigida):** revisar os blocos de erro em [[L8112-01-Regime-Juridico-Unico|🚀 Resumo L8112-01]] + `págs. 148–164` do PDF (*Licenças `Arts. 84/86/91`, Mandato Eletivo `Art. 94`, Pós-graduação `Art. 96-A` e PAD `Arts. 143–147`*)
+- [x] **2. Lista Adicional de Português (`15q` — `13/15` = `86,7%`):** **[[Dia-14-03.12-Reforco-LP04-e-LP03|📝 Lista Adicional PT-BR (`8/10` LP-04 + `5/5` LP-03)]]** *(nota: `LP-17` pausada após `95,0%` até a Sprint 4)*
+- [x] Enviar gabaritos marcados da lista adicional e tempo líquido da tarde para fechamento do Dia 14
 
 ---
 

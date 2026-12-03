@@ -167,10 +167,12 @@ Classe **invariável** que conecta palavras, inicia **orações reduzidas** e fo
 
 ## 📊 Resultado da Prática de Questões (`03/12/2026` — Dia 14 Real)
 
-- **Caderno:** [[Dia-14-03.12-Conjuncao-Preposicao-Interpretacao|📝 Dia-14-03.12-Conjuncao-Preposicao-Interpretacao]]
-- **Placar Geral da Lista 50/50:** **`7/10` (`70,0%`)** — **`LP-04`: `2/5` (`40,0%` 🔴 Reforçar!)** *(acertos: Q03, Q09; erros: **Q01, Q05, Q07**)* | **`LP-17`: `5/5` (`100,0%` 🟢)**.
+- **Caderno 1 (Manhã — Lista 50/50):** [[Dia-14-03.12-Conjuncao-Preposicao-Interpretacao|📝 Dia-14-03.12-Conjuncao-Preposicao-Interpretacao]] → **`7/10` (`70,0%`)** — **`LP-04`: `2/5` (`40,0%`)** *(acertos: Q03, Q09; erros: **Q01, Q05, Q07**)* | **`LP-17`: `5/5` (`100,0%` 🟢)**.
+- **Caderno 2 (Tarde — Reforço `10q` `LP-04`):** [[Dia-14-03.12-Reforco-LP04-e-LP03|📝 Dia-14-03.12-Reforco-LP04-e-LP03]] → **`8/10` (`80,0%` 🟢)** *(acertos: Q01–Q05, Q07, Q09, Q10; erros: **Q06, Q08**)* — **Acumulado `LP-04`: `10/15` (`66,7%`)**.
 
-### 📌 Pontos de Revisão Obrigatórios (`+24h` antes de seguir na Cadeia Gramatical)
-1. **`Q01` — Coordenativas × Subordinativas (`C` × Gabarito `E`):** *"porém"* é **coordenativa adversativa** (nunca subordinativa) e *"se"* é **subordinativa condicional** (nunca coordenativa). Fixar os grupos `A-A-A-C-E` (coordenativas) vs. `6C + FTP` (subordinativas).
-2. **`Q05` — Conectivos Polissêmicos: `"agora"` e `"porque"` (`E` × Gabarito `A`):** Nem sempre `"agora"` é advérbio de tempo; quando contrapõe o que se sabe ao que não se sabe (`= mas/porém`), tem valor de **oposição**. Já *"porque o despontar do Carnaval era um grito de alforria"* justifica a afirmação anterior (**explicação**).
-3. **`Q07` — Valores Semânticos das Preposições (`D` × Gabarito `A`):** Em *"sob qualquer ponto de vista"*, `"sob"` expressa perspectiva/**conformidade** (`= de acordo com`), não condição; em *"doenças como diarreia"*, `"como"` introduz exemplo isolado (**exemplificação**), não enumeração.
+### 📌 Pontos de Revisão (`+7d` e Consolidado)
+1. **`Q01` (Manhã) — Coordenativas × Subordinativas (`C` × Gabarito `E`):** *"porém"* é **coordenativa adversativa** (nunca subordinativa) e *"se"* é **subordinativa condicional** (nunca coordenativa). Fixar os grupos `A-A-A-C-E` (coordenativas) vs. `6C + FTP` (subordinativas).
+2. **`Q05` (Manhã) — Conectivos Polissêmicos: `"agora"` e `"porque"` (`E` × Gabarito `A`):** Nem sempre `"agora"` é advérbio de tempo; quando contrapõe o que se sabe ao que não se sabe (`= mas/porém`), tem valor de **oposição**. Já *"porque o despontar do Carnaval era um grito de alforria"* justifica a afirmação anterior (**explicação**).
+3. **`Q07` (Manhã) — Valores Semânticos das Preposições (`D` × Gabarito `A`):** Em *"sob qualquer ponto de vista"*, `"sob"` expressa perspectiva/**conformidade** (`= de acordo com`), não condição; em *"doenças como diarreia"*, `"como"` introduz exemplo isolado (**exemplificação**), não enumeração.
+4. **`Q06` (Tarde) — Valor Polissêmico de `"e"` (`E` × Gabarito `D`):** Em *"não entendi [...] e pedi que repetisse"*, `"e"` tem valor **consecutivo/conclusivo** (`= e, por isso`), equivalente a *"era gananciosa e [por isso] não queria gastar"* (**D**). Na **E** (*"sou eu, e muito eu"*), `"e"` expressa **ênfase/realce**.
+5. **`Q08` (Tarde) — Preposição × Artigo (`A` × Gabarito `E`):** Em *"recusou-se **a** responder **a** Lavínia que ela é **a** mais bela mulher"*: o 1º `"a"` é **preposição** (`recusar-se a`); o 2º `"a"` também é **preposição** (`responder a alguém` antes de nome próprio sem artigo — não há crase!); o 3º `"a"` é **artigo definido** determinando *"mulher"*.
