@@ -334,3 +334,13 @@
 - **Acumulado Atualizado:** **`8/15` (`53,3%`)** *(subiu de `40,0%` para `53,3%`)*.
 - **Ponto de Atenção (`Q09` — Art. 76, parágrafo único):** O texto literal da lei diz que a vantagem de função/cargo em comissão *"será **considerada no** cálculo do adicional de férias"*, e não *"acrescida do cálculo do adicional"* (pegadinha de literalidade em IV). Em `Art. 75`, lembrar sempre do horário noturno: **`22h` às `5h`** com **`+25%`** (não `6h` nem `50%`).
 
+### 🔁 Revisão `R1 (+7d)` (`03/12/2026` — Dia 14 Real)
+- **Caderno:** [[Dia-14-03.12-Rev-R1-L8112|🔁 Dia-14-03.12-Rev-R1-L8112]] *(10 questões inéditas)*
+- **Placar da Sessão:** **`6/10` (`60,0%`)** — acertos: Q01, Q02, Q03, Q05, Q08, Q10; erros: **Q04 (`A` × `E`), Q06 (`E` × `C`), Q07 (`?` × `A`), Q09 (`A` × `C`)**.
+- **Acumulado Atualizado:** **`14/25` (`56,0%`)** 🔴 *(subiu de `53,3%` para `56,0%`, mas ainda abaixo de `70%` — manter reforço cirúrgico!)*.
+- **Diagnóstico dos 4 Erros:**
+  1. **`Q04` — Licenças (`Arts. 84, 86, 91`):** Cônjuge (`Art. 84`) é **sem** remuneração; Atividade política (`Art. 86`) é **com** remuneração do registro até o 10º dia pós-eleição; LTIP (`Art. 91`) tem prazo de até **`3 anos`** (não 2).
+  2. **`Q06` — Mandato Eletivo de Prefeito (`Art. 94, II`):** Prefeito **sempre se afasta** do cargo efetivo (não acumula!), podendo **optar pela remuneração**. Quem acumula se houver compatibilidade de horários é apenas o **Vereador** (`Art. 94, III`).
+  3. **`Q07` — Pós-Graduação *Stricto Sensu* (`Art. 96-A`):** Memorizar os requisitos cumulativos: **`3 anos` (mestrado)**, **`4 anos` (doutorado e pós-doc)** incluindo estágio probatório, e carência de **`2 anos`** (mestrado/doutorado) ou **`4 anos`** (pós-doc) sem LTIP/capacitação/Art. 96-A. Na dúvida, a letra A reproduzia literalmente o `§ 1º`.
+  4. **`Q09` — Dever de Apurar (`Art. 143`) × Afastamento Preventivo (`Art. 147`):** Na letra A, *"poderá"* derruba a assertiva — a autoridade **é obrigada** a apurar imediatamente! O afastamento preventivo (`Art. 147`) é medida cautelar de até `60` dias (prorrogáveis por mais `60`) sem prejuízo da remuneração (`C`).
+

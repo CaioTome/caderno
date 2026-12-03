@@ -162,3 +162,15 @@ Classe **invariável** que conecta palavras, inicia **orações reduzidas** e fo
 2. **Mapa Mental:** [4.1 Mapa Mental — Conectivos.pdf](file:///home/caio/Documentos/github/00.caderno/materias/L%C3%ADngua%20Portuguesa%20para%20UFMS/Classes%20de%20palavras_%20conjun%C3%A7%C3%A3o%20e%20preposi%C3%A7%C3%A3o/4.1%20No%C3%A7%C3%B5es%20Iniciais%20de%20Conectivos%20-%20Mapa%20Mental%20-%20L%C3%ADngua%20Portuguesa%20%28Portugu%C3%AAs%29%20-%20Felipe%20Luccas%20-%20Conectivos.pdf)
 3. **O que ler / pular:** Leia este Ramp-Up e use as **págs. `102–107` (Resumo Oficial)** como folha de consulta rápida para memorizar as listas de conjunções; pule a teoria extensa se já acertar `≥ 80%` nas questões.
 4. **Ataque 50/50 (Bloco 2):** Resolva [[Dia-14-03.12-Conjuncao-Preposicao-Interpretacao|📝 Dia-14-03.12-Conjuncao-Preposicao-Interpretacao]] (5 questões inéditas de `LP-04` + 5 questões inéditas de `LP-17` intercaladas).
+
+---
+
+## 📊 Resultado da Prática de Questões (`03/12/2026` — Dia 14 Real)
+
+- **Caderno:** [[Dia-14-03.12-Conjuncao-Preposicao-Interpretacao|📝 Dia-14-03.12-Conjuncao-Preposicao-Interpretacao]]
+- **Placar Geral da Lista 50/50:** **`7/10` (`70,0%`)** — **`LP-04`: `2/5` (`40,0%` 🔴 Reforçar!)** *(acertos: Q03, Q09; erros: **Q01, Q05, Q07**)* | **`LP-17`: `5/5` (`100,0%` 🟢)**.
+
+### 📌 Pontos de Revisão Obrigatórios (`+24h` antes de seguir na Cadeia Gramatical)
+1. **`Q01` — Coordenativas × Subordinativas (`C` × Gabarito `E`):** *"porém"* é **coordenativa adversativa** (nunca subordinativa) e *"se"* é **subordinativa condicional** (nunca coordenativa). Fixar os grupos `A-A-A-C-E` (coordenativas) vs. `6C + FTP` (subordinativas).
+2. **`Q05` — Conectivos Polissêmicos: `"agora"` e `"porque"` (`E` × Gabarito `A`):** Nem sempre `"agora"` é advérbio de tempo; quando contrapõe o que se sabe ao que não se sabe (`= mas/porém`), tem valor de **oposição**. Já *"porque o despontar do Carnaval era um grito de alforria"* justifica a afirmação anterior (**explicação**).
+3. **`Q07` — Valores Semânticos das Preposições (`D` × Gabarito `A`):** Em *"sob qualquer ponto de vista"*, `"sob"` expressa perspectiva/**conformidade** (`= de acordo com`), não condição; em *"doenças como diarreia"*, `"como"` introduz exemplo isolado (**exemplificação**), não enumeração.

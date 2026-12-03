@@ -180,4 +180,5 @@ As alternativas erradas costumam cair em um destes vícios:
 - **`30/11/2026` (Dia 11):** `5/5` (`100,0%`) em [[Dia-11-30.11-Classes-Palavras-Interpretacao|📝 Dia-11]]
 - **`02/12/2026` (Dia 13):** **`4/5` (`80,0%`)** em [[Dia-13-02.12-Rev-R1-LP15-e-RLM01|🔁 Dia-13]] *(acertos: Q02, Q04, Q08, Q10; erro em **Q06**: `B` × Gabarito `E`)* → **Consolidado:** **`14/15` (`93,3%`)**.
   - **Atenção (`Q06` — FCC TRT-15 2025):** Quando o texto atribui a troca de palavras ao comportamento/preferência dos falantes (*"ganharam a preferência nacional"*), não é evolução *"espontânea"* (automática, sem agente), e sim conduzida por **influências culturais** (`E`).
+- **`03/12/2026` (Dia 14):** **`5/5` (`100,0%`)** em [[Dia-14-03.12-Conjuncao-Preposicao-Interpretacao|📝 Dia-14]] *(acertos: Q02, Q04, Q06, Q08, Q10)* → **Consolidado:** **`19/20` (`95,0%`)**.
 

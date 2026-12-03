@@ -7,17 +7,21 @@ title: 📚 Caderno de Estudos — UFMS (Analista de TI)
 > *Painel diário de organização (reescrito a cada sessão; os resumos e cadernos de questões ficam salvos permanentemente em `resumos/` e `questoes/`).*
 
 ### ⏱️ Registro Rápido do Dia
-- **Hora Início:** `07:00` | **Pausa Almoço:** `—` | **Retorno Tarde:** `—` | **Fim:** `—` | **Líquido:** *em andamento*
-- **Meta de Questões Hoje:** **`20 questões`** (`10q` Assunto Novo 50/50 + `10q` Revisão `R1` Prioridade 🔴)
+- **Hora Início:** `07:00` | **Pausa Almoço:** `10:40` | **Retorno Tarde:** `13:30` *(prev.)* | **Fim:** `—` | **Líquido:** **`01:52`** *(manhã; tarde em andamento)*
+- **Meta de Questões Hoje (Manhã Concluída):** **`13/20` (`65,0%`)** — `LP-04 + LP-17`: `7/10` | `L8112-01 R1`: `6/10`
 
-### 📚 Bloco 1 — Conteúdo Novo (`LP-04`, adiantado de `04/12` • `🔥 TIER S`)
-- [ ] Ler o Ramp-Up **[[LP-04-Conjuncao-e-Preposicao|🚀 LP-04 — Classes de Palavras: Conjunção e Preposição]]** (`109 págs` • `Decoreba de Tabela + Questões`)
-- [ ] Fixar as tabelas de conjunções (`A-A-A-C-E` e `6C + FTP`), parônimas (`porquanto × conquanto`, `na medida em que × à medida que`) e consultar o Resumo Oficial (`págs. 102–107`) ou Mapa Mental se precisar
+### 📚 Bloco 1 — Conteúdo Novo (`LP-04`, adiantado de `04/12` • `🔥 TIER S`) ✅
+- [x] Ler o Ramp-Up **[[LP-04-Conjuncao-e-Preposicao|🚀 LP-04 — Classes de Palavras: Conjunção e Preposição]]** (`109 págs` • `Decoreba de Tabela + Questões`)
+- [x] Fixar as tabelas de conjunções (`A-A-A-C-E` e `6C + FTP`), parônimas (`porquanto × conquanto`, `na medida em que × à medida que`) e consultar o Resumo Oficial (`págs. 102–107`)
 
-### 🔁 Bloco 2 — Prática & Revisões Espaçadas (`20 questões`)
-- [ ] **Assunto Novo (`10q` — Regra 50/50):** Resolver **[[Dia-14-03.12-Conjuncao-Preposicao-Interpretacao|📝 Caderno LP-04 (Conjunção e Preposição) + LP-17 (Interpretação)]]**
-- [ ] **Revisão `R1` Prioridade 🔴 (`10q` — adiantada de `04/12`):** Resolver **[[Dia-14-03.12-Rev-R1-L8112|🔁 Caderno R1 Lei nº 8.112/1990 — RJU]]** *(revisar tabelas de prazos/licenças/PAD em [[L8112-01-Regime-Juridico-Unico|🚀 Resumo L8112-01]] antes se precisar)*
-- [ ] Enviar gabaritos marcados e tempo líquido para correção e fechamento do Dia 14
+### 🔁 Bloco 2 — Prática & Revisões da Manhã (`13/20` — `65,0%`) ✅
+- [x] **Assunto Novo (`7/10` — `LP-04`: `2/5` 🔴 | `LP-17`: `5/5` 🟢):** **[[Dia-14-03.12-Conjuncao-Preposicao-Interpretacao|📝 Caderno LP-04 + LP-17]]**
+- [x] **Revisão `R1` Prioridade 🔴 (`6/10` — `56,0%` geral):** **[[Dia-14-03.12-Rev-R1-L8112|🔁 Caderno R1 Lei nº 8.112/1990 — RJU]]**
+
+### 🎯 Bloco 3 — Plano da Tarde (`13:30`)
+- [ ] **Releitura dirigida da Lei nº 8.112/1990** (foco nos erros: Licenças `Arts. 84/86/91`, Prefeito `Art. 94`, Pós-graduação `Art. 96-A` e PAD `Arts. 143–147` em [[L8112-01-Regime-Juridico-Unico|🚀 Resumo L8112-01]] + `págs. 148–164` do PDF)
+- [ ] **Reforço `+24h` de `LP-04` (`40,0%`):** revisar tabelas de conectivos + fazer bateria curta (`10q`) antes de seguir para `L9784-02` ou `LP-05`
+- [ ] Enviar tempo líquido da tarde para fechamento do Dia 14
 
 ---
 
