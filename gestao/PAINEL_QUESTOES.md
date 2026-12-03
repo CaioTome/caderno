@@ -1,6 +1,6 @@
 # 📊 Painel Consolidado de Questões & Desempenho — Concurso UFMS (FAPEC)
 
-> **Última atualização:** `01/12/2026` • **Fonte:** varredura automática dos resumos em `resumos/` e do [CRONOGRAMA_ESTUDOS.md](CRONOGRAMA_ESTUDOS.md).
+> **Última atualização:** `02/12/2026` • **Fonte:** varredura automática dos resumos em `resumos/` e do [CRONOGRAMA_ESTUDOS.md](CRONOGRAMA_ESTUDOS.md).
 > *(Nota: amostras pequenas como 5–6 questões servem como termômetro inicial; o ideal é acumular 25–40 questões por tópico.)*
 
 ---
@@ -12,15 +12,16 @@
 | **IN SGD/ME nº 94/2022** *(Dia 01 + R1 28/11)* | Legislação de TI | `26` | `32` | **81,3%** | [📄 Abrir](../resumos/legislacao-ti/LTI-01-IN-94-2022.md) |
 | **MPS.BR — MR-MPS-SW (Nível F + E/D/C)** *(3 sessões)* | Governança de TI | `15` | `20` | **75,0%** | [📄 Abrir](../resumos/governanca-ti/GTI-04-MPS-BR.md) |
 | **PMBOK 6ª Edição (Escopo, Cronograma, Riscos, PMO)** *(2 sessões)* | Governança de TI | `11` | `15` | **73,3%** | [📄 Abrir](../resumos/governanca-ti/GTI-01-PMBOK-6.md) |
-| **Lógica Proposicional (`RLM-01/02/03` unificada)** *(I: `3/5` \| II: `12/15` \| III: `13/16`)* | Raciocínio Lógico | `28` | `36` | **77,8%** | [RLM-01](../resumos/raciocinio-logico/RLM-01-Estruturas-Logicas-I.md) • [02](../resumos/raciocinio-logico/RLM-02-Estruturas-Logicas-II.md) • [03](../resumos/raciocinio-logico/RLM-03-Equivalencias-Logicas.md) |
+| **Gestão de Processos / BPM (`GTI-02`)** | Governança de TI | `9` | `10` | **90,0%** | [📄 Abrir](../resumos/governanca-ti/GTI-02-Gestao-de-Processos-BPM.md) |
+| **Lógica Proposicional (`RLM-01/02/03` unificada)** *(I: `7/11` `63,6%` \| II: `14/17` `82,4%` \| III: `15/18` `83,3%`)* | Raciocínio Lógico | `36` | `46` | **78,3%** | [RLM-01](../resumos/raciocinio-logico/RLM-01-Estruturas-Logicas-I.md) • [02](../resumos/raciocinio-logico/RLM-02-Estruturas-Logicas-II.md) • [03](../resumos/raciocinio-logico/RLM-03-Equivalencias-Logicas.md) |
 | **Adm. Pública (Art. 37 a 41 CF/88)** *(2 sessões)* | Direito Const. | `14` | `20` | **70,0%** | [📄 Abrir](../resumos/legislacao/DC-01-Adm-Publica.md) |
 | **Diagramas Lógicos (`RLM-04`)** | Raciocínio Lógico | `10` | `10` | **100,0%** | [📄 Abrir](../resumos/raciocinio-logico/RLM-04-Diagramas-Logicos.md) |
-| **Compreensão e Interpretação de Textos** *(2 sessões)* | Língua Portuguesa | `10` | `10` | **100,0%** | [📄 Abrir](../resumos/lingua-portuguesa/LP-17-Interpretacao-Textos.md) |
-| **Coesão e Coerência Textual** | Língua Portuguesa | `4` | `5` | **80,0%** | [📄 Abrir](../resumos/lingua-portuguesa/LP-15-Coesao-e-Coerencia.md) |
+| **Compreensão e Interpretação de Textos** *(3 sessões)* | Língua Portuguesa | `14` | `15` | **93,3%** | [📄 Abrir](../resumos/lingua-portuguesa/LP-17-Interpretacao-Textos.md) |
+| **Coesão e Coerência Textual** *(2 sessões)* | Língua Portuguesa | `9` | `10` | **90,0%** | [📄 Abrir](../resumos/lingua-portuguesa/LP-15-Coesao-e-Coerencia.md) |
 | **Classes de Palavras (`LP-03`)** | Língua Portuguesa | `4` | `5` | **80,0%** | [📄 Abrir](../resumos/lingua-portuguesa/LP-03-Classes-de-Palavras.md) |
 | **Lei nº 8.112/1990 (Regime Jurídico Único — RJU)** *(2 sessões)* | Legislação | `8` | `15` | **53,3%** | [📄 Abrir](../resumos/legislacao/L8112-01-Regime-Juridico-Unico.md) |
 | **Conceitos e Engenharia de Requisitos (`ES-01`)** | Eng. de Software | `10` | `10` | **100,0%** | [📄 Abrir](../resumos/engenharia-software/ES-01-Conceitos-e-Requisitos.md) |
-| **TOTAL (com placar registrado)** | **11 blocos/conteúdos** | **`140`** | **`178`** | **78,7%** | — |
+| **TOTAL (com placar registrado)** | **12 blocos/conteúdos** | **`166`** | **`208`** | **79,8%** | — |
 
 ---
 
@@ -44,3 +45,5 @@
 | `01/12` | **Diagramas Lógicos (`RLM-04`)** | `10/10` *(100,0%)* | 🟢 **Gabarito na estreia (`10/10`)!** Domínio sólido de negação de quantificadores, contrapositiva quantificada e diagramas de conjuntos. |
 | `01/12` | **Revisão Misturada: `RLM-01` + `RLM-02` + `RLM-03`** | `13/15` *(86,7%)* | 🟢 **`RLM-02` (`5/5` = `80%` geral) e `RLM-03` (`5/5` = `81,3%` geral) consolidadas!** 🟡 **`RLM-01` aferida (`3/5` = `60,0%`):** revisar `"somente se"` (`Q05`) e condicional com antecedente falso `F → F = V` (`Q12`). |
 | `01/12` | **Revisão `R1 (+7d)`: `GTI-01` (PMBOK 6) + `GTI-04` (MPS.BR)** | `12/15` *(80,0%)* | 🟢 **`GTI-01` subiu de `60%` para `73,3%` (`8/10` hoje)** e **`GTI-04` consolidou `75,0%` (`4/5` hoje)**! Revisar Programa × Portfólio (`Q01`), EVM (`PV, EV, AC` — `Q13`) e `AP 4.1/4.2` = Nível B (`Q09`). |
+| `02/12` | **Gestão de Processos / BPM (`GTI-02`)** | `9/10` *(90,0%)* | 🟢 **Excelente estreia (`9/10`)!** Único erro em `Q06` (`V/F` de indicadores): distinguir *Eficiência* (recursos) × *Eficácia* (objetivos) e lembrar que `KPI` exige **metas** definidas. |
+| `02/12` | **Revisão `R1`: `LP-15` + `LP-17` (50/50) + Lógica (`RLM-01/02/03`)** | `17/20` *(85,0%)* | 🟢 **`LP-15` fechou `5/5` (`90,0%` geral)**, **`RLM-02/03` invictas (`4/4` hoje)** e **`LP-17` (`4/5`, `93,3%` geral)**! 🟡 **`RLM-01` subiu p/ `63,6%` (`4/6` hoje):** revisar contrapositiva de condicional falsa (`Q12`) e disfarce da bicondicional (`Q15`). |

@@ -166,3 +166,7 @@ Considere `(P → Q) ∨ (R ↔ P)` e analise:
 ### 🔁 Revisão Misturada (`01/12/2026` — Dia 12 Real)
 - **Caderno:** [[Dia-12-01.12-Rev-RLM01-02-03|🔁 Dia-12-01.12-Rev-RLM01-02-03]] *(5 questões de `RLM-02`: Q01, Q04, Q07, Q10, Q13)*
 - **Placar da Sessão:** **`5/5` (`100,0%`)** — acumulado **`12/15` (`80,0%`)**.
+
+### 🔁 Revisão Lógica Proposicional (`02/12/2026` — Dia 13 Real)
+- **Caderno:** [[Dia-13-02.12-Rev-R1-LP15-e-RLM01|🔁 Dia-13-02.12-Rev-R1-LP15-e-RLM01]] *(2 questões de `RLM-02`: Q17, Q18)*
+- **Placar da Sessão:** **`2/2` (`100,0%`)** — acumulado **`14/17` (`82,4%`)**.

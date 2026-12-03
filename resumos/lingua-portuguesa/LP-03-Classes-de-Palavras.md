@@ -1,7 +1,7 @@
 # 🚀 Ramp-Up & Guia de Decorebas — Dia 11 Real (`30/11/2026`) | Cronograma: Dia 12 (`01/12/2026`)
 ## 📘 Língua Portuguesa (LP): Aula 03 — Classes de Palavras (Identificação, Classificação, Flexão e Emprego)
 
-> **🔗 Navegação Rápida:** [[Dia-11-30.11-Classes-Palavras-Interpretacao|📝 Caderno 50/50 (Dia 11)]] • *Próxima: LP-04 (Conjunções)* • [[CRONOGRAMA_ESTUDOS|📅 Cronograma]] • [[PAINEL_QUESTOES|📊 Painel de Questões]]
+> **🔗 Navegação Rápida:** [[Dia-11-30.11-Classes-Palavras-Interpretacao|📝 Caderno 50/50 (Dia 11)]] • [[LP-04-Conjuncao-e-Preposicao|➡️ Próxima: LP-04]] • [[CRONOGRAMA_ESTUDOS|📅 Cronograma]] • [[PAINEL_QUESTOES|📊 Painel de Questões]]
 
 > **🎯 Foco Estratégico (`🧱 Base Gramatical 1/9`):** O PDF tem **137 páginas**, sendo a maior parte baterias comentadas de **Adjetivo (`págs. 23–52`)** e **Advérbio (`págs. 81–103`)**, além de **Palavras Especiais (`págs. 120–125`)** e **Resumo Oficial (`págs. 126–137`)**.  
 > **Auditoria de Bancas:** **0 questões da Fundação de Apoio à Pesquisa, ao Ensino e à Cultura (FAPEC)** no PDF, mas excelente acervo da **FGV, VUNESP, FCC e Instituto AOCP**.  

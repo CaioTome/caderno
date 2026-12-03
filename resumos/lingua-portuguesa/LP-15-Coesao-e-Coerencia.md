@@ -175,3 +175,8 @@ As questões de reescritura avaliam **três critérios independentes** (e freque
 1. **Pronome no plural retomando dois antecedentes no singular (Q03):** Atenção a pronomes como `elas`/`eles` após duas perguntas ou dois termos coordenados (`lembrança` + `ficção` → `elas`), em vez de buscar um substantivo já no plural mais distante (`memórias`).
 2. **Coesão lexical por repetição vs. termo novo (Q01):** Palavra repetida no texto (`nome próprio` → `nomes`) estabelece coesão referencial/lexical; termo que surge pela primeira vez (`escolha`) é referente novo, sem anáfora anterior.
 3. **Manutenção de Interpretação (Aula 17):** Excelente precisão (`100%` nessa bateria); manter a prática intercalada nas próximas sessões de Português.
+
+### 🔁 Revisão `R1 (+7d)` — `02/12/2026` (Dia 13 Real)
+- **Caderno:** [[Dia-13-02.12-Rev-R1-LP15-e-RLM01|🔁 Dia-13-02.12-Rev-R1-LP15-e-RLM01]] *(5 ímpares de `LP-15`: Q01, Q03, Q05, Q07, Q09)*
+- **Placar da Sessão:** **`5/5` (`100,0%`)** — acumulado **`9/10` (`90,0%`)**.
+- **Nota (`Q01` — FGV TJ-RS 2020):** Para retomada próxima/recente usa-se **`esse(s)`** (e com 2ª pessoa *"que **você** está comprando"* → `esse`); **`aqueles`** indica distância remota.

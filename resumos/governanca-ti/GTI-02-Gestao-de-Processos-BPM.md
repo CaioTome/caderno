@@ -203,3 +203,13 @@ Diagrama (baixo detalhe)  <  Mapa (médio detalhe)  <  Modelo (máximo detalhe)
    - **Prioridade 1 (Assunto Novo — `10q`):** Resolva [[Dia-13-02.12-Gestao-de-Processos-BPM|📝 Caderno GTI-02 (10q inéditas A–E)]].
    - **Prioridade 2 (Revisão do Dia — `20q`):** Resolva [[Dia-13-02.12-Rev-R1-LP15-e-RLM01|🔁 Revisão R1 LP-15 (5q) + LP-17 (5q) + Lógica Proposicional RLM-01/02/03 (10q)]].
    - **Reforço extra (opcional):** Bateria `2.6 FGV` (`págs. 120–141`) e `2.8 Instituto AOCP` (`págs. 147–165`).
+
+---
+
+## 📊 Resultado da Prática de Questões (`02/12/2026` — Dia 13 Real)
+
+- **Caderno:** [[Dia-13-02.12-Gestao-de-Processos-BPM|📝 Dia-13-02.12-Gestao-de-Processos-BPM]]
+- **Placar:** **`9/10` (`90,0%`)** — acertos: `Q01–Q05`, `Q07–Q10`; erro único: **`Q06`** (`E` × Gabarito `B`).
+- **Ponto de Revisão (`Q06` — `V/F` de Indicadores):**
+  1. **Eficiência × Eficácia × Efetividade:** *Eficiência* mede **uso de recursos**; *Eficácia* mede **atingimento de objetivos** (independentemente dos recursos); *Efetividade* mede o **impacto real**.
+  2. **Construção de indicadores:** Todo `KPI` eficaz precisa de fórmula bem definida, relevância e **metas claras** (sem meta não há parâmetro de desempenho!).

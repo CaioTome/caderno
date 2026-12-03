@@ -143,3 +143,11 @@ Na condicional $p \to q$, memorizem os nomes oficiais de cada lado:
 1. **`"p somente se q"` = `p → q` (`Q05`):** O `"somente se"` aponta para a **condição necessária** (lado direito). Logo, `p` (*Ana é engenheira*) é **condição suficiente** para `q` (*Bianca é arquiteta*), e `q` é **condição necessária** para `p` — nunca o inverso!
 2. **Condicional com antecedente falso (`F → F = V`, `Q12`):** Em `(B_falsa ∧ C_verdadeira) → M_falsa`, a conjunção no antecedente fica **`F ∧ V = F`**, portanto a condicional inteira é **`F → F = V`** (verdadeira!). Não dispense uma alternativa só porque o consequente é falso; cheque antes se o antecedente também não ficou falso!
 
+### 🔁 Revisão Lógica Proposicional (`02/12/2026` — Dia 13 Real)
+- **Caderno:** [[Dia-13-02.12-Rev-R1-LP15-e-RLM01|🔁 Dia-13-02.12-Rev-R1-LP15-e-RLM01]] *(6 questões de `RLM-01`: Q11–Q16)*
+- **Placar da Sessão:** **`4/6` (`66,7%`)** — acertos: Q11, Q13, Q14, Q16; erros: **Q12** (`B` × `A`) e **Q15** (`❓` × `C`).
+- **Acumulado `RLM-01`:** **`7/11` (`63,6%`)** *(dentro do bloco unificado `RLM-01/02/03`: **`36/46` = `78,3%`**)*.
+- **Pontos de Revisão:**
+  1. **Contrapositiva de condicional FALSA (`Q12`):** Se $p \to q$ é **FALSA** ($V \to F$), sua contrapositiva $\sim q \to \sim p$ **também é FALSA** (equivalentes têm o mesmo valor lógico!). O que é obrigatoriamente verdadeiro é $p$ (`V`) e $\sim q$ (`V`).
+  2. **Disfarce da Bicondicional (`Q15`):** *"Se $p$, então $q$ **e** se $q$, então $p$"* $\equiv (p \to q) \land (q \to p) \equiv p \leftrightarrow q$ (**"$p$ se e somente se $q$"**).
+

@@ -178,3 +178,7 @@
 ### 🔁 Revisão Misturada (`01/12/2026` — Dia 12 Real)
 - **Caderno:** [[Dia-12-01.12-Rev-RLM01-02-03|🔁 Dia-12-01.12-Rev-RLM01-02-03]] *(5 questões de `RLM-03`: Q03, Q06, Q09, Q11, Q14)*
 - **Placar da Sessão:** **`5/5` (`100,0%`)** — acumulado **`13/16` (`81,3%`)** *(segunda bateria seguida gabaritada!)*.
+
+### 🔁 Revisão Lógica Proposicional (`02/12/2026` — Dia 13 Real)
+- **Caderno:** [[Dia-13-02.12-Rev-R1-LP15-e-RLM01|🔁 Dia-13-02.12-Rev-R1-LP15-e-RLM01]] *(2 questões de `RLM-03`: Q19, Q20)*
+- **Placar da Sessão:** **`2/2` (`100,0%`)** — acumulado **`15/18` (`83,3%`)** *(terceira bateria seguida sem erros!)*.
