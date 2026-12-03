@@ -70,7 +70,7 @@
 > - **Bloco 2 (Prática + Revisões):** Resolver os **exercícios das revisões vencidas/pendentes** (respeitando o teto de `45–60 min` e a regra de corte por notas `< 70%` em [gestao/PLANO_REVISAO.md](gestao/PLANO_REVISAO.md)) **+ o caderno de questões do assunto novo** estudado no Bloco 1.
 > - **Regra de Volume (`10q` no Dia 0 × Revisões `10q` por Assunto):**
 >   - **Dia 0 (`10q`):** Se nota no Dia 0 `≥ 80%`, `10 questões` são suficientes como linha de base (`Dia 0 10q + R1 10q + R2 10q + R3 10q` = `40` questões inéditas por tópico no ciclo completo). Se nota `< 70%` ou decoreba pura (`L8112`, `L9784`), aplicar reforço antes de considerar a base fechada.
->   - **Revisões (`10q` por assunto):** Cada assunto em revisão recebe **`10 questões inéditas`**. Quando o assunto revisado for **Língua Portuguesa**, dividir os `10` itens em **50/50** (`5q` do assunto revisado + `5q` de Compreensão e Interpretação de Textos `LP-17`).
+>   - **Revisões (`10q` por assunto):** Cada assunto em revisão recebe **`10 questões inéditas`**. *(Regra 50/50 de `LP-17` pausada a partir de `03/12/2026` após `LP-17` atingir `95,0%` (`19/20`), focando 100% em gramática até a Sprint 4.)*
 >   - **Agrupamento de Lógica Proposicional (`RLM-01 + RLM-02 + RLM-03`):** *Estruturas Lógicas I (`RLM-01`)*, *Estruturas Lógicas II (`RLM-02`)* e *Equivalências Lógicas (`RLM-03`)* formam **uma única matéria/bloco de revisão (`Lógica Proposicional`)** nos planos e revisões *(mantendo nos diagnósticos a proporção de erros por subtópico para não mascarar lacunas pontuais)*.
 
 1. **Identificar a Aula & Dia Real:** Conferir em [gestao/CRONOGRAMA_ESTUDOS.md](gestao/CRONOGRAMA_ESTUDOS.md) a aula solicitada/pendente e verificar em [gestao/DIARIO_ESTUDOS.md](gestao/DIARIO_ESTUDOS.md) e [gestao/CONTROLE_HORAS.md](gestao/CONTROLE_HORAS.md) qual é o `Dia-XX` real de hoje.
@@ -79,8 +79,8 @@
    - Seguir [.agent/skills/skill-questoes.md](.agent/skills/skill-questoes.md): **10 questões no formato FAPEC (`A–E`)**, com checkboxes `- [ ]`, link bidirecional no topo para o resumo (`[[...]]`) e **gabarito seco no final (sem comentários)**, salvas em `questoes/<disciplina>/Dia-XX-DD.MM-<Tema>.md` (atualizando o resumo com o wikilink do caderno criado).
    - Se houver revisões vencidas/pendentes em [gestao/PLANO_REVISAO.md](gestao/PLANO_REVISAO.md), incluir os exercícios de revisão no Bloco 2 junto à prática do tema do dia.
    - *(Se o candidato pedir prática interativa no chat em vez de caderno, enviar 1 questão por vez sem gabarito, conforme seção 5 de `skill-resumo.md`.)*
-4. **Regra Especial de Língua Portuguesa:**
-   - **Sempre** que a matéria do dia for **Língua Portuguesa**, intercalar **50% de questões do assunto do dia + 50% de Compreensão e Interpretação de Textos (Aula 17)**, pois Interpretação equivale a ~40% da prova de Português.
+4. **Regra Especial de Língua Portuguesa (`LP-17` Pausada desde `03/12/2026`):**
+   - A intercalação 50/50 com **Compreensão e Interpretação de Textos (`LP-17`)** foi **temporariamente suspensa** a pedido do candidato após atingir **`19/20` (`95,0%`)** em 4 sessões, liberando `100%` das questões de Português para o fechamento da cadeia gramatical (`LP-04` a `LP-12`). Retomar `LP-17` apenas nos simulados da **Sprint 4 (`11–15/01`)**.
 5. **Fechamento da Sessão (após o candidato responder):**
    - Aplicar integralmente [.agent/skills/skill-professor.md](.agent/skills/skill-professor.md): avaliar respostas e opiniões com imparcialidade, elogiar apenas mérito real, dissecar exatamente onde o raciocínio quebrou e ensinar como corrigir (com mnemônicos para decorebas).
    - Registrar no próprio caderno em `questoes/<disciplina>/Dia-XX-DD.MM-<Tema>.md` as alternativas escolhidas (`[x]`, `✅`/`❌`), o placar no cabeçalho e o histórico na tabela final.

@@ -19,9 +19,9 @@ title: 📚 Caderno de Estudos — UFMS (Analista de TI)
 - [x] **Revisão `R1` Prioridade 🔴 (`6/10` — `56,0%` geral):** **[[Dia-14-03.12-Rev-R1-L8112|🔁 Caderno R1 Lei nº 8.112/1990 — RJU]]**
 
 ### 🎯 Bloco 3 — Plano da Tarde (`13:30`)
-- [ ] **Releitura dirigida da Lei nº 8.112/1990** (foco nos erros: Licenças `Arts. 84/86/91`, Prefeito `Art. 94`, Pós-graduação `Art. 96-A` e PAD `Arts. 143–147` em [[L8112-01-Regime-Juridico-Unico|🚀 Resumo L8112-01]] + `págs. 148–164` do PDF)
-- [ ] **Reforço `+24h` de `LP-04` (`40,0%`):** revisar tabelas de conectivos + fazer bateria curta (`10q`) antes de seguir para `L9784-02` ou `LP-05`
-- [ ] Enviar tempo líquido da tarde para fechamento do Dia 14
+- [ ] **1. Lei nº 8.112/1990 (Releitura Dirigida):** revisar os blocos de erro em [[L8112-01-Regime-Juridico-Unico|🚀 Resumo L8112-01]] + `págs. 148–164` do PDF (*Licenças `Arts. 84/86/91`, Mandato Eletivo `Art. 94`, Pós-graduação `Art. 96-A` e PAD `Arts. 143–147`*)
+- [ ] **2. Lista Adicional de Português (`15q` — sem Interpretação):** resolver **[[Dia-14-03.12-Reforco-LP04-e-LP03|📝 Lista Adicional PT-BR (`10q` LP-04 Conjunção/Preposição + `5q` LP-03 Classes de Palavras)]]** *(nota: `LP-17` pausada após `95,0%` até a Sprint 4)*
+- [ ] Enviar gabaritos marcados da lista adicional e tempo líquido da tarde para fechamento do Dia 14
 
 ---
 

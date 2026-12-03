@@ -23,7 +23,7 @@
 
 1. **Bloco 2 Fixo no Dia (`45` a `60` minutos):** Priorize iniciar o dia pelo **conteúdo novo** (**Bloco 1**). Em seguida, no **Bloco 2**, execute os **exercícios das revisões vencidas** abaixo junto às questões do assunto do dia. **Nunca deixe a revisão passar de 1h em dias úteis** para não travar o avanço do edital.
 2. **Protocolo por Etapa (Padrão: `10` questões por assunto — sempre Recuperação Ativa!):**
-   - **Regra fixa de volume (`10q/assunto`):** Toda revisão usa **`10` questões inéditas por assunto**. Quando o assunto for **Língua Portuguesa**, dividir os `10` itens em **50/50** (`5q` do assunto revisado + `5q` de `LP-17` Interpretação). **`RLM-01`, `RLM-02` e `RLM-03` são unificadas como uma única matéria (`Lógica Proposicional`)**.
+   - **Regra fixa de volume (`10q/assunto`):** Toda revisão usa **`10` questões inéditas por assunto**. *(A intercalação 50/50 com `LP-17` Interpretação foi **pausada em `03/12/2026`** após `LP-17` atingir **`95,0%` (`19/20`)**, liberando `100%` da carga de Português para gramática até a Sprint 4.)* **`RLM-01`, `RLM-02` e `RLM-03` são unificadas como uma única matéria (`Lógica Proposicional`)**.
    - **🚨 `+24h` (Opcional / Obrigatório só se nota `< 65%`):** Reforço imediato de `10` questões inéditas + revisão cirúrgica dos erros.
    - **`R1 (+7 dias)` — `15 a 25 min`:** Passar o olho nas tabelas de decoreba do resumo + **`10` questões inéditas**.
    - **`R2 (+15 dias)` — `20 a 30 min`:** Ir direto nos pontos de erro/dúvida registrados no resumo + **`10` questões inéditas** do PDF.
@@ -43,7 +43,7 @@
 | **LTI-01** | IN SGD/ME nº 94/2022 | `20/11` | `81,3%` *(26/32)* | `[x]` `28/11` *(8/10)* | `[ ]` `05/12` | `[ ]` `20/12` | Registro de Oportunidade (*Competitividade*) e Fiscal Técnico × Requisitante. |
 | **DC-01** | Adm. Pública (CF Art. 37–41) | `21/11` | `70,0%` *(14/20)* | `[x]` `28/11` *(7/10)* | `[ ]` `06/12` | `[ ]` `21/12` | Responsabilidade Objetiva (`§6º` — reincidente!), LC do ente no RPPS (`§4º-C`) e Paridade (`XII`). |
 | **RLM-01/02/03** | Lógica Proposicional *(Estruturas I, II e Equivalências)* | `21–25/11` | **`78,3%`** *(36/46 — I: `63,6%`, II: `82,4%`, III: `83,3%`)* 🟢 | `[x]` `01/12` *(13/15)* | `[ ]` `09/12` | `[ ]` `24/12` | Focar `RLM-01` (`"somente se"`, `F→F=V`, contrapositiva de falsa, bicondicional) nas `10q`! |
-| **LP-17** | Interpretação de Textos | `22/11` | `95,0%` *(19/20)* | *(Treino contínuo 50/50)* | *(Contínuo)* | *(Contínuo)* | Mantida automaticamente via regra 50/50 em todas as aulas/revisões de LP. |
+| **LP-17** | Interpretação de Textos | `22/11` | `95,0%` *(19/20)* | *(Pausada — `95%`!)* | *(Sprint 4)* | *(Sprint 4)* | Consolidada (`95,0%` em 4 sessões); pausada a partir de `03/12` até os simulados da Sprint 4. |
 | **GTI-04** | MPS.BR (Nível F) | `23/11` | `75,0%` *(15/20)* | `[x]` `01/12` *(4/5)* | `[ ]` `08/12` | `[ ]` `23/12` | `AP 4.1/4.2` = Nível B (`Q09`), `CP-F` (`AP 2.2`) e 5 processos Nível F. |
 | **GTI-01** | PMBOK 6ª Edição | `24/11` | `73,3%` *(11/15)* 🟢 | `[x]` `01/12` *(8/10)* | `[ ]` `09/12` | `[ ]` `24/12` | Programa × Portfólio (`Q01`), EVM (`PV, EV, AC` — `Q13`) e `4.1 TAP`. |
 | **LP-15** | Coesão e Coerência | `25/11` | `90,0%` *(9/10)* | `[x]` `02/12` *(5/5 + 4/5 LP-17)* | `[ ]` `10/12` | `[ ]` `25/12` | Consolidada! Pronome `esse` × `aquele` (`Q01`) e retomada no plural (`Dia-06 Q03`). |
@@ -62,11 +62,11 @@
 | **`30/11`** | **Seg** | ✅ **`L8112-01` + `RLM-03` — Reforço 10q** ([Caderno Bloco 2](../questoes/revisoes/Dia-11-30.11-Rev-L8112-e-RLM03.md): `9/10`!) • *`GTI-04` (`R1`) → transferida p/ `01/12`* | **Bloco 1:** `ES-01` (`10/10`) + **Adiantada:** `LP-03` (`9/10`) |
 | **`01/12`** | **Ter** | ✅ **`GTI-01` + `GTI-04` (`12/15`)** + **`RLM-01/02/03` (`13/15`)** | **Adiantada:** `RLM-04` Diagramas Lógicos (`10/10`) |
 | **`02/12`** | **Qua** | ✅ **`LP-15` + `LP-17` (`9/10`)** + **`RLM-01/02/03` (`8/10`)** ([Caderno 20q](../questoes/revisoes/Dia-13-02.12-Rev-R1-LP15-e-RLM01.md): `17/20`) | **Adiantada:** `GTI-02` Processos / BPM (`9/10`) |
-| **`03/12`** | **Qui** *(Hoje!)* | ✅ **`L8112-01` (`R1`: `6/10`)** ([Caderno R1 10q](../questoes/revisoes/Dia-14-03.12-Rev-R1-L8112.md)) • **Tarde (`13:30`):** releitura `8.112` + reforço 🔴 `LP-04` (`40%`) | **Adiantada:** `LP-04` (`2/5` 🔴) + `LP-17` (`5/5`) = `7/10` |
-| **`04/12`** | **Sex** | 🔴 **Reforço `+24h` `LP-04` Conjunções (`10q` — se não fizer hoje à tarde)** | `L9784-02` *(se fechar `LP-04` hoje)* ou `LP-04` reforço |
+| **`03/12`** | **Qui** *(Hoje!)* | ✅ **`L8112-01` (`R1`: `6/10`)** • **Tarde (`13:30`):** releitura `8.112` + [Lista Adicional 15q (`LP-04` + `LP-03`)](../questoes/lingua-portuguesa/Dia-14-03.12-Reforco-LP04-e-LP03.md) | **Adiantada:** `LP-04` (`2/5` 🔴) + `LP-17` (`5/5`) = `7/10` |
+| **`04/12`** | **Sex** | *Buffer / consolidação conforme desempenho da tarde* | `L9784-02` *(se fechar `LP-04` hoje)* |
 | **`05/12`** | **Sáb** | **`LTI-01` IN 94/2022 (`R2 +15d` — 10q)** | `L9784-02` Lei 9.784 + `ING-01` |
 | **`06/12`** | **Dom** | **`DC-01` (`R2 +15d` — 10q)** • Saldo Semana 3 | *Revisão Espaçada #3* |
-| **`07/12`** | **Seg** | **`ES-01` Requisitos (`R1 +7d` — 10q)** • `LP-03` (`R1 +7d` — `5q+5q LP-17`) | `ES-07` Scrum |
+| **`07/12`** | **Seg** | **`ES-01` Requisitos (`R1 +7d` — 10q)** • `LP-03` (`R1 +7d` — `10q` *(ou `5q` hoje)*) | `ES-07` Scrum |
 | **`08/12`** | **Ter** | **`GTI-04` MPS.BR (`R2 +15d` — 10q)** • **`RLM-04` (`R1 +7d` — 10q)** | `LP-05` Pronomes/Colocação |
 | **`09/12`** | **Qua** | **`RLM-01/02/03` Lógica Proposicional (`R2 +15d` — 10q)** • **`GTI-01` (`R2 +15d` — 10q)** | `RLM-05` Argumentação |
 | **`10/12`** | **Qui** | **`GTI-02` Processos/BPM (`R1 +7d` — 10q)** | `ES-03` Testes de Software |

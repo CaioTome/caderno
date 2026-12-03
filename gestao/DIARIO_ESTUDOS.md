@@ -8,11 +8,12 @@
 
 ### 🔴 Problemas & Gargalos (Onde Agir nas Revisões)
 1. **Lei nº 8.112/1990 — RJU (`L8112-01`) em `56,0%` (`14/25`), ainda abaixo da meta (`70%`):** Hoje na `R1` subiu de `53,3%` para `56,0%` (`6/10`), com erros concentrados em **Licenças (`Arts. 84/86/91`)**, **Prefeito (`Art. 94`)**, **Pós-graduação (`Art. 96-A`)** e **Dever de Apuração (`Art. 143`)**. **Ação imediata (hoje às `13:30`):** releitura focada no resumo/quadros da 8.112 + `10–15q` do PDF nos pontos errados.
-2. **Conjunção e Preposição (`LP-04`) em `40,0%` (`2/5`) — mascarada pelos `70%` da lista 50/50:** A média da lista pareceu `70%` apenas porque **`LP-17` fechou `5/5` (`100%`, `95,0%` geral)**! Em `LP-04` puro foram `3` erros em `5` questões (`Q01, Q05, Q07`). **Ação:** reforço `+24h` de `LP-04` (`10q`) hoje à tarde após a 8.112 ou amanhã antes de avançar para `LP-05`/`L9784-02`.
+2. **Conjunção e Preposição (`LP-04`) em `40,0%` (`2/5`) — mascarada pelos `70%` da lista 50/50:** A média da lista pareceu `70%` apenas porque **`LP-17` fechou `5/5` (`100%`, `95,0%` geral)**! Em `LP-04` puro foram `3` erros em `5` questões (`Q01, Q05, Q07`). **Ação:** criada a lista adicional de `15q` sem interpretação (`10q LP-04 + 5q LP-03`) para resolver hoje à tarde após a releitura da `8.112`.
 3. **Subtópico `RLM-01` (`63,6%`, `7/11`) e `DC-01` (`70,0%`, `14/20`):** Manter no radar de `R2` (`06/12` para `DC-01`; `09/12` para `Lógica I–III`).
 
 ### 🟢 Oportunidades & Adiantamentos
-1. **`LP-17` (Interpretação de Textos) em `95,0%` (`19/20`) e `LP-04` adiantada (`15/53`):** Apesar da lacuna em `LP-04` puro, você fechou `100%` das questões de Interpretação hoje (`5/5`) e adiantou a aula de sexta (`04/12`), ganhando tempo para consolidar **`L8112-01`** e **`LP-04`** ainda hoje à tarde (`13:30`).
+1. **`LP-17` (Interpretação de Textos) consolidada em `95,0%` (`19/20`) — pausa estratégica:** Diante da constância em 4 sessões (`95,0%`), `LP-17` foi **pausada** da intercalação 50/50 até a Sprint 4/simulados, liberando `100%` do foco de Português para gramática (`LP-04` e cadeia `05–12`).
+2. **`LP-04` adiantada (`15/53`):** Apesar da lacuna inicial em `LP-04`, o adiantamento garantiu a tarde livre (`13:30`) para atacar **`L8112-01`** + **Lista Adicional `15q` (`LP-04 + LP-03`)**.
 
 ---
 
@@ -119,7 +120,9 @@
 - **Feito pela manhã (`13/20` = `65,0%`):**
   - **Língua Portuguesa (`LP-04` + `LP-17` — adiantada de `04/12`):** Resumo [LP-04-Conjuncao-e-Preposicao.md](../resumos/lingua-portuguesa/LP-04-Conjuncao-e-Preposicao.md) + [Dia-14-03.12-Conjuncao-Preposicao-Interpretacao.md](../questoes/lingua-portuguesa/Dia-14-03.12-Conjuncao-Preposicao-Interpretacao.md) com **`7/10` (`70,0%`)** — **`LP-17`: `5/5` (`100,0%`**, consolidado `19/20 = 95,0%`!) e **`LP-04`: `2/5` (`40,0%` 🔴)** *(acertos: Q03, Q09; erros: **Q01, Q05, Q07**)*. Aula 04 marcada `[x]` com alerta de reforço no cronograma (`15/53`).
   - **Revisão `R1 (+7d)` — Lei nº 8.112/1990 (`L8112-01`, adiantada de `04/12`):** [Dia-14-03.12-Rev-R1-L8112.md](../questoes/revisoes/Dia-14-03.12-Rev-R1-L8112.md) com **`6/10` (`60,0%` 🔴)** *(erros: **Q04, Q06, Q07 `?`, Q09**; consolidado subiu para **`14/25 = 56,0%`**)*.
-- **Plano para a tarde (`13:30`):** Releitura dirigida da **Lei nº 8.112/1990** (focada em Licenças, Mandato Eletivo, Pós-graduação e PAD) + reforço cirúrgico em **`LP-04` (`40%`)** antes de avançar para `L9784-02`.
+- **Plano para a tarde (`13:30`):**
+  1. Releitura dirigida da **Lei nº 8.112/1990** (focada em Licenças `Arts. 84/86/91`, Prefeito `Art. 94`, Pós-graduação `Art. 96-A` e PAD `Arts. 143–147`).
+  2. Resolver a lista adicional [Dia-14-03.12-Reforco-LP04-e-LP03.md](../questoes/lingua-portuguesa/Dia-14-03.12-Reforco-LP04-e-LP03.md) (`10q LP-04 + 5q LP-03`, já sem `LP-17`).
 
 ### `Dia 13 — 02/12/2026 (Quarta-feira)` *(encerrado às `14:19`)*
 - **Horário:** Início `08:00` *(pausa do almoço não informada)* + `13:30–14:19` (`00:49` líquidos à tarde).
@@ -133,5 +136,7 @@
 - **Feito pela manhã (`13/20` = `65,0%`):**
   - **Língua Portuguesa (`LP-04` + `LP-17` — adiantada de `04/12`):** Resumo [LP-04-Conjuncao-e-Preposicao.md](../resumos/lingua-portuguesa/LP-04-Conjuncao-e-Preposicao.md) + [Dia-14-03.12-Conjuncao-Preposicao-Interpretacao.md](../questoes/lingua-portuguesa/Dia-14-03.12-Conjuncao-Preposicao-Interpretacao.md) com **`7/10` (`70,0%`)** — **`LP-17`: `5/5` (`100,0%`**, consolidado `19/20 = 95,0%`!) e **`LP-04`: `2/5` (`40,0%` 🔴)** *(acertos: Q03, Q09; erros: **Q01, Q05, Q07**)*. Aula 04 marcada `[x]` com alerta de reforço no cronograma (`15/53`).
   - **Revisão `R1 (+7d)` — Lei nº 8.112/1990 (`L8112-01`, adiantada de `04/12`):** [Dia-14-03.12-Rev-R1-L8112.md](../questoes/revisoes/Dia-14-03.12-Rev-R1-L8112.md) com **`6/10` (`60,0%` 🔴)** *(erros: **Q04, Q06, Q07 `?`, Q09**; consolidado subiu para **`14/25 = 56,0%`**)*.
-- **Plano para a tarde (`13:30`):** Releitura dirigida da **Lei nº 8.112/1990** (focada em Licenças, Mandato Eletivo, Pós-graduação e PAD) + reforço cirúrgico em **`LP-04` (`40%`)** antes de avançar para `L9784-02`.
+- **Plano para a tarde (`13:30`):**
+  1. Releitura dirigida da **Lei nº 8.112/1990** (focada em Licenças `Arts. 84/86/91`, Prefeito `Art. 94`, Pós-graduação `Art. 96-A` e PAD `Arts. 143–147`).
+  2. Resolver a lista adicional [Dia-14-03.12-Reforco-LP04-e-LP03.md](../questoes/lingua-portuguesa/Dia-14-03.12-Reforco-LP04-e-LP03.md) (`10q LP-04 + 5q LP-03`, já sem `LP-17`).
 

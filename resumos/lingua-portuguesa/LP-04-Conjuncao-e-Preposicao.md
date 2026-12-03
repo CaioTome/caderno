@@ -1,7 +1,7 @@
 # 🚀 Ramp-Up & Guia de Decorebas — Dia 14 Real (`03/12/2026`) | Cronograma: Dia 15 (`04/12/2026`)
 ## 📘 Língua Portuguesa (LP): Aula 04 — Classes de Palavras: Conjunção e Preposição
 
-> **🔗 Navegação Rápida:** [[Dia-14-03.12-Conjuncao-Preposicao-Interpretacao|📝 Caderno 50/50 (Dia 14)]] • [[LP-03-Classes-de-Palavras|⬅️ Anterior: LP-03]] • [[CRONOGRAMA_ESTUDOS|📅 Cronograma]] • [[PAINEL_QUESTOES|📊 Painel de Questões]]
+> **🔗 Navegação Rápida:** [[Dia-14-03.12-Conjuncao-Preposicao-Interpretacao|📝 Caderno 50/50 (Dia 14)]] • [[Dia-14-03.12-Reforco-LP04-e-LP03|📝 Lista Adicional (15q — LP-04 + LP-03)]] • [[LP-03-Classes-de-Palavras|⬅️ Anterior: LP-03]] • [[CRONOGRAMA_ESTUDOS|📅 Cronograma]] • [[PAINEL_QUESTOES|📊 Painel de Questões]]
 
 > **🎯 Foco Estratégico (`🔥 TIER S — Cadeia Gramatical 2/9`):** O PDF tem **109 páginas**, divididas em: **Noções Iniciais & Conjunções (`págs. 3–61`, teoria + questões comentadas intercaladas)**, **Preposições (`págs. 62–76`, teoria + questões CEBRASPE/FCC)**, **Questões Comentadas — Preposição Multibancas (`págs. 77–101`)** e **Resumo Oficial de Conectivos (`págs. 102–107`)**.  
 > **Auditoria de Bancas:** **0 questões da Fundação de Apoio à Pesquisa, ao Ensino e à Cultura (FAPEC)** no PDF, mas excelente acervo `A–E` da **FGV, FCC, VUNESP, UNESP, Instituto AOCP e Prefeituras (2024–2026)**.  
