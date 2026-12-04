@@ -2,26 +2,27 @@
 title: 📚 Caderno de Estudos — UFMS (Analista de TI)
 ---
 
-# 🎯 Estudo de Hoje — Dia 14 (`03/12/2026` • Quinta-feira)
+# 🎯 Estudo de Hoje — Dia 15 (`04/12/2026` • Sexta-feira)
 
 > *Painel diário de organização (reescrito a cada sessão; os resumos e cadernos de questões ficam salvos permanentemente em `resumos/` e `questoes/`).*
 
 ### ⏱️ Registro Rápido do Dia
-- **Hora Início:** `07:00` | **Pausa Almoço:** `10:40` | **Retorno Tarde:** `13:30` | **Fim:** `17:00` | **Líquido:** **`04:02`** *(`01:52` manhã + `02:10` tarde)*
-- **Meta de Questões Hoje (Dia Fechado):** **`26/35` (`74,3%`)** — `LP-04 + LP-17`: `7/10` | `L8112-01 R1`: `6/10` | `Reforço LP-04 + LP-03`: `13/15` (`8/10` + `5/5`)
+- **Hora Início:** `08:00` | **Pausa Almoço:** `—` | **Retorno Tarde:** `—` | **Fim:** `—` | **Líquido:** *em andamento*
+- **Meta de Questões Hoje:** **`30q`** *(Bloco 1 + Bloco 2)* + **`10q` Bônus** *(Bloco 3 — Segunda `07/12`)* = **`40` questões inéditas (`A–E`)**
 
-### 📚 Bloco 1 — Conteúdo Novo (`LP-04`, adiantado de `04/12` • `🔥 TIER S`) ✅
-- [x] Ler o Ramp-Up **[[LP-04-Conjuncao-e-Preposicao|🚀 LP-04 — Classes de Palavras: Conjunção e Preposição]]** (`109 págs` • `Decoreba de Tabela + Questões`)
-- [x] Fixar as tabelas de conjunções (`A-A-A-C-E` e `6C + FTP`), parônimas (`porquanto × conquanto`, `na medida em que × à medida que`) e consultar o Resumo Oficial (`págs. 102–107`)
+### 📚 Bloco 1 — Conteúdos Novos (Sábado `05/12` adiantado • `🔥 TIER S`)
+- [ ] **Legislação (`L9784-02`):** Ler o Ramp-Up **[[L9784-02-Processo-Administrativo|🚀 L9784-02 — Lei nº 9.784/1999 (Processo Administrativo Federal)]]** (`220 págs` • `Estudo Reverso + Tabelas de Prazos & CE-NO-RA`) + conferir Resumo Oficial (`págs. 67–72`)
+- [ ] **Língua Inglesa (`ING-01`):** Ler o Ramp-Up **[[ING-01-Nocoes-Iniciais|🚀 ING-01 — Noções Iniciais de Inglês (Cognatos, Skimming & Scanning)]]** (`106 págs` • `Fast-Track + Falsos Cognatos`) + Mapa Mental
 
-### 🔁 Bloco 2 — Prática & Revisões da Manhã (`13/20` — `65,0%`) ✅
-- [x] **Assunto Novo (`7/10` — `LP-04`: `2/5` 🔴 | `LP-17`: `5/5` 🟢):** **[[Dia-14-03.12-Conjuncao-Preposicao-Interpretacao|📝 Caderno LP-04 + LP-17]]**
-- [x] **Revisão `R1` Prioridade 🔴 (`6/10` — `56,0%` geral):** **[[Dia-14-03.12-Rev-R1-L8112|🔁 Caderno R1 Lei nº 8.112/1990 — RJU]]**
+### 🔁 Bloco 2 — Prática & Revisão Programada (`30` questões inéditas)
+- [ ] **Assunto Novo 1 (`10q`):** **[[Dia-15-04.12-Lei-9784-99|📝 Caderno Lei nº 9.784/1999 (10q A–E)]]**
+- [ ] **Assunto Novo 2 (`10q`):** **[[Dia-15-04.12-Ingles-Nocoes-Iniciais|📝 Caderno Inglês — Noções Iniciais (10q A–E)]]**
+- [ ] **Revisão Programada `R2 (+15d)` (`10q`):** **[[Dia-15-04.12-Rev-R2-IN94|🔁 Caderno R2 — IN SGD/ME nº 94/2022 (10q inéditas)]]** *(foco nos erros da `R1`: Registro de Oportunidade → Competitividade e Fiscal Técnico × Requisitante)*
 
-### 🎯 Bloco 3 — Plano da Tarde (`13:30–17:00` • `02:10` líq.) ✅
-- [x] **1. Lei nº 8.112/1990 (Releitura Dirigida):** revisar os blocos de erro em [[L8112-01-Regime-Juridico-Unico|🚀 Resumo L8112-01]] + `págs. 148–164` do PDF (*Licenças `Arts. 84/86/91`, Mandato Eletivo `Art. 94`, Pós-graduação `Art. 96-A` e PAD `Arts. 143–147`*)
-- [x] **2. Lista Adicional de Português (`15q` — `13/15` = `86,7%`):** **[[Dia-14-03.12-Reforco-LP04-e-LP03|📝 Lista Adicional PT-BR (`8/10` LP-04 + `5/5` LP-03)]]** *(nota: `LP-17` pausada após `95,0%` até a Sprint 4)*
-- [x] Enviar gabaritos marcados da lista adicional e tempo líquido da tarde para fechamento do Dia 14
+### ⚡ Bloco 3 (Bônus) — Matéria de Segunda `07/12` Adiantada (`🔥 TIER S`)
+- [ ] **Engenharia de Software (`ES-07`):** Ler o Ramp-Up **[[ES-07-Metodologia-Scrum|🚀 ES-07 — Metodologia Scrum (Guia 2020 × 2017 & 2 questões FAPEC/UFMS)]]** (`283 págs` • `Fast-Track Eng. Software`)
+- [ ] **Prática Scrum (`10q`):** **[[Dia-15-04.12-Metodologia-Scrum|📝 Caderno Metodologia Scrum (10q A–E)]]**
+- [ ] Enviar no fim do dia o que foi concluído, os gabaritos marcados e o tempo líquido para fechamento do Dia 15
 
 ---
 
