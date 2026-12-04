@@ -1,6 +1,6 @@
 # 📊 Painel Consolidado de Questões & Desempenho — Concurso UFMS (FAPEC)
 
-> **Última atualização:** `03/12/2026` • **Fonte:** varredura automática dos resumos em `resumos/` e do [CRONOGRAMA_ESTUDOS.md](CRONOGRAMA_ESTUDOS.md).
+> **Última atualização:** `04/12/2026` • **Fonte:** varredura automática dos resumos em `resumos/` e do [CRONOGRAMA_ESTUDOS.md](CRONOGRAMA_ESTUDOS.md).
 > *(Nota: amostras pequenas como 5–6 questões servem como termômetro inicial; o ideal é acumular 25–40 questões por tópico.)*
 
 ---
@@ -22,7 +22,10 @@
 | **Conjunção e Preposição (`LP-04`)** *(2 sessões)* | Língua Portuguesa | `10` | `15` | **66,7%** | [📄 Abrir](../resumos/lingua-portuguesa/LP-04-Conjuncao-e-Preposicao.md) |
 | **Lei nº 8.112/1990 (Regime Jurídico Único — RJU)** *(3 sessões)* | Legislação | `14` | `25` | **56,0%** | [📄 Abrir](../resumos/legislacao/L8112-01-Regime-Juridico-Unico.md) |
 | **Conceitos e Engenharia de Requisitos (`ES-01`)** | Eng. de Software | `10` | `10` | **100,0%** | [📄 Abrir](../resumos/engenharia-software/ES-01-Conceitos-e-Requisitos.md) |
-| **TOTAL (com placar registrado)** | **13 blocos/conteúdos** | **`192`** | **`243`** | **79,0%** | — |
+| **Lei nº 9.784/1999 (Processo Administrativo)** *(1 sessão — c/ resumo aberto)* | Legislação | `8` | `10` | **80,0%** | [📄 Abrir](../resumos/legislacao/L9784-02-Processo-Administrativo.md) |
+| **Língua Inglesa — Noções Iniciais (`ING-01`)** | Língua Inglesa | `10` | `10` | **100,0%** | [📄 Abrir](../resumos/lingua-inglesa/ING-01-Nocoes-Iniciais.md) |
+| **Metodologia Scrum (`ES-07`)** | Eng. de Software | `8` | `10` | **80,0%** | [📄 Abrir](../resumos/engenharia-software/ES-07-Metodologia-Scrum.md) |
+| **TOTAL (com placar registrado)** | **16 blocos/conteúdos** | **`218`** | **`273`** | **79,9%** | — |
 
 ---
 
@@ -51,3 +54,6 @@
 | `03/12` | **Conjunção e Preposição + Interpretação (`LP-04` + `LP-17`)** | `7/10` *(70,0%)* | 🔴 **`LP-17` (`5/5` = `100%`, `95,0%` geral), mas `LP-04` isolado ficou em `2/5` (`40,0%`):** reforço `+24h` obrigatório antes de seguir na cadeia gramatical! Revisar coordenativas × subordinativas (`Q01`), `"agora"` adversativo (`Q05`) e `"sob"`/`"como"` (`Q07`). |
 | `03/12` | **Revisão `R1 (+7d)`: Lei nº 8.112/1990 (`L8112-01`)** | `6/10` *(60,0%)* | 🔴 **Subiu p/ `56,0%` (`14/25`), ainda abaixo de `70%`:** revisar Licenças `Arts. 84/86/91` (`Q04`), Prefeito `Art. 94` (`Q06`), Pós-graduação `Art. 96-A` (`Q07`) e dever de apuração `Art. 143` × afastamento preventivo `Art. 147` (`Q09`). |
 | `03/12` | **Lista Adicional PT-BR (`LP-04` 10q + `LP-03` 5q)** | `13/15` *(86,7%)* | 🟢 **`LP-03` fechou `5/5` (`90,0%` geral)!** 🟡 **`LP-04` recuperou p/ `8/10` (`80,0%` tarde; `66,7%` geral):** revisar `"e"` consecutivo/conclusivo (`Q06`) e preposição `"a"` antes de nome próprio sem artigo (`Q08`). |
+| `04/12` | **Língua Inglesa — Noções Iniciais (`ING-01`)** | `10/10` *(100,0%)* | 🟢 **Gabarito na estreia (`10/10`)!** Base de *Skimming/Scanning*, falsos cognatos e gramática básica consolidada; na `R1` (`11/12`), testar plurais irregulares e voz passiva semântica. |
+| `04/12` | **Lei nº 9.784/1999 (`L9784-02`)** | `8/10` *(80,0%)* | 🟡 **Feita com o resumo aberto (não reflete memória seca):** dúvida em `Q01` (`Órgão` sem PJ × `Entidade` com PJ; prestar informações = dever) e erro em `Q08` (`Art. 49-B` permite ouvintes na Decisão Coordenada; vedada no poder sancionador). **Obrigatório refazer `R1` (`11/12`) sem consulta!** |
+| `04/12` | **Metodologia Scrum (`ES-07`)** | `8/10` *(80,0%)* | 🟢 **Boa estreia (`8/10`)!** Erros pontuais de literalidade do papel do PO: `Q03` (PO é **1 pessoa**, não comitê, e **pode delegar** mantendo *accountability*) e `Q10` (PO prioriza *Product Backlog*; quem planeja a Sprint são os ***Developers***). |

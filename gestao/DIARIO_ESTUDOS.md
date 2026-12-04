@@ -4,16 +4,18 @@
 
 ---
 
-## 🎯 Radar Atual — Problemas & Oportunidades (`03/12/2026` — Fechamento Dia 14)
+## 🎯 Radar Atual — Problemas & Oportunidades (`04/12/2026` — Fechamento Dia 15)
 
 ### 🔴 Problemas & Gargalos (Onde Agir nas Revisões)
-1. **Lei nº 8.112/1990 — RJU (`L8112-01`) em `56,0%` (`14/25`), ainda abaixo da meta (`70%`):** Hoje na `R1` subiu de `53,3%` para `56,0%` (`6/10`), com erros concentrados em **Licenças (`Arts. 84/86/91`)**, **Prefeito (`Art. 94`)**, **Pós-graduação (`Art. 96-A`)** e **Dever de Apuração (`Art. 143`)**. Releitura dirigida realizada à tarde; manter prioridade 🔴 na `R2` (`12/12`).
-2. **Conjunção e Preposição (`LP-04`) recuperada para `66,7%` (`10/15`):** Após os `40,0%` (`2/5`) da manhã, a lista adicional da tarde fechou **`8/10` (`80,0%`)**, reduzindo o déficit para apenas 2 erros pontuais (`Q06` `"e"` consecutivo/conclusivo e `Q08` `"a"` preposição × artigo).
-3. **Subtópico `RLM-01` (`63,6%`, `7/11`) e `DC-01` (`70,0%`, `14/20`):** Manter no radar de `R2` (`06/12` para `DC-01`; `09/12` para `Lógica I–III`).
+1. **Lei nº 9.784/1999 (`L9784-02`) em `80,0%` (`8/10`), porém resolvida com o resumo aberto:** A própria nota veio acompanhada do alerta do candidato (*"lista bem difícil, fiz com o resumo aberto"*). Consulta mascara a retenção seca; erros em **Órgão × Entidade (`Art. 1º, § 2º`) / Dever de prestar informações (`Art. 4º, IV`)** (`Q01`) e **Decisão Coordenada (`Arts. 49-A/49-B`, significado de *"defeso"*)** (`Q08`). **Obrigatório validar `R1` (`11/12`) 100% sem consulta.**
+2. **Lei nº 8.112/1990 — RJU (`L8112-01`) segue em `56,0%` (`14/25`):** Manter prioridade 🔴 na `R2` (`12/12`).
+3. **Conjunção e Preposição (`LP-04` em `66,7%`, `10/15`), `RLM-01` (`63,6%`) e `DC-01` (`70,0%`):** Manter no radar das próximas revisões (`06/12` para `DC-01`; `09/12` para `Lógica I–III`; `11/12` para `LP-04`).
+4. **Scrum (`ES-07` em `80,0%`, `8/10`) — 2 erros de literalidade do papel do PO:** `Q03` (PO é **1 pessoa**, não comitê, e **pode delegar** mantendo *accountability*) e `Q10` (PO prioriza *Product Backlog*; quem planeja a Sprint são os ***Developers***).
+5. **Revisão `R2` de `IN 94/2022` (`LTI-01`) não executada hoje:** Parada às `19:00` por dor de cabeça; o caderno [Dia-15-04.12-Rev-R2-IN94.md](../questoes/revisoes/Dia-15-04.12-Rev-R2-IN94.md) já está pronto e permanece na data original do plano (`05/12` — sábado).
 
 ### 🟢 Oportunidades & Adiantamentos
-1. **`LP-17` (Interpretação de Textos) consolidada em `95,0%` (`19/20`) — pausa estratégica:** Diante da constância em 4 sessões (`95,0%`), `LP-17` foi **pausada** da intercalação 50/50 até a Sprint 4/simulados, liberando `100%` do foco de Português para gramática (`LP-04` e cadeia `05–12`).
-2. **`LP-03` em `90,0%` (`9/10`) e `LP-04` recuperada (`8/10` à tarde):** O adiantamento de `LP-04` (`15/53`) aliado à lista adicional de `15q` permitiu fechar o Dia 14 com **`26/35` (`74,3%`)** e **`04:02` líquidos** (`01:52` manhã + `02:10` tarde), liberando amanhã (`04/12`) para **`L9784-02`**.
+1. **Avanço para `18/53` aulas (`+3` dias de folga no cronograma):** Fechou todo o bloco de sábado (`05/12`: `L9784-02` + `ING-01`) e ainda matou **`ES-07` (Scrum)** da segunda-feira (`07/12`), acumulando **`05:13` líquidos** e **`26/30` (`86,7%`)** no dia.
+2. **Estreia impecável em Inglês (`ING-01`: `10/10` = `100,0%`) e média geral em `79,9%` (`218/273`):** Fim de semana (`05–06/12`) fica livre para executar com calma `LTI-01 (R2)` e `DC-01 (R2)`, além de descansar/recuperar.
 
 ---
 
@@ -35,6 +37,7 @@
 | **Dia 12 — `01/12` (Ter)** *(encerrado às `16:43`)* | **LP-03** *(já concluída em `30/11`!)* + `GTI-01` (`R1`) + `GTI-04` (`R1` saldo) | Concluída **RLM-04** (`10/10` = `100,0%`, adiantada de `02/12`); concluída **Rev. Misturada `RLM-01/02/03`** (`13/15` = `86,7%`); concluída **Rev. `R1` `GTI-01 + GTI-04`** (`12/15` = `80,0%`) | `35/40` (`87,5%` no dia) • *`10:00–11:20` / `15:30–16:43` (`02:33` bruto; `~02:33` líq.)* | 🟢 **Adiantado (`13/53` + `R1` zeradas)** | **Positivo:** `RLM-04` (`100%`), `RLM-02/03` (`100%` hoje) e `GTI-01` subiu para `73,3%`. **Atenção:** revisar `RLM-01` (`3/5` = `60%`: `"somente se"` e `F→F=V`) e EVM (`PV, EV, AC`). |
 | **Dia 13 — `02/12` (Qua)** *(encerrado às `14:19`)* | **RLM-04** *(já concluída em `01/12`!)* + `RLM-02` (`R1`, já feita!) + `LP-15` (`R1`) | Concluída **GTI-02 (BPM)** (`9/10` = `90,0%`, adiantada de `03/12`); concluída **Rev. `20q`** (`LP-15`: `5/5`; `LP-17`: `4/5`; `Lógica I–III`: `8/10`) | `26/30` (`86,7%` no dia) • *`08:00–n/r` / `13:30–14:19` (`00:49` tarde líq.; manhã n/r)* | 🟢 **Adiantado (`14/53` + `R1` `LP-15` fechada)** | **Positivo:** `GTI-02` (`90%`), `LP-15` (`90%` geral), `RLM-02/03` (`100%` hoje). **Atenção:** `RLM-01` (`63,6%`) e `L8112-01` (`53,3%`) seguem como focos de reforço. |
 | **Dia 14 — `03/12` (Qui)** *(encerrado às `17:00`)* | **GTI-02** *(já concluída em `02/12`!)* + Folga de revisão | **Manhã:** Adiantada **LP-04 + LP-17** (`7/10`) e **Rev. `R1` `L8112-01`** (`6/10`). **Tarde:** Releitura `8.112` + **Lista Adicional `15q`** (`LP-04`: `8/10`; `LP-03`: `5/5`) | `26/35` (`74,3%` no dia) • **Líquido: `04:02`** *(`01:52` manhã + `02:10` tarde; `07:10` bruto)* | 🟢 **Adiantado (`15/53`) + `LP-04` recuperada (`8/10` tarde)** | **Positivo:** `LP-04` subiu para `80%` à tarde (`66,7%` geral) e `LP-03` fechou `5/5` (`90%` geral). **Atenção:** manter `L8112-01` (`56%`) como prioridade 🔴 na `R2` (`12/12`). |
+| **Dia 15 — `04/12` (Sex)** *(encerrado às `19:00`)* | **LP-04** *(já concluída em `03/12`!)* + Buffer | Concluídas **L9784-02** (`8/10` c/ resumo aberto) e **ING-01** (`10/10`) — adiantadas de `05/12` + **ES-07 Scrum** (`8/10`, adiantada de `07/12`). *`Rev. R2 LTI-01` mantida p/ `05/12`* | `26/30` (`86,7%` no dia) • **Líquido: `05:13`** *(início `08:00`, fim `19:00`)* | 🟢 **Adiantado (`18/53` • `+3` dias)** | **Positivo:** `ING-01` (`100%`), `ES-07` (`80%`, erros pontuais no PO `Q03/Q10`) e `05:13` líquidos. **Alerta:** `L9784-02` foi feita com resumo aberto (`Q01` dúvida, `Q08` Decisão Coordenada) → validar `R1` sem consulta! |
 
 ---
 
@@ -128,4 +131,12 @@
   - **Governança de TI (`GTI-02` — adiantada de `03/12`):** Resumo + [Dia-13-02.12-Gestao-de-Processos-BPM.md](../questoes/governanca-ti/Dia-13-02.12-Gestao-de-Processos-BPM.md) com **`9/10` (`90,0%`)** (erro único em `Q06`: `V/F` de indicadores). Aula 02 marcada `[x]` no cronograma (`14/53`).
   - **Revisão `20q` (`LP-15` + `LP-17` + Lógica `RLM-01/02/03`):** [Dia-13-02.12-Rev-R1-LP15-e-RLM01.md](../questoes/revisoes/Dia-13-02.12-Rev-R1-LP15-e-RLM01.md) com **`17/20` (`85,0%`)** — `LP-15`: `5/5` (`90,0%` geral); `LP-17`: `4/5` (`93,3%` geral, erro `Q06`); `Lógica Proposicional`: `8/10` (`RLM-01`: `4/6 = 66,7%`, erros `Q12` e `Q15`; `RLM-02`: `2/2`; `RLM-03`: `2/2` → consolidado `36/46` = `78,3%`).
 - **Painel do Dia:** Checklist consolidado na página inicial do site ([index.md](../site/index.md)) fechado com `100%` das tarefas concluídas.
+
+### `Dia 15 — 04/12/2026 (Sexta-feira)` *(encerrado às `19:00`)*
+- **Horário:** Início `08:00` | Fim `19:00` *(pausas não informadas)* → **`05:13` líquidos no dia**.
+- **Feito no dia (`26/30` = `86,7%`):**
+  - **Língua Inglesa (`ING-01` — adiantada de `05/12`):** Resumo [ING-01-Nocoes-Iniciais.md](../resumos/lingua-inglesa/ING-01-Nocoes-Iniciais.md) + [Dia-15-04.12-Ingles-Nocoes-Iniciais.md](../questoes/lingua-inglesa/Dia-15-04.12-Ingles-Nocoes-Iniciais.md) com **`10/10` (`100,0%` 🟢)**. Aula 01 marcada `[x]` no cronograma (`17/53`).
+  - **Legislação (`L9784-02` — adiantada de `05/12`):** Resumo [L9784-02-Processo-Administrativo.md](../resumos/legislacao/L9784-02-Processo-Administrativo.md) + [Dia-15-04.12-Lei-9784-99.md](../questoes/legislacao/Dia-15-04.12-Lei-9784-99.md) com **`8/10` (`80,0%` 🟡 — resolvida com o resumo aberto)**: dúvida/branco em **`Q01`** (*Órgão × Entidade `Art. 1º, § 2º` e Dever `Art. 4º, IV`*) e erro em **`Q08`** (*Decisão Coordenada `Arts. 49-A/49-B`, significado de "defeso" e vedação em poder sancionador*). Aula 02 marcada `[x]` no cronograma (`16/53`), com alerta obrigatório de refazer `R1` (`11/12`) **sem consulta**.
+  - **Engenharia de Software (`ES-07` Scrum — bloco bônus adiantado de `07/12`):** Resumo [ES-07-Metodologia-Scrum.md](../resumos/engenharia-software/ES-07-Metodologia-Scrum.md) + [Dia-15-04.12-Metodologia-Scrum.md](../questoes/engenharia-software/Dia-15-04.12-Metodologia-Scrum.md) com **`8/10` (`80,0%` 🟢)**: erros em **`Q03`** (*PO é 1 pessoa, não comitê, e pode delegar tarefas mantendo accountability*) e **`Q10`** (*PO prioriza o Product Backlog; quem planeja a Sprint são os Developers*). Aula 07 marcada `[x]` no cronograma (`18/53`).
+- **Saldo transferido:** Caderno de Revisão `R2 (+15d)` de `IN 94/2022` ([Dia-15-04.12-Rev-R2-IN94.md](../questoes/revisoes/Dia-15-04.12-Rev-R2-IN94.md)) não resolvido hoje por dor de cabeça às `19:00`; permanece pronto para execução amanhã (`05/12`, data original programada).
 

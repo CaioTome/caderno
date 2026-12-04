@@ -7,22 +7,22 @@ title: 📚 Caderno de Estudos — UFMS (Analista de TI)
 > *Painel diário de organização (reescrito a cada sessão; os resumos e cadernos de questões ficam salvos permanentemente em `resumos/` e `questoes/`).*
 
 ### ⏱️ Registro Rápido do Dia
-- **Hora Início:** `08:00` | **Pausa Almoço:** `—` | **Retorno Tarde:** `—` | **Fim:** `—` | **Líquido:** *em andamento*
-- **Meta de Questões Hoje:** **`30q`** *(Bloco 1 + Bloco 2)* + **`10q` Bônus** *(Bloco 3 — Segunda `07/12`)* = **`40` questões inéditas (`A–E`)**
+- **Hora Início:** `08:00` | **Pausa Almoço:** `*n/r*` | **Retorno Tarde:** `*n/r*` | **Fim:** `19:00` | **Líquido:** **`05:13`**
+- **Meta de Questões Hoje (Dia Fechado):** **`26/30` (`86,7%`)** — `L9784-02`: `8/10` *(c/ resumo aberto)* | `ING-01`: `10/10` | `ES-07 Scrum`: `8/10` *(Rev. `R2 LTI-01` mantida p/ `05/12`)*
 
-### 📚 Bloco 1 — Conteúdos Novos (Sábado `05/12` adiantado • `🔥 TIER S`)
-- [ ] **Legislação (`L9784-02`):** Ler o Ramp-Up **[[L9784-02-Processo-Administrativo|🚀 L9784-02 — Lei nº 9.784/1999 (Processo Administrativo Federal)]]** (`220 págs` • `Estudo Reverso + Tabelas de Prazos & CE-NO-RA`) + conferir Resumo Oficial (`págs. 67–72`)
-- [ ] **Língua Inglesa (`ING-01`):** Ler o Ramp-Up **[[ING-01-Nocoes-Iniciais|🚀 ING-01 — Noções Iniciais de Inglês (Cognatos, Skimming & Scanning)]]** (`106 págs` • `Fast-Track + Falsos Cognatos`) + Mapa Mental
+### 📚 Bloco 1 — Conteúdos Novos (Sábado `05/12` adiantado • `🔥 TIER S`) ✅
+- [x] **Legislação (`L9784-02`):** Ler o Ramp-Up **[[L9784-02-Processo-Administrativo|🚀 L9784-02 — Lei nº 9.784/1999 (Processo Administrativo Federal)]]** (`220 págs` • `Estudo Reverso + Tabelas de Prazos & CE-NO-RA`) + conferir Resumo Oficial (`págs. 67–72`)
+- [x] **Língua Inglesa (`ING-01`):** Ler o Ramp-Up **[[ING-01-Nocoes-Iniciais|🚀 ING-01 — Noções Iniciais de Inglês (Cognatos, Skimming & Scanning)]]** (`106 págs` • `Fast-Track + Falsos Cognatos`) + Mapa Mental
 
-### 🔁 Bloco 2 — Prática & Revisão Programada (`30` questões inéditas)
-- [ ] **Assunto Novo 1 (`10q`):** **[[Dia-15-04.12-Lei-9784-99|📝 Caderno Lei nº 9.784/1999 (10q A–E)]]**
-- [ ] **Assunto Novo 2 (`10q`):** **[[Dia-15-04.12-Ingles-Nocoes-Iniciais|📝 Caderno Inglês — Noções Iniciais (10q A–E)]]**
-- [ ] **Revisão Programada `R2 (+15d)` (`10q`):** **[[Dia-15-04.12-Rev-R2-IN94|🔁 Caderno R2 — IN SGD/ME nº 94/2022 (10q inéditas)]]** *(foco nos erros da `R1`: Registro de Oportunidade → Competitividade e Fiscal Técnico × Requisitante)*
+### 🔁 Bloco 2 — Prática & Revisão Programada (`20/30` respondidas hoje)
+- [x] **Assunto Novo 1 (`8/10` — `80,0%` c/ resumo aberto):** **[[Dia-15-04.12-Lei-9784-99|📝 Caderno Lei nº 9.784/1999 (10q A–E)]]** *(erros/dúvidas: `Q01 ?` e `Q08` — validar sem consulta na `R1`!)*
+- [x] **Assunto Novo 2 (`10/10` — `100,0%` 🟢):** **[[Dia-15-04.12-Ingles-Nocoes-Iniciais|📝 Caderno Inglês — Noções Iniciais (10q A–E)]]**
+- [ ] **Revisão Programada `R2 (+15d)` (`10q` — mantida p/ sábado `05/12`):** **[[Dia-15-04.12-Rev-R2-IN94|🔁 Caderno R2 — IN SGD/ME nº 94/2022 (10q inéditas)]]** *(foco nos erros da `R1`: Registro de Oportunidade → Competitividade e Fiscal Técnico × Requisitante)*
 
-### ⚡ Bloco 3 (Bônus) — Matéria de Segunda `07/12` Adiantada (`🔥 TIER S`)
-- [ ] **Engenharia de Software (`ES-07`):** Ler o Ramp-Up **[[ES-07-Metodologia-Scrum|🚀 ES-07 — Metodologia Scrum (Guia 2020 × 2017 & 2 questões FAPEC/UFMS)]]** (`283 págs` • `Fast-Track Eng. Software`)
-- [ ] **Prática Scrum (`10q`):** **[[Dia-15-04.12-Metodologia-Scrum|📝 Caderno Metodologia Scrum (10q A–E)]]**
-- [ ] Enviar no fim do dia o que foi concluído, os gabaritos marcados e o tempo líquido para fechamento do Dia 15
+### ⚡ Bloco 3 (Bônus) — Matéria de Segunda `07/12` Adiantada (`🔥 TIER S`) ✅
+- [x] **Engenharia de Software (`ES-07`):** Ler o Ramp-Up **[[ES-07-Metodologia-Scrum|🚀 ES-07 — Metodologia Scrum (Guia 2020 × 2017 & 2 questões FAPEC/UFMS)]]** (`283 págs` • `Fast-Track Eng. Software`)
+- [x] **Prática Scrum (`8/10` — `80,0%` 🟢):** **[[Dia-15-04.12-Metodologia-Scrum|📝 Caderno Metodologia Scrum (10q A–E)]]** *(erros: `Q03` e `Q10`)*
+- [x] Enviar no fim do dia o que foi concluído, os gabaritos marcados e o tempo líquido para fechamento do Dia 15
 
 ---
 

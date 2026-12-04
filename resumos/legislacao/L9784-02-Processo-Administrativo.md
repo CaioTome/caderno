@@ -212,3 +212,20 @@ Devem ser motivados, com indicação dos fatos e fundamentos jurídicos, os atos
 2. **Estudo Enxuto (20–30 min):** Leia este Ramp-Up com atenção especial às tabelas de **Prazos**, **CE-NO-RA**, **Impedimento × Suspeição** e **Decisão Coordenada**, e confira o **Resumo Oficial do PDF (`págs. 67–72`)**.
 3. **Ataque o Caderno de Questões (Bloco 2):** Resolva as **10 questões `A–E` inéditas** em [[Dia-15-04.12-Lei-9784-99|📝 Dia-15-04.12-Lei-9784-99.md]] sem olhar o gabarito.
 4. **Reforço Opcional no PDF (`págs. 73–220`):** Se a nota ficar `< 70%`, resolva mais 15 questões `A–E` de **Instituto AOCP (`págs. 77–118`)** e **FCC (`págs. 181–215`)** anotando os artigos errados no Caderno de Erros.
+
+---
+
+## 📊 Resultado da Prática de Questões (`04/12/2026` — Dia 15 Real)
+
+- **Caderno:** [[Dia-15-04.12-Lei-9784-99|📝 Dia-15-04.12-Lei-9784-99]]
+- **Placar:** **`8/10` (`80,0%` 🟡 — feita com o resumo aberto!)** — acertos: `Q02–Q07`, `Q09`, `Q10`; dúvida/branco: **`Q01`** (`?` × Gabarito `E`); erro: **`Q08`** (`A` × Gabarito `E`).
+- **Alerta Metodológico:** A lista foi resolvida **com consulta ao resumo aberto**, o que mascara o nível real de memorização seca. Na **`R1 (+7d)`**, fazer a bateria **100% sem consulta** para validar retenção!
+
+### 📌 Pontos de Revisão (`R1 +7d` — Sem Consulta)
+1. **`Q01` — Órgão × Entidade, Deveres e Pressupostos (`?` × Gabarito `E`):**
+   - **Órgão** (`Art. 1º, § 2º, I`) = **SEM** personalidade jurídica; **Entidade** (`Art. 1º, § 2º, II`) = **COM** personalidade jurídica *(o item II dizia "pode ou não ter" → falso!)*.
+   - **Prestar informações solicitadas** (`Art. 4º, IV`) é **DEVER**, não direito facultativo do administrado.
+   - **Motivação/critério** (`Art. 2º, p.ú., VII`) exige indicação dos pressupostos **de fato E de direito**.
+2. **`Q08` — Decisão Coordenada (`A` × Gabarito `E`):**
+   - *"Defeso"* significa **proibido**, mas o `Art. 49-B` **permite** que os interessados do `Art. 9º` se habilitem na qualidade de ouvintes *(logo, a `A` é falsa)*.
+   - A Decisão Coordenada **NÃO se aplica** a processos de **licitação**, relacionados ao **poder sancionador** (`E` correta — `Art. 49-A, § 6º, II`) ou que envolvam **autoridades de Poderes distintos**; exige **3 ou mais** setores/órgãos, participação **simultânea** e **não exclui** a responsabilidade originária.

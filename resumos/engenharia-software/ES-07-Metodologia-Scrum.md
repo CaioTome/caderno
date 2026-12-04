@@ -123,3 +123,19 @@
 1. **Abra o PDF da Aula 07:** [7 Metodologia Scrum.pdf](file:///home/caio/Documentos/github/00.caderno/materias/Engenharia%20de%20Software%20para%20UFMS%20%28Analista%20de%20Tecnologia%20da%20Informa%C3%A7%C3%A3o_Gest%C3%A3o%20de%20Projetos%20de%20Software%29/7%20Metodologia%20Scrum_%20fases%20da%20metodologia%20Scrum_%20fun%C3%A7%C3%B5es%20e%20pap%C3%A9is%20no%20desenvolvimento%20de%20projetos%20segundo%20m%C3%A9todos%20%C3%A1geis_%20requisit....pdf) • [🧠 Mapa Mental Oficial](file:///home/caio/Documentos/github/00.caderno/materias/Engenharia%20de%20Software%20para%20UFMS%20%28Analista%20de%20Tecnologia%20da%20Informa%C3%A7%C3%A3o_Gest%C3%A3o%20de%20Projetos%20de%20Software%29/Metodologia%20Scrum_%20fases%20da%20metodologia%20Scrum_%20fun%C3%A7%C3%B5es%20e%20pap%C3%A9is%20no%20desenvolvimento%20de%20projetos%20segundo%20m%C3%A9todos%20%C3%A1geis_%20requisitos%20e%20e.../7.1%20Orienta%C3%A7%C3%B5es%20de%20Estudo%20-%20Mapa%20Mental%20-%20Tecnologia%20da%20Informa%C3%A7%C3%A3o%20-%20Diego%20Carvalho%20-%20Scrum.pdf)
 2. **Fast-Track (10–15 min):** Passe os olhos na tabela **2017 × 2020**, nos **3 Artefatos × 3 Compromissos** e no mnemônico **`8 – 15 – 4 – 3`**. Se quiser reforço visual, folheie o **Resumo Oficial (`págs. 77–88`)**.
 3. **Ataque o Caderno de Questões (Bloco 3):** Resolva as **10 questões `A–E` inéditas** em [[Dia-15-04.12-Metodologia-Scrum|📝 Dia-15-04.12-Metodologia-Scrum.md]].
+
+---
+
+## 📊 Resultado da Prática de Questões (`04/12/2026` — Dia 15 Real)
+
+- **Caderno:** [[Dia-15-04.12-Metodologia-Scrum|📝 Dia-15-04.12-Metodologia-Scrum]]
+- **Placar:** **`8/10` (`80,0%` 🟢)** — acertos: `Q01`, `Q02`, `Q04–Q09`; erros: **`Q03`** (`D` × Gabarito `A`) e **`Q10`** (`E` × Gabarito `B`).
+
+### 📌 Pontos de Revisão (`R1 +7d`)
+1. **`Q03` — Literalidade do *Product Owner* (`D` × Gabarito `A`):**
+   - O PO é **UMA única pessoa**, **nunca um comitê** (`F`, não `V`!).
+   - O PO **PODE delegar** tarefas/responsabilidades de gerenciamento do *Product Backlog* a outros, mas **permanece responsável** (*accountable*) (`V`, não `F`!).
+   - Apenas o PO tem autoridade para cancelar uma Sprint (`V`).
+2. **`Q10` — Fronteira PO × *Developers* (`E` × Gabarito `B`):**
+   - O **PO** gerencia o *Product Backlog* (lista dinâmica por prioridades — item `II` certo) e define **o quê** gera valor.
+   - Quem planeja quanto trabalho cabe na Sprint e o plano de entrega (*Sprint Backlog*) são os ***Developers*** (item `III` falso: PO não planeja "recursos necessários para cada Sprint").

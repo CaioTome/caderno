@@ -128,3 +128,13 @@
 1. **Abra o PDF da Aula 01:** [1 Noções Iniciais de Inglês.pdf](file:///home/caio/Documentos/github/00.caderno/materias/L%C3%ADngua%20Inglesa%20para%20UFMS/1%20No%C3%A7%C3%B5es%20Iniciais%20de%20Ingl%C3%AAs.pdf) • [🧠 Mapa Mental Oficial](file:///home/caio/Documentos/github/00.caderno/materias/L%C3%ADngua%20Inglesa%20para%20UFMS/No%C3%A7%C3%B5es%20Iniciais%20de%20Ingl%C3%AAs/1.2%20Como%20Estudar%20Ingl%C3%AAs%20para%20Concursos%20-%20Teoria%20-%20Mapa%20Mental%20-%20L%C3%ADngua%20Inglesa%20-%20No%C3%A7%C3%B5es%20Iniciais%20de%20Ingl%C3%AAs.pdf)
 2. **Fast-Track (15 min):** Revise a tabela de **Falsos Cognatos** acima e os **Quadros de Vocabulário (`págs. 32 e 101–106`)** do PDF.
 3. **Ataque o Caderno de Questões (Bloco 2):** Resolva as **10 questões `A–E` inéditas** em [[Dia-15-04.12-Ingles-Nocoes-Iniciais|📝 Dia-15-04.12-Ingles-Nocoes-Iniciais.md]] aplicando **leitura do enunciado primeiro → Skimming/Scanning**.
+
+---
+
+## 📊 Resultado da Prática de Questões (`04/12/2026` — Dia 15 Real)
+
+- **Caderno:** [[Dia-15-04.12-Ingles-Nocoes-Iniciais|📝 Dia-15-04.12-Ingles-Nocoes-Iniciais]]
+- **Placar:** **`10/10` (`100,0%` 🟢)** — gabarito completo (`Q01–Q10` corretas)!
+- **Pontos para Próximas Revisões (`R1 +7d`):**
+  - Base de *Skimming/Scanning*, falsos cognatos, sufixo `-er`, *Gerund*, pronomes *Subject/Object*, advérbios e *Phrasal Verbs* separáveis consolidada.
+  - Na `R1`, focar nos tópicos do PDF que ainda não entraram nesta bateria inicial (ex.: **plurais irregulares/em `-y`**, **voz passiva semântica**, e novos textos longos cronometrados).
