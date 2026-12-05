@@ -19,7 +19,7 @@
 | 13 | quarta-feira | 2/12 | Bloco 1: GTI-02 (Gestão de Processos / BPM) ✅ + Bloco 2: Caderno GTI-02 (10q) e Rev. 20q (LP-15 + LP-17 50/50 + Lógica I–III) ✅ | 08:00 | *n/r* | 13:30 | 14:19 | 00:49 *(tarde; manhã n/r)* | 00:49 *(tarde; manhã n/r)* |
 | 14 | quinta-feira | 3/12 | Bloco 1: LP-04 (Conjunção e Preposição — adiantada de 04/12) + Bloco 2: Caderno 50/50 LP-04 + LP-17 (10q: 7/10) e Rev. R1 L8112-01 (10q: 6/10) + Bloco 3 (Tarde): Releitura L8112-01 + Lista Adicional 15q (LP-04: 8/10 + LP-03: 5/5) | 07:00 | 10:40 | 13:30 | 17:00 | 07:10 | `04:02` *(`01:52` manhã + `02:10` tarde)* |
 | 15 | sexta-feira | 4/12 | Bloco 1: L9784-02 (Lei 9.784/99) + ING-01 (Inglês Aula 01) — adiantadas de 05/12 • Bloco 2: Cadernos L9784-02 (10q: 8/10 c/ resumo aberto) e ING-01 (10q: 10/10) • Bloco 3 (Bônus): ES-07 (Scrum — adiantada de 07/12 — 10q: 8/10) *(Rev. R2 LTI-01 mantida p/ 05/12)* | 08:00 | *n/r* | *n/r* | 19:00 | *n/r* *(11:00 janela)* | `05:13` |
-| 16 | sábado | 5/12 | | | | | | 0 | |
+| 16 | sábado | 5/12 | Bloco 1: LP-05 (Pronomes e Colocação Pronominal — adiantada de 08/12) • Bloco 2: Caderno LP-05 (10q) + Rev. R2 LTI-01 (10q) + Rev. R2 DC-01 (10q — opcional/fim de semana) | 08:30 | | | | | |
 | 17 | domingo | 6/12 | | | | | | 0 | |
 | 18 | segunda-feira | 7/12 | | | | | | 0 | |
 | 19 | terça-feira | 8/12 | | | | | | 0 | |

@@ -64,8 +64,8 @@
 | **`02/12`** | **Qua** | ✅ **`LP-15` + `LP-17` (`9/10`)** + **`RLM-01/02/03` (`8/10`)** ([Caderno 20q](../questoes/revisoes/Dia-13-02.12-Rev-R1-LP15-e-RLM01.md): `17/20`) | **Adiantada:** `GTI-02` Processos / BPM (`9/10`) |
 | **`03/12`** | **Qui** | ✅ **`L8112-01` (`R1`: `6/10`)** + Releitura `8.112` ✅ + [Lista Adicional 15q (`LP-04` `8/10` + `LP-03` `5/5`)](../questoes/lingua-portuguesa/Dia-14-03.12-Reforco-LP04-e-LP03.md) ✅ | **Adiantada:** `LP-04` (`2/5` manhã → `8/10` tarde = `66,7%`) + `LP-17` (`5/5`) |
 | **`04/12`** | **Sex** | ✅ **Dia 15 Real (`26/30` = `86,7%` • `05:13` líq.)** • *`LTI-01` (`R2`) mantida p/ `05/12` (parada às `19:00`)* | **Adiantadas:** `L9784-02` (`8/10` c/ resumo aberto), `ING-01` (`10/10`) e `ES-07` Scrum (`8/10` — de `07/12`) |
-| **`05/12`** | **Sáb** | **`LTI-01` IN 94/2022 (`R2 +15d` — 10q, [caderno já pronto](../questoes/revisoes/Dia-15-04.12-Rev-R2-IN94.md))** | *`L9784-02` e `ING-01` já concluídas em `04/12`!* |
-| **`06/12`** | **Dom** | **`DC-01` (`R2 +15d` — 10q)** • Saldo Semana 3 | *Revisão Espaçada #3* |
+| **`05/12`** | **Sáb** | **`LTI-01` IN 94/2022 (`R2 +15d` — 10q, [caderno já pronto](../questoes/revisoes/Dia-15-04.12-Rev-R2-IN94.md))** • *Opcional (adiantar de `06/12`):* **`DC-01` (`R2 +15d` — 10q, [caderno já pronto](../questoes/revisoes/Dia-16-05.12-Rev-R2-DC01.md))** | **Adiantada (de `08/12`):** `LP-05` Pronomes e Colocação Pronominal *(material pronto!)* |
+| **`06/12`** | **Dom** | **`DC-01` (`R2 +15d` — 10q, [caderno já pronto](../questoes/revisoes/Dia-16-05.12-Rev-R2-DC01.md))** • Saldo Semana 3 | *Revisão Espaçada #3* |
 | **`07/12`** | **Seg** | **`ES-01` Requisitos (`R1 +7d` — 10q)** • `LP-03` (`R1 +7d` — `10q`) | *`ES-07` Scrum já concluída em `04/12`!* |
 | **`08/12`** | **Ter** | **`GTI-04` MPS.BR (`R2 +15d` — 10q)** • **`RLM-04` (`R1 +7d` — 10q)** | `LP-05` Pronomes/Colocação |
 | **`09/12`** | **Qua** | **`RLM-01/02/03` Lógica Proposicional (`R2 +15d` — 10q)** • **`GTI-01` (`R2 +15d` — 10q)** | `RLM-05` Argumentação |
