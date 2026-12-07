@@ -1,6 +1,6 @@
 # 📊 Painel Consolidado de Questões & Desempenho — Concurso UFMS (FAPEC)
 
-> **Última atualização:** `04/12/2026` • **Fonte:** varredura automática dos resumos em `resumos/` e do [CRONOGRAMA_ESTUDOS.md](CRONOGRAMA_ESTUDOS.md).
+> **Última atualização:** `06/12/2026` • **Fonte:** varredura automática dos resumos em `resumos/` e do [CRONOGRAMA_ESTUDOS.md](CRONOGRAMA_ESTUDOS.md).
 > *(Nota: amostras pequenas como 5–6 questões servem como termômetro inicial; o ideal é acumular 25–40 questões por tópico.)*
 
 ---
@@ -9,12 +9,12 @@
 
 | Conteúdo | Disciplina | Acertos | Questões | Aproveitamento | Resumo |
 | :--- | :--- | :---: | :---: | :---: | :--- |
-| **IN SGD/ME nº 94/2022** *(Dia 01 + R1 28/11)* | Legislação de TI | `26` | `32` | **81,3%** | [📄 Abrir](../resumos/legislacao-ti/LTI-01-IN-94-2022.md) |
+| **IN SGD/ME nº 94/2022** *(Dia 01 + R1 28/11 + R2 06/12)* | Legislação de TI | `34` | `42` | **81,0%** | [📄 Abrir](../resumos/legislacao-ti/LTI-01-IN-94-2022.md) |
 | **MPS.BR — MR-MPS-SW (Nível F + E/D/C)** *(3 sessões)* | Governança de TI | `15` | `20` | **75,0%** | [📄 Abrir](../resumos/governanca-ti/GTI-04-MPS-BR.md) |
 | **PMBOK 6ª Edição (Escopo, Cronograma, Riscos, PMO)** *(2 sessões)* | Governança de TI | `11` | `15` | **73,3%** | [📄 Abrir](../resumos/governanca-ti/GTI-01-PMBOK-6.md) |
 | **Gestão de Processos / BPM (`GTI-02`)** | Governança de TI | `9` | `10` | **90,0%** | [📄 Abrir](../resumos/governanca-ti/GTI-02-Gestao-de-Processos-BPM.md) |
 | **Lógica Proposicional (`RLM-01/02/03` unificada)** *(I: `7/11` `63,6%` \| II: `14/17` `82,4%` \| III: `15/18` `83,3%`)* | Raciocínio Lógico | `36` | `46` | **78,3%** | [RLM-01](../resumos/raciocinio-logico/RLM-01-Estruturas-Logicas-I.md) • [02](../resumos/raciocinio-logico/RLM-02-Estruturas-Logicas-II.md) • [03](../resumos/raciocinio-logico/RLM-03-Equivalencias-Logicas.md) |
-| **Adm. Pública (Art. 37 a 41 CF/88)** *(2 sessões)* | Direito Const. | `14` | `20` | **70,0%** | [📄 Abrir](../resumos/legislacao/DC-01-Adm-Publica.md) |
+| **Adm. Pública (Art. 37 a 41 CF/88)** *(3 sessões)* | Direito Const. | `23` | `30` | **76,7%** | [📄 Abrir](../resumos/legislacao/DC-01-Adm-Publica.md) |
 | **Diagramas Lógicos (`RLM-04`)** | Raciocínio Lógico | `10` | `10` | **100,0%** | [📄 Abrir](../resumos/raciocinio-logico/RLM-04-Diagramas-Logicos.md) |
 | **Compreensão e Interpretação de Textos** *(4 sessões)* | Língua Portuguesa | `19` | `20` | **95,0%** | [📄 Abrir](../resumos/lingua-portuguesa/LP-17-Interpretacao-Textos.md) |
 | **Coesão e Coerência Textual** *(2 sessões)* | Língua Portuguesa | `9` | `10` | **90,0%** | [📄 Abrir](../resumos/lingua-portuguesa/LP-15-Coesao-e-Coerencia.md) |
@@ -25,7 +25,7 @@
 | **Lei nº 9.784/1999 (Processo Administrativo)** *(1 sessão — c/ resumo aberto)* | Legislação | `8` | `10` | **80,0%** | [📄 Abrir](../resumos/legislacao/L9784-02-Processo-Administrativo.md) |
 | **Língua Inglesa — Noções Iniciais (`ING-01`)** | Língua Inglesa | `10` | `10` | **100,0%** | [📄 Abrir](../resumos/lingua-inglesa/ING-01-Nocoes-Iniciais.md) |
 | **Metodologia Scrum (`ES-07`)** | Eng. de Software | `8` | `10` | **80,0%** | [📄 Abrir](../resumos/engenharia-software/ES-07-Metodologia-Scrum.md) |
-| **TOTAL (com placar registrado)** | **16 blocos/conteúdos** | **`218`** | **`273`** | **79,9%** | — |
+| **TOTAL (com placar registrado)** | **16 blocos/conteúdos** | **`235`** | **`293`** | **80,2%** | — |
 
 ---
 
@@ -57,3 +57,5 @@
 | `04/12` | **Língua Inglesa — Noções Iniciais (`ING-01`)** | `10/10` *(100,0%)* | 🟢 **Gabarito na estreia (`10/10`)!** Base de *Skimming/Scanning*, falsos cognatos e gramática básica consolidada; na `R1` (`11/12`), testar plurais irregulares e voz passiva semântica. |
 | `04/12` | **Lei nº 9.784/1999 (`L9784-02`)** | `8/10` *(80,0%)* | 🟡 **Feita com o resumo aberto (não reflete memória seca):** dúvida em `Q01` (`Órgão` sem PJ × `Entidade` com PJ; prestar informações = dever) e erro em `Q08` (`Art. 49-B` permite ouvintes na Decisão Coordenada; vedada no poder sancionador). **Obrigatório refazer `R1` (`11/12`) sem consulta!** |
 | `04/12` | **Metodologia Scrum (`ES-07`)** | `8/10` *(80,0%)* | 🟢 **Boa estreia (`8/10`)!** Erros pontuais de literalidade do papel do PO: `Q03` (PO é **1 pessoa**, não comitê, e **pode delegar** mantendo *accountability*) e `Q10` (PO prioriza *Product Backlog*; quem planeja a Sprint são os ***Developers***). |
+| `06/12` | **Revisão `R2 (+15d)`: IN 94/2022 (`LTI-01`)** | `8/10` *(80,0%)* | 🟢 **Consolidada em `81,0%` (`34/42`)!** Corrigiu *TRP* e *Competitividade*; revisar obrigações da contratante no TR (`Q01`), vedação de autenticação SISP + ITIL não exclusiva (`Q04` `?`) e conceito de *Preposto* (`Q06`). |
+| `06/12` | **Revisão `R2 (+15d)`: Adm. Pública CF Art. 37–41 (`DC-01`)** | `9/10` *(90,0%)* | 🟢 **Saltou para `76,7%` (`23/30`)!** Corrigiu *Vinculação* (`Q04`) e *Paridade entre Poderes* (`Q06`). Atenção: `Q07` (edital p/ amigo = **Impessoalidade**, não Nepotismo SV 13) e `Q09` (Precedência Fazendária `Art. 37, XVIII`, acerto no chute). |

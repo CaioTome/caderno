@@ -1,7 +1,7 @@
 # 🚀 Ramp-Up & Guia de Decorebas — Dia 11 (`30/11/2026`)
 ## 💻 Engenharia de Software (ES): Aula 01 — Conceitos, Técnicas de Coleta de Dados / Reunião e Engenharia de Requisitos
 
-> **🔗 Navegação Rápida:** [[Dia-11-30.11-Eng-Software-Requisitos|📝 Caderno de Questões (Dia 11)]] • [[CRONOGRAMA_ESTUDOS|📅 Cronograma]] • [[PAINEL_QUESTOES|📊 Painel de Questões]]
+> **🔗 Navegação Rápida:** [[Dia-11-30.11-Eng-Software-Requisitos|📝 Caderno de Questões (Dia 11)]] • [[Dia-18-07.12-Rev-R1-ES01|🔁 Revisão R1 (Dia 18)]] • [[CRONOGRAMA_ESTUDOS|📅 Cronograma]] • [[PAINEL_QUESTOES|📊 Painel de Questões]]
 
 > **🎯 Foco Estratégico (`TIER S` — Base de Engenharia de Software):** O PDF principal tem **308 páginas**, mas **apenas 39 páginas são teoria** (`págs. 4–42`) e **21 páginas são o Resumo Oficial do PDF** (`págs. 43–63`). Todo o restante (`págs. 64–308`, ou **79,5% do arquivo**) são **questões comentadas**: *Questões Comentadas Gerais (`págs. 64–172`), CEBRASPE (`págs. 173–216`), CESGRANRIO (`págs. 217–220`), FCC (`págs. 221–226`), FGV (`págs. 227–251`), FUNDATEC (`págs. 252–266`), Multibancas (`págs. 267–290`), QUADRIX (`págs. 291–293`) e VUNESP (`págs. 294–308`)*.  
 > **Auditoria de Bancas:** **0 questões da Fundação de Apoio à Pesquisa, ao Ensino e à Cultura (FAPEC)** no material, mas forte presença de **FCC, VUNESP, FGV, FUNDATEC e CESGRANRIO (`A–E`)**, com cobrança idêntica à **Comissão Docente FACOM/UFMS** (taxonomias literais de **Ian Sommerville** e **Roger Pressman**).  

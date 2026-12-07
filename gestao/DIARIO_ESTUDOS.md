@@ -4,18 +4,18 @@
 
 ---
 
-## 🎯 Radar Atual — Problemas & Oportunidades (`04/12/2026` — Fechamento Dia 15)
+## 🎯 Radar Atual — Problemas & Oportunidades (`06/12/2026` — Fechamento Dia 17)
 
 ### 🔴 Problemas & Gargalos (Onde Agir nas Revisões)
 1. **Lei nº 9.784/1999 (`L9784-02`) em `80,0%` (`8/10`), porém resolvida com o resumo aberto:** A própria nota veio acompanhada do alerta do candidato (*"lista bem difícil, fiz com o resumo aberto"*). Consulta mascara a retenção seca; erros em **Órgão × Entidade (`Art. 1º, § 2º`) / Dever de prestar informações (`Art. 4º, IV`)** (`Q01`) e **Decisão Coordenada (`Arts. 49-A/49-B`, significado de *"defeso"*)** (`Q08`). **Obrigatório validar `R1` (`11/12`) 100% sem consulta.**
 2. **Lei nº 8.112/1990 — RJU (`L8112-01`) segue em `56,0%` (`14/25`):** Manter prioridade 🔴 na `R2` (`12/12`).
 3. **Conjunção e Preposição (`LP-04` em `66,7%`, `10/15`), `RLM-01` (`63,6%`) e `DC-01` (`70,0%`):** Manter no radar das próximas revisões (`06/12` para `DC-01`; `09/12` para `Lógica I–III`; `11/12` para `LP-04`).
 4. **Scrum (`ES-07` em `80,0%`, `8/10`) — 2 erros de literalidade do papel do PO:** `Q03` (PO é **1 pessoa**, não comitê, e **pode delegar** mantendo *accountability*) e `Q10` (PO prioriza *Product Backlog*; quem planeja a Sprint são os ***Developers***).
-5. **Revisão `R2` de `IN 94/2022` (`LTI-01`) não executada hoje:** Parada às `19:00` por dor de cabeça; o caderno [Dia-15-04.12-Rev-R2-IN94.md](../questoes/revisoes/Dia-15-04.12-Rev-R2-IN94.md) já está pronto e permanece na data original do plano (`05/12` — sábado).
+5. **Dispersão no domingo (`06/12`) e dúvidas conceituais pontuais:** Janela longa (`07:00–12:42`) com relato de dispersão (pomodoro `15/5`). Nas revisões `R2`, ficaram `LTI-01 Q01/Q04` (obrigações TR e Anexo I/ITIL), dúvida sobre `Preposto` (`Q06`) e `DC-01 Q07` (Impessoalidade × Nepotismo) + `Q09` (Precedência Fazendária no chute).
 
 ### 🟢 Oportunidades & Adiantamentos
-1. **Avanço para `18/53` aulas (`+3` dias de folga no cronograma):** Fechou todo o bloco de sábado (`05/12`: `L9784-02` + `ING-01`) e ainda matou **`ES-07` (Scrum)** da segunda-feira (`07/12`), acumulando **`05:13` líquidos** e **`26/30` (`86,7%`)** no dia.
-2. **Estreia impecável em Inglês (`ING-01`: `10/10` = `100,0%`) e média geral em `79,9%` (`218/273`):** Fim de semana (`05–06/12`) fica livre para executar com calma `LTI-01 (R2)` e `DC-01 (R2)`, além de descansar/recuperar.
+1. **Revisões `R2` de `LTI-01` (`8/10`) e `DC-01` (`9/10`) fechadas com `85,0%` (`17/20`):** `DC-01` superou os `70%` (`76,7%` geral), `LTI-01` manteve `81,0%` (`34/42`) e a **média geral do painel passou de `80%` (`235/293 = 80,2%`)**!
+2. **Semana 4 abre com folga (`18/53` aulas • `+2` dias adiantado):** `ES-07` (segunda `07/12`) já está feita e `LP-05` (terça `08/12`) já está com resumo e caderno prontos.
 
 ---
 
@@ -38,6 +38,8 @@
 | **Dia 13 — `02/12` (Qua)** *(encerrado às `14:19`)* | **RLM-04** *(já concluída em `01/12`!)* + `RLM-02` (`R1`, já feita!) + `LP-15` (`R1`) | Concluída **GTI-02 (BPM)** (`9/10` = `90,0%`, adiantada de `03/12`); concluída **Rev. `20q`** (`LP-15`: `5/5`; `LP-17`: `4/5`; `Lógica I–III`: `8/10`) | `26/30` (`86,7%` no dia) • *`08:00–n/r` / `13:30–14:19` (`00:49` tarde líq.; manhã n/r)* | 🟢 **Adiantado (`14/53` + `R1` `LP-15` fechada)** | **Positivo:** `GTI-02` (`90%`), `LP-15` (`90%` geral), `RLM-02/03` (`100%` hoje). **Atenção:** `RLM-01` (`63,6%`) e `L8112-01` (`53,3%`) seguem como focos de reforço. |
 | **Dia 14 — `03/12` (Qui)** *(encerrado às `17:00`)* | **GTI-02** *(já concluída em `02/12`!)* + Folga de revisão | **Manhã:** Adiantada **LP-04 + LP-17** (`7/10`) e **Rev. `R1` `L8112-01`** (`6/10`). **Tarde:** Releitura `8.112` + **Lista Adicional `15q`** (`LP-04`: `8/10`; `LP-03`: `5/5`) | `26/35` (`74,3%` no dia) • **Líquido: `04:02`** *(`01:52` manhã + `02:10` tarde; `07:10` bruto)* | 🟢 **Adiantado (`15/53`) + `LP-04` recuperada (`8/10` tarde)** | **Positivo:** `LP-04` subiu para `80%` à tarde (`66,7%` geral) e `LP-03` fechou `5/5` (`90%` geral). **Atenção:** manter `L8112-01` (`56%`) como prioridade 🔴 na `R2` (`12/12`). |
 | **Dia 15 — `04/12` (Sex)** *(encerrado às `19:00`)* | **LP-04** *(já concluída em `03/12`!)* + Buffer | Concluídas **L9784-02** (`8/10` c/ resumo aberto) e **ING-01** (`10/10`) — adiantadas de `05/12` + **ES-07 Scrum** (`8/10`, adiantada de `07/12`). *`Rev. R2 LTI-01` mantida p/ `05/12`* | `26/30` (`86,7%` no dia) • **Líquido: `05:13`** *(início `08:00`, fim `19:00`)* | 🟢 **Adiantado (`18/53` • `+3` dias)** | **Positivo:** `ING-01` (`100%`), `ES-07` (`80%`, erros pontuais no PO `Q03/Q10`) e `05:13` líquidos. **Alerta:** `L9784-02` foi feita com resumo aberto (`Q01` dúvida, `Q08` Decisão Coordenada) → validar `R1` sem consulta! |
+| **Dia 16 — `05/12` (Sáb)** | **L9784-02** + **ING-01** *(já concluídas em `04/12`!)* + `LTI-01` (`R2`) | *Sem registro de estudo no dia* | *—* • *`0`h* | 🟡 **Saldo transferido p/ `06/12`** | **Positivo:** folga prévia manteve o cronograma **`+2` dias adiantado**. **Saldo:** `LTI-01 (R2)` transferida para domingo (`06/12`); `LP-05` (que seria adiantada de `08/12`) volta ao fluxo normal da Semana 4. |
+| **Dia 17 — `06/12` (Dom)** *(encerrado às `12:42`)* | **Revisão Espaçada #3** + `DC-01` (`R2`) + `LTI-01` (`R2` saldo) | Concluídas **Rev. `R2` `LTI-01`** (`8/10`) e **Rev. `R2` `DC-01`** (`9/10`) | `17/20` (`85,0%` no dia) • **Líquido: `03:45`** *(`07:00–12:42` • `05:42` bruto; 5h em ciclos `15/5`)* | 🟢 **Revisões `R2` zeradas (`+2` dias adiantado)** | **Positivo:** `DC-01` saltou p/ `76,7%` (`23/30`), `LTI-01` em `81,0%` (`34/42`) e média geral em `80,2%`! **Atenção:** dispersão no domingo; revisar `Q01/Q04/Preposto` (`LTI-01`) e `Impessoalidade × Nepotismo` + `Art. 37, XVIII` (`DC-01`). |
 
 ---
 
@@ -139,4 +141,13 @@
   - **Legislação (`L9784-02` — adiantada de `05/12`):** Resumo [L9784-02-Processo-Administrativo.md](../resumos/legislacao/L9784-02-Processo-Administrativo.md) + [Dia-15-04.12-Lei-9784-99.md](../questoes/legislacao/Dia-15-04.12-Lei-9784-99.md) com **`8/10` (`80,0%` 🟡 — resolvida com o resumo aberto)**: dúvida/branco em **`Q01`** (*Órgão × Entidade `Art. 1º, § 2º` e Dever `Art. 4º, IV`*) e erro em **`Q08`** (*Decisão Coordenada `Arts. 49-A/49-B`, significado de "defeso" e vedação em poder sancionador*). Aula 02 marcada `[x]` no cronograma (`16/53`), com alerta obrigatório de refazer `R1` (`11/12`) **sem consulta**.
   - **Engenharia de Software (`ES-07` Scrum — bloco bônus adiantado de `07/12`):** Resumo [ES-07-Metodologia-Scrum.md](../resumos/engenharia-software/ES-07-Metodologia-Scrum.md) + [Dia-15-04.12-Metodologia-Scrum.md](../questoes/engenharia-software/Dia-15-04.12-Metodologia-Scrum.md) com **`8/10` (`80,0%` 🟢)**: erros em **`Q03`** (*PO é 1 pessoa, não comitê, e pode delegar tarefas mantendo accountability*) e **`Q10`** (*PO prioriza o Product Backlog; quem planeja a Sprint são os Developers*). Aula 07 marcada `[x]` no cronograma (`18/53`).
 - **Saldo transferido:** Caderno de Revisão `R2 (+15d)` de `IN 94/2022` ([Dia-15-04.12-Rev-R2-IN94.md](../questoes/revisoes/Dia-15-04.12-Rev-R2-IN94.md)) não resolvido hoje por dor de cabeça às `19:00`; permanece pronto para execução amanhã (`05/12`, data original programada).
+
+### `Dia 16 — 05/12/2026 (Sábado)`
+- **Status:** Sem registro de estudo no dia (material de `LP-05` já preparado fica aguardando execução na Semana 4; `LTI-01 (R2)` absorvida pelas revisões de domingo `06/12`).
+
+### `Dia 17 — 06/12/2026 (Domingo)` *(encerrado às `12:42`)*
+- **Horário:** Início `07:00` | Fim `12:42` (`05:42` janela bruta) → **`03:45` líquidos** *(5h em ciclos pomodoro `15/5` = `15 × 15 min`)*.
+- **Feito no dia (`17/20` = `85,0%`):**
+  - **Revisão `R2 (+15d)` — `LTI-01` (IN 94/2022):** [Dia-15-04.12-Rev-R2-IN94.md](../questoes/revisoes/Dia-15-04.12-Rev-R2-IN94.md) com **`8/10` (`80,0%` 🟢)** — consolidado em **`34/42` (`81,0%`)**. Erros em **`Q01`** (obrigações da contratante no TR) e **`Q04` `?`** (ITIL não exclusiva em lei + vedação de solução de autenticação SISP), além de dúvida conceitual sobre **Preposto** (`Q06`).
+  - **Revisão `R2 (+15d)` — `DC-01` (CF Art. 37–41):** [Dia-16-05.12-Rev-R2-DC01.md](../questoes/revisoes/Dia-16-05.12-Rev-R2-DC01.md) com **`9/10` (`90,0%` 🟢)** — consolidado subiu para **`23/30` (`76,7%`)**. Erro único em **`Q07`** (*Impessoalidade* × *Nepotismo*) e acerto no chute em **`Q09`** (*Precedência Fazendária — `Art. 37, XVIII`*). `R2` marcada `[x]` para ambas em `PLANO_REVISAO.md`.
 

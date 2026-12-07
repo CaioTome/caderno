@@ -40,8 +40,8 @@
 
 | Aula | Conteúdo | Dia 0 (Real) | Placar Atual | `R1 (+7d)` | `R2 (+15d)` | `R3 (+30d)` | Foco Principal da Revisão |
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :--- |
-| **LTI-01** | IN SGD/ME nº 94/2022 | `20/11` | `81,3%` *(26/32)* | `[x]` `28/11` *(8/10)* | `[ ]` `05/12` | `[ ]` `20/12` | Registro de Oportunidade (*Competitividade*) e Fiscal Técnico × Requisitante. |
-| **DC-01** | Adm. Pública (CF Art. 37–41) | `21/11` | `70,0%` *(14/20)* | `[x]` `28/11` *(7/10)* | `[ ]` `06/12` | `[ ]` `21/12` | Responsabilidade Objetiva (`§6º` — reincidente!), LC do ente no RPPS (`§4º-C`) e Paridade (`XII`). |
+| **LTI-01** | IN SGD/ME nº 94/2022 | `20/11` | `81,0%` *(34/42)* | `[x]` `28/11` *(8/10)* | `[x]` `06/12` *(8/10)* | `[ ]` `20/12` | Obrigações da contratante no TR (`Q01`), vedação de autenticação / ITIL (`Q04`) e conceito de Preposto. |
+| **DC-01** | Adm. Pública (CF Art. 37–41) | `21/11` | `76,7%` *(23/30)* 🟢 | `[x]` `28/11` *(7/10)* | `[x]` `06/12` *(9/10)* | `[ ]` `21/12` | Impessoalidade × Nepotismo (`Q07`), Precedência Fazendária (`Art. 37, XVIII` — `Q09`) e Resp. Objetiva (`§ 6º`). |
 | **RLM-01/02/03** | Lógica Proposicional *(Estruturas I, II e Equivalências)* | `21–25/11` | **`78,3%`** *(36/46 — I: `63,6%`, II: `82,4%`, III: `83,3%`)* 🟢 | `[x]` `01/12` *(13/15)* | `[ ]` `09/12` | `[ ]` `24/12` | Focar `RLM-01` (`"somente se"`, `F→F=V`, contrapositiva de falsa, bicondicional) nas `10q`! |
 | **LP-17** | Interpretação de Textos | `22/11` | `95,0%` *(19/20)* | *(Pausada — `95%`!)* | *(Sprint 4)* | *(Sprint 4)* | Consolidada (`95,0%` em 4 sessões); pausada a partir de `03/12` até os simulados da Sprint 4. |
 | **GTI-04** | MPS.BR (Nível F) | `23/11` | `75,0%` *(15/20)* | `[x]` `01/12` *(4/5)* | `[ ]` `08/12` | `[ ]` `23/12` | `AP 4.1/4.2` = Nível B (`Q09`), `CP-F` (`AP 2.2`) e 5 processos Nível F. |
@@ -64,9 +64,9 @@
 | **`02/12`** | **Qua** | ✅ **`LP-15` + `LP-17` (`9/10`)** + **`RLM-01/02/03` (`8/10`)** ([Caderno 20q](../questoes/revisoes/Dia-13-02.12-Rev-R1-LP15-e-RLM01.md): `17/20`) | **Adiantada:** `GTI-02` Processos / BPM (`9/10`) |
 | **`03/12`** | **Qui** | ✅ **`L8112-01` (`R1`: `6/10`)** + Releitura `8.112` ✅ + [Lista Adicional 15q (`LP-04` `8/10` + `LP-03` `5/5`)](../questoes/lingua-portuguesa/Dia-14-03.12-Reforco-LP04-e-LP03.md) ✅ | **Adiantada:** `LP-04` (`2/5` manhã → `8/10` tarde = `66,7%`) + `LP-17` (`5/5`) |
 | **`04/12`** | **Sex** | ✅ **Dia 15 Real (`26/30` = `86,7%` • `05:13` líq.)** • *`LTI-01` (`R2`) mantida p/ `05/12` (parada às `19:00`)* | **Adiantadas:** `L9784-02` (`8/10` c/ resumo aberto), `ING-01` (`10/10`) e `ES-07` Scrum (`8/10` — de `07/12`) |
-| **`05/12`** | **Sáb** | **`LTI-01` IN 94/2022 (`R2 +15d` — 10q, [caderno já pronto](../questoes/revisoes/Dia-15-04.12-Rev-R2-IN94.md))** • *Opcional (adiantar de `06/12`):* **`DC-01` (`R2 +15d` — 10q, [caderno já pronto](../questoes/revisoes/Dia-16-05.12-Rev-R2-DC01.md))** | **Adiantada (de `08/12`):** `LP-05` Pronomes e Colocação Pronominal *(material pronto!)* |
-| **`06/12`** | **Dom** | **`DC-01` (`R2 +15d` — 10q, [caderno já pronto](../questoes/revisoes/Dia-16-05.12-Rev-R2-DC01.md))** • Saldo Semana 3 | *Revisão Espaçada #3* |
-| **`07/12`** | **Seg** | **`ES-01` Requisitos (`R1 +7d` — 10q)** • `LP-03` (`R1 +7d` — `10q`) | *`ES-07` Scrum já concluída em `04/12`!* |
+| **`05/12`** | **Sáb** | *Sem estudo no dia (`LTI-01 R2` transferida p/ `06/12`)* | *`L9784-02` e `ING-01` já concluídas em `04/12`! (`LP-05` segue para `08/12`)* |
+| **`06/12`** | **Dom** | ✅ **`LTI-01` (`R2`: `8/10`)** + **`DC-01` (`R2`: `9/10`)** = **`17/20` (`85,0%`)** | *Revisão Espaçada #3 (somente revisões)* |
+| **`07/12`** | **Seg** | **`ES-01` Requisitos (`R1 +7d` — 10q, [caderno pronto](../questoes/revisoes/Dia-18-07.12-Rev-R1-ES01.md))** • **`LP-03` (`R1 +7d` — 10q, [caderno pronto](../questoes/revisoes/Dia-18-07.12-Rev-R1-LP03.md))** | **Adiantada (de `08/12`):** `LP-05` Pronomes e Colocação Pronominal *(`ES-07` já concluída em `04/12`!)* |
 | **`08/12`** | **Ter** | **`GTI-04` MPS.BR (`R2 +15d` — 10q)** • **`RLM-04` (`R1 +7d` — 10q)** | `LP-05` Pronomes/Colocação |
 | **`09/12`** | **Qua** | **`RLM-01/02/03` Lógica Proposicional (`R2 +15d` — 10q)** • **`GTI-01` (`R2 +15d` — 10q)** | `RLM-05` Argumentação |
 | **`10/12`** | **Qui** | **`GTI-02` Processos/BPM (`R1 +7d` — 10q)** | `ES-03` Testes de Software |

@@ -2,22 +2,22 @@
 title: 📚 Caderno de Estudos — UFMS (Analista de TI)
 ---
 
-# 🎯 Estudo de Hoje — Dia 16 (`05/12/2026` • Sábado)
+# 🎯 Estudo de Hoje — Dia 18 (`07/12/2026` • Segunda-feira)
 
 > *Painel diário de organização (reescrito a cada sessão; os resumos e cadernos de questões ficam salvos permanentemente em `resumos/` e `questoes/`).*
 
 ### ⏱️ Registro Rápido do Dia
-- **Hora Início:** `08:30` | **Pausa Almoço:** `—` | **Retorno Tarde:** `—` | **Fim:** `—` | **Líquido:** `—`
-- **Meta de Questões Hoje:** **`20` a `30` questões** — `LP-05` (`10q` A–E) + `LTI-01 R2` (`10q` A–E) + *Opcional/Fim de Semana:* `DC-01 R2` (`10q`)
+- **Hora Início:** `07:00` | **Pausa Almoço:** `—` | **Retorno Tarde:** `—` | **Fim:** `—` | **Líquido:** `—`
+- **Meta de Questões Hoje:** **`30` questões** (`A–E`) — `LP-05` (`10q`) + `ES-01 R1` (`10q`) + `LP-03 R1` (`10q`)
 
-### 📚 Bloco 1 — Conteúdo Novo (Terça `08/12` adiantado • `⚡ TIER A — Cadeia Gramatical 3/9`)
-- [ ] **Língua Portuguesa (`LP-05`):** Ler o Ramp-Up **[[LP-05-Pronomes-e-Colocacao-Pronominal|🚀 LP-05 — Classes de Palavras: Pronomes e Colocação Pronominal]]** (`156 págs` • `100% Gramática` — ⚠️ *pular págs. 71–87 do PDF, que vieram trocadas com resumo de Verbos!*) + conferir Resumo Oficial de Colocação (`págs. 152–154`)
+### 📚 Bloco 1 — Conteúdo Novo (`LP-05` adiantada de `08/12` • `⚡ TIER A — Cadeia Gramatical 3/9`)
+- [ ] **Língua Portuguesa (`LP-05`):** Ler o Ramp-Up **[[LP-05-Pronomes-e-Colocacao-Pronominal|🚀 LP-05 — Classes de Palavras: Pronomes e Colocação Pronominal]]** (`156 págs` • `100%` Gramática — ⚠️ *pular págs. 71–87 do PDF, que vieram trocadas com resumo de Verbos!*) + conferir Resumo Oficial de Colocação (`págs. 152–154`)
 
-### 🔁 Bloco 2 — Prática & Revisões Programadas (`R2 +15d`)
+### 🔁 Bloco 2 — Prática do Dia & Revisões `R1 (+7d)` Programadas
 - [ ] **Assunto Novo (`10q` A–E):** **[[Dia-16-05.12-Pronomes-e-Colocacao-Pronominal|📝 Caderno LP-05 — Pronomes e Colocação Pronominal (10q A–E)]]** *(5q Pronomes + 5q Colocação Pronominal; regra 50/50 de `LP-17` pausada)*
-- [ ] **Revisão Programada `R2 (+15d)` — Vence Hoje (`05/12`):** **[[Dia-15-04.12-Rev-R2-IN94|🔁 Caderno R2 — IN SGD/ME nº 94/2022 (10q inéditas)]]** *(foco nos erros da `R1`: Registro de Oportunidade → Competitividade e Fiscal Técnico × Requisitante)*
-- [ ] **Revisão Programada `R2 (+15d)` — Vence Amanhã (`06/12` • pronto para adiantar!):** **[[Dia-16-05.12-Rev-R2-DC01|🔁 Caderno R2 — Direito Constitucional: CF Art. 37–41 (10q inéditas)]]** *(reler 2 min de Responsabilidade Civil Objetiva `Art. 37, § 6º` e Paridade `Art. 37, XII` antes de iniciar!)*
-- [ ] Enviar no fim do dia os gabaritos marcados e o tempo líquido para fechamento do Dia 16
+- [ ] **Revisão Programada `R1 (+7d)` — `ES-01` (`10q` inéditas):** **[[Dia-18-07.12-Rev-R1-ES01|🔁 Caderno R1 — Eng. de Software: Conceitos e Requisitos (10q A–E)]]** *(foco nos subtópicos ainda não testados: Critérios de Aceitação, Rastreabilidade em Casos de Uso, Revisão/Walkthrough, Card Sorting, MVP, Brainstorm e Trade-offs)*
+- [ ] **Revisão Programada `R1 (+7d)` — `LP-03` (`10q` inéditas):** **[[Dia-18-07.12-Rev-R1-LP03|🔁 Caderno R1 — Língua Portuguesa: Classes de Palavras (10q A–E)]]** *(atenção à `Q03` — Inversão Substantivo + Adjetivo, único ponto de erro anterior em `LP-03`!)*
+- [ ] Enviar no fim do dia os gabaritos marcados e o tempo líquido para fechamento do Dia 18
 
 ---
 
