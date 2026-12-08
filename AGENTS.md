@@ -31,6 +31,7 @@
 | [.agent/skills/skill-professor.md](.agent/skills/skill-professor.md) | **Skill obrigatória permanente** de postura do agente (professor imparcial, diagnóstico por dados e protocolo anti-reincidência). |
 | [.agent/skills/skill-resumo.md](.agent/skills/skill-resumo.md) | **Skill obrigatória** para gerar Resumos de Ramp-Up e conduzir prática interativa. |
 | [.agent/skills/skill-questoes.md](.agent/skills/skill-questoes.md) | **Skill obrigatória** para gerar e registrar histórico nos Cadernos de Questões (`A–E`). |
+| [.agent/skills/skill-semana.md](.agent/skills/skill-semana.md) | **Skill obrigatória** para preparação semanal em lote (*"Crie o material da Semana"*): executa dia a dia (estudo + revisões) e organiza `site/index.md` por dia da semana. |
 
 ### Pastas padronizadas por disciplina (`resumos/` e `questoes/`):
 - `lingua-portuguesa/` (`LP-XX`)
@@ -81,6 +82,8 @@
    - *(Se o candidato pedir prática interativa no chat em vez de caderno, enviar 1 questão por vez sem gabarito, conforme seção 5 de `skill-resumo.md`.)*
 4. **Regra Especial de Língua Portuguesa (`LP-17` Pausada desde `03/12/2026`):**
    - A intercalação 50/50 com **Compreensão e Interpretação de Textos (`LP-17`)** foi **temporariamente suspensa** a pedido do candidato após atingir **`19/20` (`95,0%`)** em 4 sessões, liberando `100%` das questões de Português para o fechamento da cadeia gramatical (`LP-04` a `LP-12`). Retomar `LP-17` apenas nos simulados da **Sprint 4 (`11–15/01`)**.
+4.1 **Modo Semanal em Lote (*"Crie o material da Semana"*):**
+   - No início de cada semana, quando o candidato solicitar *"Crie o material da Semana"* (ou equivalente), seguir integralmente [.agent/skills/skill-semana.md](.agent/skills/skill-semana.md): preparar **toda a semana dia por dia** (um dia por etapa + commit por dia, para não perder qualidade), gerando Resumos de Ramp-Up + Cadernos de Questões novos + Cadernos de Revisão Espaçada (`R1`/`R2`/`R3`), atualizando `CRONOGRAMA_ESTUDOS.md` (sem `[x]`), `PLANO_REVISAO.md`, links bidirecionais nos resumos revisados, reescrevendo `site/index.md` separado por dia (`# Segunda — X de Mês`, `## Bloco 1`, `## Bloco 2`, ..., `# Domingo — Z de Mês`) e realizando `commit` + `push` ao final.
 5. **Fechamento da Sessão (após o candidato responder):**
    - Aplicar integralmente [.agent/skills/skill-professor.md](.agent/skills/skill-professor.md): avaliar respostas e opiniões com imparcialidade, elogiar apenas mérito real, dissecar exatamente onde o raciocínio quebrou e ensinar como corrigir (com mnemônicos para decorebas).
    - Registrar no próprio caderno em `questoes/<disciplina>/Dia-XX-DD.MM-<Tema>.md` as alternativas escolhidas (`[x]`, `✅`/`❌`), o placar no cabeçalho e o histórico na tabela final.
