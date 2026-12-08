@@ -66,8 +66,8 @@
 | **`04/12`** | **Sex** | ✅ **Dia 15 Real (`26/30` = `86,7%` • `05:13` líq.)** • *`LTI-01` (`R2`) mantida p/ `05/12` (parada às `19:00`)* | **Adiantadas:** `L9784-02` (`8/10` c/ resumo aberto), `ING-01` (`10/10`) e `ES-07` Scrum (`8/10` — de `07/12`) |
 | **`05/12`** | **Sáb** | *Sem estudo no dia (`LTI-01 R2` transferida p/ `06/12`)* | *`L9784-02` e `ING-01` já concluídas em `04/12`! (`LP-05` segue para `08/12`)* |
 | **`06/12`** | **Dom** | ✅ **`LTI-01` (`R2`: `8/10`)** + **`DC-01` (`R2`: `9/10`)** = **`17/20` (`85,0%`)** | *Revisão Espaçada #3 (somente revisões)* |
-| **`07/12`** | **Seg** | **`ES-01` Requisitos (`R1 +7d` — 10q, [caderno pronto](../questoes/revisoes/Dia-18-07.12-Rev-R1-ES01.md))** • **`LP-03` (`R1 +7d` — 10q, [caderno pronto](../questoes/revisoes/Dia-18-07.12-Rev-R1-LP03.md))** | **Adiantada (de `08/12`):** `LP-05` Pronomes e Colocação Pronominal *(`ES-07` já concluída em `04/12`!)* |
-| **`08/12`** | **Ter** | **`GTI-04` MPS.BR (`R2 +15d` — 10q)** • **`RLM-04` (`R1 +7d` — 10q)** | `LP-05` Pronomes/Colocação |
+| **`07/12`** | **Seg** | ✅ **`ES-01` Requisitos (`R1 +7d`: `7/10`, acum. `85,0%` — [caderno](../questoes/revisoes/Dia-18-07.12-Rev-R1-ES01.md))** • ✅ **`LP-03` (`R1 +7d`: `7/10`, acum. `80,0%` — [caderno](../questoes/revisoes/Dia-18-07.12-Rev-R1-LP03.md))** | ✅ **Adiantada (de `08/12`):** `LP-05` Pronomes e Colocação Pronominal (`7/10` = `70,0%`) *(`ES-07` já concluída em `04/12`!)* |
+| **`08/12`** | **Ter** | **`GTI-04` MPS.BR (`R2 +15d` — 10q)** • **`RLM-04` (`R1 +7d` — 10q)** | *`LP-05` já concluída em `07/12`! (Janela livre p/ adiantar `RLM-05` Argumentação)* |
 | **`09/12`** | **Qua** | **`RLM-01/02/03` Lógica Proposicional (`R2 +15d` — 10q)** • **`GTI-01` (`R2 +15d` — 10q)** | `RLM-05` Argumentação |
 | **`10/12`** | **Qui** | **`GTI-02` Processos/BPM (`R1 +7d` — 10q)** | `ES-03` Testes de Software |
 | **`11/12`** | **Sex** | **`LP-04` Conjunções (`R1 +7d`)** • **`L9784-02` (`R1 +7d` — ⚠️ sem consulta!)** • **`ES-07` Scrum (`R1 +7d`)** | `LP-06` Tempos/Modos Verbais |
@@ -81,15 +81,15 @@
 ### 🟢 Bloco A — Ciclo Completo `7 / 15 / 30` Antes da Sprint 4 (`12` aulas: `30/11` a `11/12`)
 | Aula | Conteúdo | Dia 0 | `R1 (+7d)` | `R2 (+15d)` | `R3 (+30d)` |
 | :--- | :--- | :---: | :---: | :---: | :---: |
-| **ES-01** | Eng. Software — Conceitos e Requisitos | `30/11` | `07/12` | `15/12` | `30/12` |
-| **LP-03** | LP — Classes de Palavras *(adiantada!)* | `30/11` | `07/12` | `15/12` | `30/12` |
+| **ES-01** | Eng. Software — Conceitos e Requisitos | `30/11` | `07/12` ✅ *(7/10)* | `15/12` | `30/12` |
+| **LP-03** | LP — Classes de Palavras *(adiantada!)* | `30/11` | `07/12` ✅ *(7/10)* | `15/12` | `30/12` |
 | **RLM-04** | RLM — Diagramas Lógicos *(adiantada!)* | `01/12` | `08/12` | `16/12` | `31/12` |
 | **GTI-02** | GTI — Análise/Gestão de Processos (BPM) *(adiantada!)* | `02/12` | `09/12` | `17/12` | `01/01` |
 | **LP-04** | LP — Conjunção e Preposição *(TIER S — `10/15` = `66,7%`)* | `03/12` | `10/12` *(reforço `8/10` em `03/12`)* | `18/12` | `02/01` |
 | **L9784-02** | Lei nº 9.784/1999 *(TIER S — `8/10` c/ resumo aberto)* | `04/12` | `11/12` *(⚠️ sem consulta!)* | `19/12` | `03/01` |
 | **ING-01** | Inglês — Noções Iniciais *(`10/10`)* | `04/12` | `11/12` | `19/12` | `03/01` |
 | **ES-07** | Eng. Software — Scrum *(TIER S — `8/10`)* | `04/12` | `11/12` | `19/12` | `03/01` |
-| **LP-05** | LP — Pronomes e Colocação Pronominal | `08/12` | `15/12` | `23/12` | `07/01` |
+| **LP-05** | LP — Pronomes e Colocação Pronominal *(adiantada!)* | `07/12` | `14/12` | `22/12` | `06/01` |
 | **RLM-05** | RLM — Lógica de Argumentação *(TIER S)* | `09/12` | `16/12` | `24/12` | `08/01` |
 | **ES-03** | Eng. Software — Testes de Software *(TIER S)* | `10/12` | `17/12` | `25/12` | `09/01` |
 | **LP-06** | LP — Tempos e Modos Verbais | `11/12` | `18/12` | `26/12` | `10/01` |

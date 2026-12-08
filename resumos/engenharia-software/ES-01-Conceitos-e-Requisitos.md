@@ -207,13 +207,15 @@ Concepção ──► Levantamento ──► Elaboração ──► Negociação
 
 ---
 
-## 📊 Resultado da Prática de Questões (`30/11/2026`)
+## 📊 Resultado da Prática de Questões (`30/11/2026` e `07/12/2026`)
 
-- **Pontuação:** **`10/10` (`100,0%`)** no caderno [[Dia-11-30.11-Eng-Software-Requisitos|📝 Dia-11-30.11-Eng-Software-Requisitos]].
-- **Cobertura consolidada:** RF × RNF, Origem dos RNF (Produto/Organizacionais/Externos), Métricas de Confiabilidade, Estudo de Viabilidade, Tarefas da Eng. de Requisitos, Entrevistas, Etnografia, Prototipação (ciclo de vida), Verificação de Completeza e Matriz de Rastreabilidade.
+- **Estreia (`30/11` — Dia 11):** **`10/10` (`100,0%`)** no caderno [[Dia-11-30.11-Eng-Software-Requisitos|📝 Dia-11-30.11-Eng-Software-Requisitos]].
+- **Revisão `R1 (+7d)` (`07/12` — Dia 18):** **`7/10` (`70,0%`)** no caderno [[Dia-18-07.12-Rev-R1-ES01|🔁 Dia-18-07.12-Rev-R1-ES01]] *(acertos: Q01, Q03, Q04, Q07–Q10; erros: **Q02**, **Q05** [contestada], **Q06**)*.
+- **Consolidado `ES-01`:** **`17/20` (`85,0%`)** 🟢.
+- **Cobertura consolidada:** RF × RNF, Origem dos RNF (Produto/Organizacionais/Externos), Métricas de Confiabilidade, Estudo de Viabilidade, Tarefas da Eng. de Requisitos, Entrevistas, Etnografia, Prototipação, Verificação de Completeza, Critérios de Aceitação, *Walkthrough*/Inspeção, Gerenciamento de Requisitos, MVP, *Brainstorm*, Negociação/*Trade-offs* e Dificuldades na Elicitação.
 
-### 📌 Pontos para Próximas Revisões (`R1 +7d` em `07/12`)
-Para fechar a meta recomendada de **25–40 questões** por tópico `TIER S`, atacar na `R1` os subtópicos de decoreba **ainda não testados** nesta primeira bateria de 10q:
-1. **Hierarquia Ágil & QFD:** Épico × *Feature* × História (`3 C's`) e Qualidade (*Normais × Esperados × Fascinantes*).
-2. **Outras Técnicas de Elicitação/Reunião:** *JAD*, *Workshop*, *Grupo Focal*, *Análise de Protocolos* × *Apprenticing* × *VORD* × *Card Sorting* e formatos de entrevista (*Pirâmide / Funil / Diamante*).
-3. **Revisão Técnica & Rastreabilidade:** *Inspeção* (5 etapas) × *Walkthrough* (2 etapas); Rastreabilidade *Horizontal × Vertical* e *Forward × Backward*.
+### 📌 Pontos para Próximas Revisões (`R2 +15d` em `15/12`)
+1. **Rastreabilidade em Casos de Uso (`Q02`):** A ausência de **cenários alternativos e exceções** compromete principalmente a rastreabilidade completa entre requisitos, fluxos tratados e testes.
+2. **Validação × Stakeholders (`Q05`):** Na teoria formal (Sommerville, págs. 30, 61 e 63) e nas bancas FGV/FAPEC, a **validação** assegura que os requisitos atendam às necessidades e expectativas dos ***stakeholders*** como um todo — conceito mais amplo que inclui os usuários finais, clientes, patrocinadores e órgãos reguladores.
+3. ***Card Sorting* (`Q06`):** Técnica rápida e de baixo custo (presencial ou remota, qualitativa + quantitativa) na qual usuários agrupam cartões para **estruturar informações/categorias** (menus e arquitetura da informação).
+4. **Subtópicos restantes:** Reforçar **Hierarquia Ágil (`3 C's`)**, **QFD (*Normais × Esperados × Fascinantes*)**, ***JAD / VORD / Análise de Protocolos / Apprenticing*** e **Rastreabilidade Horizontal × Vertical**.

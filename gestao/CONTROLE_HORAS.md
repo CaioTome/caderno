@@ -21,7 +21,7 @@
 | 15 | sexta-feira | 4/12 | Bloco 1: L9784-02 (Lei 9.784/99) + ING-01 (Inglês Aula 01) — adiantadas de 05/12 • Bloco 2: Cadernos L9784-02 (10q: 8/10 c/ resumo aberto) e ING-01 (10q: 10/10) • Bloco 3 (Bônus): ES-07 (Scrum — adiantada de 07/12 — 10q: 8/10) *(Rev. R2 LTI-01 mantida p/ 05/12)* | 08:00 | *n/r* | *n/r* | 19:00 | *n/r* *(11:00 janela)* | `05:13` |
 | 16 | sábado | 5/12 | | | | | | 0 | |
 | 17 | domingo | 6/12 | Revisões Programadas: LTI-01 (R2 +15d — 10q: 8/10) + DC-01 (R2 +15d — 10q: 9/10) | 07:00 | | | 12:42 | 05:42 | `03:45` *(5h em ciclos 15/5 = 15×15min)* |
-| 18 | segunda-feira | 7/12 | Bloco 1: LP-05 (Pronomes e Colocação Pronominal — adiantada de 08/12) • Bloco 2: Caderno LP-05 (10q) + Rev. R1 ES-01 (10q) + Rev. R1 LP-03 (10q) | 07:00 | | | | | |
+| 18 | segunda-feira | 7/12 | Bloco 1: LP-05 (Pronomes e Colocação Pronominal — adiantada de 08/12: 7/10) • Bloco 2: Rev. R1 ES-01 (10q: 7/10) + Rev. R1 LP-03 (10q: 7/10) | 07:00 | 11:00 | 14:00 | 15:30 | 05:30 | `04:08` *(75% de `05:30` = `04:07:30`)* |
 | 19 | terça-feira | 8/12 | | | | | | 0 | |
 | 20 | quarta-feira | 9/12 | | | | | | 0 | |
 | 21 | quinta-feira | 10/12 | | | | | | 0 | |

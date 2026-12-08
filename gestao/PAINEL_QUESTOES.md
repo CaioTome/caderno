@@ -1,6 +1,6 @@
 # 📊 Painel Consolidado de Questões & Desempenho — Concurso UFMS (FAPEC)
 
-> **Última atualização:** `06/12/2026` • **Fonte:** varredura automática dos resumos em `resumos/` e do [CRONOGRAMA_ESTUDOS.md](CRONOGRAMA_ESTUDOS.md).
+> **Última atualização:** `07/12/2026` • **Fonte:** varredura automática dos resumos em `resumos/` e do [CRONOGRAMA_ESTUDOS.md](CRONOGRAMA_ESTUDOS.md).
 > *(Nota: amostras pequenas como 5–6 questões servem como termômetro inicial; o ideal é acumular 25–40 questões por tópico.)*
 
 ---
@@ -18,14 +18,15 @@
 | **Diagramas Lógicos (`RLM-04`)** | Raciocínio Lógico | `10` | `10` | **100,0%** | [📄 Abrir](../resumos/raciocinio-logico/RLM-04-Diagramas-Logicos.md) |
 | **Compreensão e Interpretação de Textos** *(4 sessões)* | Língua Portuguesa | `19` | `20` | **95,0%** | [📄 Abrir](../resumos/lingua-portuguesa/LP-17-Interpretacao-Textos.md) |
 | **Coesão e Coerência Textual** *(2 sessões)* | Língua Portuguesa | `9` | `10` | **90,0%** | [📄 Abrir](../resumos/lingua-portuguesa/LP-15-Coesao-e-Coerencia.md) |
-| **Classes de Palavras (`LP-03`)** *(2 sessões)* | Língua Portuguesa | `9` | `10` | **90,0%** | [📄 Abrir](../resumos/lingua-portuguesa/LP-03-Classes-de-Palavras.md) |
+| **Classes de Palavras (`LP-03`)** *(3 sessões)* | Língua Portuguesa | `16` | `20` | **80,0%** | [📄 Abrir](../resumos/lingua-portuguesa/LP-03-Classes-de-Palavras.md) |
 | **Conjunção e Preposição (`LP-04`)** *(2 sessões)* | Língua Portuguesa | `10` | `15` | **66,7%** | [📄 Abrir](../resumos/lingua-portuguesa/LP-04-Conjuncao-e-Preposicao.md) |
 | **Lei nº 8.112/1990 (Regime Jurídico Único — RJU)** *(3 sessões)* | Legislação | `14` | `25` | **56,0%** | [📄 Abrir](../resumos/legislacao/L8112-01-Regime-Juridico-Unico.md) |
-| **Conceitos e Engenharia de Requisitos (`ES-01`)** | Eng. de Software | `10` | `10` | **100,0%** | [📄 Abrir](../resumos/engenharia-software/ES-01-Conceitos-e-Requisitos.md) |
+| **Conceitos e Engenharia de Requisitos (`ES-01`)** *(2 sessões)* | Eng. de Software | `17` | `20` | **85,0%** | [📄 Abrir](../resumos/engenharia-software/ES-01-Conceitos-e-Requisitos.md) |
 | **Lei nº 9.784/1999 (Processo Administrativo)** *(1 sessão — c/ resumo aberto)* | Legislação | `8` | `10` | **80,0%** | [📄 Abrir](../resumos/legislacao/L9784-02-Processo-Administrativo.md) |
 | **Língua Inglesa — Noções Iniciais (`ING-01`)** | Língua Inglesa | `10` | `10` | **100,0%** | [📄 Abrir](../resumos/lingua-inglesa/ING-01-Nocoes-Iniciais.md) |
 | **Metodologia Scrum (`ES-07`)** | Eng. de Software | `8` | `10` | **80,0%** | [📄 Abrir](../resumos/engenharia-software/ES-07-Metodologia-Scrum.md) |
-| **TOTAL (com placar registrado)** | **16 blocos/conteúdos** | **`235`** | **`293`** | **80,2%** | — |
+| **Pronomes e Colocação Pronominal (`LP-05`)** | Língua Portuguesa | `7` | `10` | **70,0%** | [📄 Abrir](../resumos/lingua-portuguesa/LP-05-Pronomes-e-Colocacao-Pronominal.md) |
+| **TOTAL (com placar registrado)** | **17 blocos/conteúdos** | **`256`** | **`323`** | **79,3%** | — |
 
 ---
 
@@ -58,4 +59,7 @@
 | `04/12` | **Lei nº 9.784/1999 (`L9784-02`)** | `8/10` *(80,0%)* | 🟡 **Feita com o resumo aberto (não reflete memória seca):** dúvida em `Q01` (`Órgão` sem PJ × `Entidade` com PJ; prestar informações = dever) e erro em `Q08` (`Art. 49-B` permite ouvintes na Decisão Coordenada; vedada no poder sancionador). **Obrigatório refazer `R1` (`11/12`) sem consulta!** |
 | `04/12` | **Metodologia Scrum (`ES-07`)** | `8/10` *(80,0%)* | 🟢 **Boa estreia (`8/10`)!** Erros pontuais de literalidade do papel do PO: `Q03` (PO é **1 pessoa**, não comitê, e **pode delegar** mantendo *accountability*) e `Q10` (PO prioriza *Product Backlog*; quem planeja a Sprint são os ***Developers***). |
 | `06/12` | **Revisão `R2 (+15d)`: IN 94/2022 (`LTI-01`)** | `8/10` *(80,0%)* | 🟢 **Consolidada em `81,0%` (`34/42`)!** Corrigiu *TRP* e *Competitividade*; revisar obrigações da contratante no TR (`Q01`), vedação de autenticação SISP + ITIL não exclusiva (`Q04` `?`) e conceito de *Preposto* (`Q06`). |
-| `06/12` | **Revisão `R2 (+15d)`: Adm. Pública CF Art. 37–41 (`DC-01`)** | `9/10` *(90,0%)* | 🟢 **Saltou para `76,7%` (`23/30`)!** Corrigiu *Vinculação* (`Q04`) e *Paridade entre Poderes* (`Q06`). Atenção: `Q07` (edital p/ amigo = **Impessoalidade**, não Nepotismo SV 13) e `Q09` (Precedência Fazendária `Art. 37, XVIII`, acerto no chute). |
+| `06/12` | **Revisão `R2 (+15d)`: Adm. Pública CF Art. 37–41 (`DC-01`)** | `9/10` *(90,0%)* | `DC-01` saltou para `76,7%` (`23/30`)! Corrigiu *Vinculação* (`Q04`) e *Paridade entre Poderes* (`Q06`). Atenção: `Q07` (edital p/ amigo = **Impessoalidade**, não Nepotismo SV 13) e `Q09` (Precedência Fazendária `Art. 37, XVIII`, acerto no chute). |
+| `07/12` | **Pronomes e Colocação Pronominal (`LP-05`)** | `7/10` *(70,0%)* | 🟡 **Base no limite (`70,0%`), forte na colocação avançada (`Q06–Q09` 100%):** revisar concordância de tratamento (gênero = sexo do interlocutor, possessivo 3ª pessoa — `Q02`), uniformidade `você` + `o` (`Q03`) e proibição absoluta de ênclise no futuro (`Seria-lhe` ❌ — `Q10`). |
+| `07/12` | **Revisão `R1 (+7d)`: Conceitos e Requisitos (`ES-01`)** | `7/10` *(70,0%)* | 🟢 **Consolidada em `85,0%` (`17/20`):** acertou Critérios de Aceitação, *Walkthrough*, Gerenciamento, MVP, *Brainstorm* e *Trade-offs*. Revisar rastreabilidade em **Casos de Uso** (cenários alternativos/exceções — `Q02`), ***Card Sorting*** (`Q06`) e escopo amplo de ***stakeholders*** na validação (`Q05`). |
+| `07/12` | **Revisão `R1 (+7d)`: Classes de Palavras (`LP-03`)** | `7/10` *(70,0%)* | 🟢 **Consolidada em `80,0%` (`16/20`), gabaritando `Q04–Q10` (`7/7` em Adjetivos/Advérbios/`bastante`/`"até"`):** erro nos **plurais compostos** (`Q01` `grão-senhores`/`caça-talentos` e `Q02` `explorações humano-robóticas`) e **reincidência em Inversão Subst.+Adj. (`Q03`)** (`verdadeiro produto` × `produto verdadeiro`). |

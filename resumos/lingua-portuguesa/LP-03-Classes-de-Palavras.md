@@ -106,10 +106,14 @@
 
 ---
 
-## 📊 Resultado da Prática de Questões (`30/11/2026` — Dia 11 Real)
+## 📊 Resultado da Prática de Questões (`30/11/2026` a `07/12/2026`)
 
 - **Caderno 1 (`30/11`):** [[Dia-11-30.11-Classes-Palavras-Interpretacao|📝 Dia-11-30.11-Classes-Palavras-Interpretacao]] — **`9/10` (`90,0%`)** (`LP-03`: `4/5` = `80,0%` *(erro em **Q03**)* | `LP-17`: `5/5` = `100,0%`).
-- **Caderno 2 (`03/12` — Reforço `5q`):** [[Dia-14-03.12-Reforco-LP04-e-LP03|📝 Dia-14-03.12-Reforco-LP04-e-LP03]] — **`5/5` (`100,0%` 🟢)** (`Q11–Q15` gabaritadas) — **Acumulado `LP-03`: `9/10` (`90,0%`)**.
+- **Caderno 2 (`03/12` — Reforço `5q`):** [[Dia-14-03.12-Reforco-LP04-e-LP03|📝 Dia-14-03.12-Reforco-LP04-e-LP03]] — **`5/5` (`100,0%` 🟢)** (`Q11–Q15` gabaritadas).
+- **Revisão `R1 (+7d)` (`07/12` — Dia 18):** [[Dia-18-07.12-Rev-R1-LP03|🔁 Dia-18-07.12-Rev-R1-LP03]] — **`7/10` (`70,0%`)** *(acertos: Q04–Q10 gabaritando Advérbios, `bastante`, `"até"` e Adjetivo modal; erros: **Q01**, **Q02**, **Q03 D**)*.
+- **Consolidado `LP-03`:** **`16/20` (`80,0%`)** 🟢.
 
-### 📌 Pontos de Revisão Sugeridos
-1. **Inversão Substantivo + Adjetivo com troca de classe (`Q03`):** Em *"diversas crônicas"* (pronome indefinido) × *"crônicas diversas"* (adjetivo), há mudança de **sentido e classe**. O mesmo ocorre em *"barbeiro turco"* (`barbeiro` = substantivo, `turco` = adjetivo) × *"turco barbeiro"* (`turco` = substantivo, `barbeiro` = adjetivo). Em *"pobre homem"* × *"homem pobre"* e *"grande sujeito"* × *"sujeito grande"*, muda apenas o sentido, mantendo a classe.
+### 📌 Pontos de Revisão Sugeridos (`R2 +15d` em `15/12`)
+1. **Plural de Substantivos Compostos (`Q01`):** `"Quem varia, varia; quem não varia, não varia"`. Em **`grão-senhor`** (`grão` apocopado invariável + `senhor`) e **`caça-talento`** (verbo + subst.), **só o 2º varia** (`grão-senhores`, `caça-talentos`). Cuidado com **`guarda-civil`** (`guarda` = agente/subst. + adj. → `guardas-civis`).
+2. **Plural de Adjetivos Compostos (`Q02`):** **Só o último elemento varia** (`explorações humano-robóticas`), salvo `surdo-mudo` (`surdos-mudos`) e cor com substantivo (invariável: `amarelo-ouro`).
+3. **Inversão Substantivo + Adjetivo (`Q03` — Reincidência!):** Distinguir inversão **sem mudança real de sentido** (*necessária reflexão* × *reflexão necessária*) de inversão com **mudança significativa de sentido** (*verdadeiro produto* = genuíno/autêntico × *produto verdadeiro* = real/não falso; *pobre homem* × *homem pobre*) ou **mudança de classe + sentido** (*barbeiro turco* × *turco barbeiro*).

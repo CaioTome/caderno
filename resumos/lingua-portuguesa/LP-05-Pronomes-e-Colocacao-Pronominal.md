@@ -194,3 +194,16 @@ Estuda a posição dos pronomes oblíquos átonos (`me, te, se, o, a, lhe, nos, 
 - **Prioridade de Questões:**
   1. Resolver primeiro [[Dia-16-05.12-Pronomes-e-Colocacao-Pronominal|📝 Caderno LP-05 (10q A–E)]].
   2. Se a nota ficar `< 80%`, resolver mais 15–20 questões `A–E` direto nas seções `5.3` (`págs. 37–70`) e `5.6` (`págs. 104–151`).
+
+---
+
+## 📊 Resultado da Prática de Questões (`07/12/2026` — Dia 18 Real)
+
+- **Pontuação:** **`7/10` (`70,0%`)** no caderno [[Dia-16-05.12-Pronomes-e-Colocacao-Pronominal|📝 Dia-16-05.12-Pronomes-e-Colocacao-Pronominal]] *(acertos: Q01, Q04–Q09; erros: **Q02 A**, **Q03 E**, **Q10 B**)*.
+- **Diagnóstico por bloco:** Excelente desempenho em **Colocação Pronominal avançada** (`Q06–Q09`: `4/4` incluindo atração remota, particípio e `o × lhe`) e **Referenciação/Relativos** (`Q04–Q05`: `2/2`). Os 3 erros concentraram-se em regras literais de emprego/proibição:
+  1. **Concordância de Pronome de Tratamento (`Q02`):** Gênero concorda com o **sexo do interlocutor**, nunca com o substantivo da locução (*Excelência/Senhoria*); possessivos e verbos ficam sempre na **3ª pessoa** (`seu`, nunca `vosso`).
+  2. **Uniformidade de Tratamento (`Q03`):** `você` é pronome de tratamento (exige **3ª pessoa**: `o/a/lhe/seu`), proibido misturar com `te/ti/tu` (*"Quero você..., eu **o** admiro"*). Após preposição essencial (`entre`), usa-se **`entre mim e ti`**.
+  3. **Proibição Absoluta de Ênclise no Futuro (`Q10`):** Verbos no **futuro do presente ou do pretérito** (`seria`) **nunca** admitem ênclise (`Seria-lhe` ❌ → `Ser-lhe-ia` ✅); após vírgula antes de gerúndio sem `em`, a ênclise é válida (`cheirando-o` ✅).
+
+### 📌 Pontos para Próxima Revisão (`R1 +7d` em `14/12`)
+- Bater **10–15 questões extras** das seções `5.3`/`5.6` cobrindo **Pronomes de Tratamento**, **Uniformidade `tu × você`** e **Futuro (mesóclise/próclise) × Particípio**.
