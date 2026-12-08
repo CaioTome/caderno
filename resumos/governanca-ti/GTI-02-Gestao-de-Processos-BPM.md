@@ -1,7 +1,7 @@
 # 🚀 Ramp-Up & Guia de Decorebas — Dia 13 Real (`02/12/2026`) | Cronograma: Dia 14 (`03/12/2026`)
 ## 💻 Governança de TI (GTI): Aula 02 — Análise, Desenho, Desempenho, Transformação e Tecnologias de BPM
 
-> **🔗 Navegação Rápida:** [[Dia-13-02.12-Gestao-de-Processos-BPM|📝 Caderno de Questões (Dia 13)]] • [[Dia-13-02.12-Rev-R1-LP15-e-RLM01|🔁 Revisão R1 LP-15 + RLM-01]] • [[CRONOGRAMA_ESTUDOS|📅 Cronograma]] • [[PAINEL_QUESTOES|📊 Painel de Questões]]
+> **🔗 Navegação Rápida:** [[Dia-13-02.12-Gestao-de-Processos-BPM|📝 Caderno de Questões (Dia 13)]] • [[Dia-21-10.12-Rev-R1-GTI02|🔁 Revisão R1 (Dia 21)]] • [[Dia-13-02.12-Rev-R1-LP15-e-RLM01|🔁 Revisão R1 LP-15 + RLM-01]] • [[CRONOGRAMA_ESTUDOS|📅 Cronograma]] • [[PAINEL_QUESTOES|📊 Painel de Questões]]
 
 > **🎯 Foco Estratégico (`⚡ TIER A — Base Obrigatória antes de BPMN`):** O PDF tem **165 páginas**, sendo apenas **54 páginas de teoria** (`págs. 3–56`), **7 páginas de resumo** (`págs. 57–63`), **1 página de mapa mental** (`pág. 64`) e **101 páginas de questões comentadas** (`págs. 65–165`: Multibancas, CEBRASPE, FGV, FUNDATEC e Instituto AOCP).  
 > **Auditoria de Bancas:** **0 questões da Fundação de Apoio à Pesquisa, ao Ensino e à Cultura (FAPEC)** neste PDF, mas ótimo acervo recente (`2024–2026`) de **FGV, FCC, FUNDATEC e Instituto AOCP** em formato `A–E`.  

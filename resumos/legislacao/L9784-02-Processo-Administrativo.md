@@ -1,7 +1,7 @@
 # 🚀 Ramp-Up & Guia de Decorebas — Dia 15 Real (04/12/2026) | Cronograma: Dia 16 (`05/12/2026`)
 ## ⚖️ Legislação: Processo Administrativo Federal — Lei nº 9.784/1999
 
-> **🔗 Navegação Rápida:** [[Dia-15-04.12-Lei-9784-99|📝 Caderno de Questões (Dia 15)]] • [[CRONOGRAMA_ESTUDOS|📅 Cronograma]] • [[PLANO_REVISAO|🔁 Plano de Revisão]] • [[PAINEL_QUESTOES|📊 Painel de Questões]]
+> **🔗 Navegação Rápida:** [[Dia-15-04.12-Lei-9784-99|📝 Caderno de Questões (Dia 15)]] • [[Dia-22-11.12-Rev-R1-L9784|🔁 Revisão R1 (Dia 22)]] • [[CRONOGRAMA_ESTUDOS|📅 Cronograma]] • [[PLANO_REVISAO|🔁 Plano de Revisão]] • [[PAINEL_QUESTOES|📊 Painel de Questões]]
 
 > **🎯 Foco Estratégico (`TIER S` — Altíssima Incidência):** O PDF principal tem **220 páginas** divididas em: **Teoria (`págs. 3–66`)** — *2.1 Introdução, Princípios, Direitos e Deveres do Administrado (`págs. 3–16`); 2.2 Início, Legitimados, Competência/Delegação/Avocação, Impedimento/Suspeição, Forma/Tempo/Lugar, Instrução, Decisão Coordenada, Motivação, Desistência/Extinção, Anulação/Revogação/Convalidação, Recursos, Revisão e Prazos (`págs. 17–66`)* —, **Resumo Oficial do PDF (`págs. 67–72`)** e **Questões Comentadas Multibancas (`págs. 73–220`)**.  
 > **Auditoria de Bancas no PDF:** **0 questões da FAPEC** no material, mas **73 questões de múltipla escolha (`A–E`)** de bancas de perfil literal idêntico (**Instituto AOCP — inclusive MP-MS e Universidades Federais**, **FCC — inclusive TRT-MS 24ª e TRT-2 TI**, **NC-UFPR**, **IADES** e **FGV**).  

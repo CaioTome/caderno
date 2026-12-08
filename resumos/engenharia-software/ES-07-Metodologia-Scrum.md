@@ -1,7 +1,7 @@
 # 🚀 Ramp-Up & Guia de Decorebas — Dia 15 Real (04/12/2026) | Cronograma: Dia 18 (`07/12/2026`)
 ## 💻 Engenharia de Software: Aula 07 — Metodologia Scrum (Scrum Guide 2020 × 2017)
 
-> **🔗 Navegação Rápida:** [[Dia-15-04.12-Metodologia-Scrum|📝 Caderno de Questões (Dia 15)]] • [[CRONOGRAMA_ESTUDOS|📅 Cronograma]] • [[PLANO_REVISAO|🔁 Plano de Revisão]] • [[PAINEL_QUESTOES|📊 Painel de Questões]]
+> **🔗 Navegação Rápida:** [[Dia-15-04.12-Metodologia-Scrum|📝 Caderno de Questões (Dia 15)]] • [[Dia-22-11.12-Rev-R1-ES07|🔁 Revisão R1 (Dia 22)]] • [[CRONOGRAMA_ESTUDOS|📅 Cronograma]] • [[PLANO_REVISAO|🔁 Plano de Revisão]] • [[PAINEL_QUESTOES|📊 Painel de Questões]]
 
 > **🎯 Foco Estratégico (`TIER S` — Altíssima Incidência):** O PDF principal tem **283 páginas** divididas em: **Teoria (`págs. 4–76`)** — *7.2 Teoria (`págs. 4–10`); 7.3 Pilares Fundamentais (`págs. 11–15`); 7.4 Valores (`págs. 16–17`); 7.5 Papéis (`págs. 18–36`); 7.6 Artefatos (`págs. 37–55`); 7.7 Eventos (`págs. 56–76`)* —, **Resumo Oficial do PDF (`págs. 77–88`)** e **Questões Comentadas (`págs. 89–283`)** de **CEBRASPE, CESGRANRIO, FCC, FGV, FUNDATEC, Multibancas (com 2 questões REAIS da FAPEC/UFMS!), QUADRIX e VUNESP**.  
 > **Auditoria de Bancas no PDF:** **2 questões REAIS da FAPEC/UFMS (`2018`, págs. 260–261)** + **3 questões FGV/TJ-MS (`2024`, págs. 181–182)** + baterias completas de FCC (`2023–2026`) e FGV (`2024–2026`).  

@@ -1,7 +1,7 @@
 # 🚀 Ramp-Up & Guia de Decorebas — Dia 06 (25/11/2026) *(Dia 08 do Cronograma)*
 ## 📘 Língua Portuguesa (LP): Aula 15 — Coesão e Coerência Textual
 
-> **🔗 Navegação Rápida:** [[Dia-06-25.11-Coesao-Coerencia-Interpretacao|📝 Caderno de Questões (Dia 06)]] • [[LP-17-Interpretacao-Textos|🚀 Resumo LP-17 (Interpretação)]] • [[CRONOGRAMA_ESTUDOS|📅 Cronograma]] • [[PAINEL_QUESTOES|📊 Painel de Questões]]
+> **🔗 Navegação Rápida:** [[Dia-06-25.11-Coesao-Coerencia-Interpretacao|📝 Caderno de Questões (Dia 06)]] • [[Dia-24-13.12-Rev-R2-LP15|🔁 Revisão R2 (Dia 24)]] • [[LP-17-Interpretacao-Textos|🚀 Resumo LP-17 (Interpretação)]] • [[CRONOGRAMA_ESTUDOS|📅 Cronograma]] • [[PAINEL_QUESTOES|📊 Painel de Questões]]
 
 > **🎯 Foco Estratégico (TIER S — Altíssima Incidência):** O PDF tem **124 páginas**, divididas em 3 blocos curtos de teoria e muita prática comentada:
 > - **Coesão Textual (Teoria + exemplos comentados):** págs. 3 a 25 *(~23 págs.)*

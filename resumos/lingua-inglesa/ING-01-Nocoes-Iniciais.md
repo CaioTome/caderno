@@ -1,7 +1,7 @@
 # 🚀 Ramp-Up & Guia de Decorebas — Dia 15 Real (04/12/2026) | Cronograma: Dia 16 (`05/12/2026`)
 ## 🌎 Língua Inglesa: Aula 01 — Noções Iniciais de Inglês (Cognatos, Leitura & Interpretação)
 
-> **🔗 Navegação Rápida:** [[Dia-15-04.12-Ingles-Nocoes-Iniciais|📝 Caderno de Questões (Dia 15)]] • [[CRONOGRAMA_ESTUDOS|📅 Cronograma]] • [[PLANO_REVISAO|🔁 Plano de Revisão]] • [[PAINEL_QUESTOES|📊 Painel de Questões]]
+> **🔗 Navegação Rápida:** [[Dia-15-04.12-Ingles-Nocoes-Iniciais|📝 Caderno de Questões (Dia 15)]] • [[Dia-23-12.12-Rev-R1-ING01|🔁 Revisão R1 (Dia 23)]] • [[CRONOGRAMA_ESTUDOS|📅 Cronograma]] • [[PLANO_REVISAO|🔁 Plano de Revisão]] • [[PAINEL_QUESTOES|📊 Painel de Questões]]
 
 > **🎯 Foco Estratégico (`TIER S` — Base para Interpretação):** O PDF principal tem **106 páginas** divididas em: **Teoria (`págs. 3–30`)** — *1.1 Apresentação (`pág. 3`); 1.2 Como Estudar Inglês (`págs. 4–7`); 1.3 Cognatos Verdadeiros e Falsos (`págs. 8–15`); 1.4 Técnicas de Interpretação (`págs. 16–21`); 1.5 Textos Não-Verbais (`págs. 22–28`); 1.6 Fatores Pragmáticos (`págs. 29–30`)* —, **Resumo & Vocabulário (`págs. 31–32` e `100–106`)** e **25 Questões Comentadas com Textos Traduzidos (`págs. 33–99`)**.  
 > **Auditoria de Bancas no PDF:** **0 questões da FAPEC** no material, mas **13 questões de múltipla escolha (`A–E`)** de **FCC (`2025` e `2015`)**, **CEBRASPE (`2020`)**, **IBFC (`2017`)** e **DECEx/ESFCEx (`2020`)**.  

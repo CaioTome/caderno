@@ -68,11 +68,11 @@
 | **`06/12`** | **Dom** | ✅ **`LTI-01` (`R2`: `8/10`)** + **`DC-01` (`R2`: `9/10`)** = **`17/20` (`85,0%`)** | *Revisão Espaçada #3 (somente revisões)* |
 | **`07/12`** | **Seg** | ✅ **`ES-01` Requisitos (`R1 +7d`: `7/10`, acum. `85,0%` — [caderno](../questoes/revisoes/Dia-18-07.12-Rev-R1-ES01.md))** • ✅ **`LP-03` (`R1 +7d`: `7/10`, acum. `80,0%` — [caderno](../questoes/revisoes/Dia-18-07.12-Rev-R1-LP03.md))** | ✅ **Adiantada (de `08/12`):** `LP-05` Pronomes e Colocação Pronominal (`7/10` = `70,0%`) *(`ES-07` já concluída em `04/12`!)* |
 | **`08/12`** | **Ter** | **`GTI-04` MPS.BR (`R2 +15d` — 10q, [caderno já pronto](../questoes/revisoes/Dia-19-08.12-Rev-R2-GTI04.md))** • **`RLM-04` (`R1 +7d` — 10q, [caderno já pronto](../questoes/revisoes/Dia-19-08.12-Rev-R1-RLM04.md))** | **Adiantada (de `09/12`):** `RLM-05` Lógica de Argumentação *(material pronto!)* • *`LP-05` já concluída em `07/12`* |
-| **`09/12`** | **Qua** | **`RLM-01/02/03` Lógica Proposicional (`R2 +15d` — 10q)** • **`GTI-01` (`R2 +15d` — 10q)** | `RLM-05` Argumentação |
-| **`10/12`** | **Qui** | **`GTI-02` Processos/BPM (`R1 +7d` — 10q)** | `ES-03` Testes de Software |
-| **`11/12`** | **Sex** | **`LP-04` Conjunções (`R1 +7d`)** • **`L9784-02` (`R1 +7d` — ⚠️ sem consulta!)** • **`ES-07` Scrum (`R1 +7d`)** | `LP-06` Tempos/Modos Verbais |
-| **`12/12`** | **Sáb** | 🔴 **`L8112-01` (`R2 +15d`)** • **`ING-01` (`R1 +7d`)** | `LP-08` Sintaxe + `ES-05` TDD |
-| **`13/12`** | **Dom** | Saldo Semana 4 + `LP-15` (`R2`) + Caderno de Erros #4 | *Revisão Espaçada #4* |
+| **`09/12`** | **Qua** | **`RLM-01/02/03` Lógica Proposicional (`R2 +15d` — 10q, [caderno pronto](../questoes/revisoes/Dia-20-09.12-Rev-R2-RLM01-02-03.md))** • **`GTI-01` PMBOK 6 (`R2 +15d` — 10q, [caderno pronto](../questoes/revisoes/Dia-20-09.12-Rev-R2-GTI01.md))** | **Adiantada (de `10/12`):** `ES-03` Testes de Software *(material pronto!)* |
+| **`10/12`** | **Qui** | **`GTI-02` Processos/BPM (`R1 +7d` — 10q, [caderno pronto](../questoes/revisoes/Dia-21-10.12-Rev-R1-GTI02.md))** | **Adiantada (de `11/12`):** `LP-06` Tempos e Modos Verbais *(material pronto!)* |
+| **`11/12`** | **Sex** | **`LP-04` (`R1 +7d` — 10q, [caderno pronto](../questoes/revisoes/Dia-22-11.12-Rev-R1-LP04.md))** • **`L9784-02` (`R1 +7d` — ⚠️ sem consulta!, [caderno pronto](../questoes/revisoes/Dia-22-11.12-Rev-R1-L9784.md))** • **`ES-07` Scrum (`R1 +7d` — 10q, [caderno pronto](../questoes/revisoes/Dia-22-11.12-Rev-R1-ES07.md))** | **Adiantada (de `12/12`):** `LP-08` Sintaxe da Oração *(material pronto!)* |
+| **`12/12`** | **Sáb** | 🔴 **`L8112-01` (`R2 +14d` — 10q, [caderno pronto](../questoes/revisoes/Dia-23-12.12-Rev-R2-L8112.md))** • **`ING-01` (`R1 +7d` — 10q, [caderno pronto](../questoes/revisoes/Dia-23-12.12-Rev-R1-ING01.md))** | `ES-05` TDD *(material pronto!)* • *`LP-08` já adiantada p/ `11/12`* |
+| **`13/12`** | **Dom** | **`LP-15` Coesão e Coerência (`R2 +14d` — 10q, [caderno pronto](../questoes/revisoes/Dia-24-13.12-Rev-R2-LP15.md))** + Active Recall Semana 4 + Caderno de Erros #4 | *Revisão Espaçada #4 (somente revisões)* |
 
 ---
 
