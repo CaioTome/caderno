@@ -2,22 +2,22 @@
 title: 📚 Caderno de Estudos — UFMS (Analista de TI)
 ---
 
-# 🎯 Estudo de Hoje — Dia 18 (`07/12/2026` • Segunda-feira)
+# 🎯 Estudo de Hoje — Dia 19 (`08/12/2026` • Terça-feira)
 
 > *Painel diário de organização (reescrito a cada sessão; os resumos e cadernos de questões ficam salvos permanentemente em `resumos/` e `questoes/`).*
 
 ### ⏱️ Registro Rápido do Dia
-- **Hora Início:** `07:00` | **Pausa Almoço:** `11:00` | **Retorno Tarde:** `14:00` | **Fim:** `15:30` | **Total Bruto:** `05:30` | **Líquido (75%):** `04:08` *(`4h07m30s`)*
-- **Placar do Dia:** **`21/30` (`70,0%`)** — `LP-05` (`7/10`) + `ES-01 R1` (`7/10`) + `LP-03 R1` (`7/10`)
+- **Hora Início:** `06:55` | **Pausa Almoço:** `—` | **Retorno Tarde:** `—` | **Fim:** `—` | **Líquido:** `—`
+- **Meta de Questões Hoje:** **`30` questões `A–E`** — `RLM-05` (`10q`) + `GTI-04 R2` (`10q`) + `RLM-04 R1` (`10q`)
 
-### 📚 Bloco 1 — Conteúdo Novo (`LP-05` adiantada de `08/12` • `⚡ TIER A — Cadeia Gramatical 3/9`)
-- [x] **Língua Portuguesa (`LP-05`):** Ler o Ramp-Up **[[LP-05-Pronomes-e-Colocacao-Pronominal|🚀 LP-05 — Classes de Palavras: Pronomes e Colocação Pronominal]]** (`156 págs` • `100%` Gramática — ⚠️ *pular págs. 71–87 do PDF, que vieram trocadas com resumo de Verbos!*) + conferir Resumo Oficial de Colocação (`págs. 152–154`)
+### 📚 Bloco 1 — Conteúdo Novo (`RLM-05` adiantada de `09/12` • `🔥 TIER S — Fecha Cadeia Lógica!`)
+- [ ] **Raciocínio Lógico (`RLM-05`):** Ler o Ramp-Up **[[RLM-05-Logica-de-Argumentacao|🚀 RLM-05 — Lógica de Argumentação (Conectivos, Validade × Veracidade, Métodos & Regras de Inferência)]]** (`226 págs` • `Estudo Reverso + Questões` — *pular teoria linear `págs. 5–25` e `70–131`*) + conferir Mapa Mental (`5 págs`)
 
-### 🔁 Bloco 2 — Prática do Dia & Revisões `R1 (+7d)` Programadas
-- [x] **Assunto Novo (`10q` A–E):** **[[Dia-16-05.12-Pronomes-e-Colocacao-Pronominal|📝 Caderno LP-05 — Pronomes e Colocação Pronominal (7/10 — 70,0%)]]** *(erros: Q02 A, Q03 E, Q10 B)*
-- [x] **Revisão Programada `R1 (+7d)` — `ES-01` (`10q` inéditas):** **[[Dia-18-07.12-Rev-R1-ES01|🔁 Caderno R1 — Eng. de Software: Conceitos e Requisitos (7/10 — 70,0% | acum. 85,0%)]]** *(erros: Q02, Q05, Q06)*
-- [x] **Revisão Programada `R1 (+7d)` — `LP-03` (`10q` inéditas):** **[[Dia-18-07.12-Rev-R1-LP03|🔁 Caderno R1 — Língua Portuguesa: Classes de Palavras (7/10 — 70,0% | acum. 80,0%)]]** *(erros: Q01, Q02, Q03 D)*
-- [x] Enviar no fim do dia os gabaritos marcados e o tempo líquido para fechamento do Dia 18
+### 🔁 Bloco 2 — Prática do Dia & Revisões Programadas (`08/12`)
+- [ ] **Assunto Novo (`10q` A–E):** **[[Dia-19-08.12-Logica-de-Argumentacao|📝 Caderno RLM-05 — Lógica de Argumentação (10q A–E)]]** *(Questões clássicas de conectivos + validade, transitividade, Modus Tollens e silogismo)*
+- [ ] **Revisão Programada `R2 (+15d)` — `GTI-04` (`10q` inéditas):** **[[Dia-19-08.12-Rev-R2-GTI04|🔁 Caderno R2 — Governança de TI: MPS.BR (10q inéditas)]]** *(foco nos erros da `R1`: `CP-F`/`AP 2.2`, `Nível B`/`AP 4.1–4.2`, acumulação `G→F` e propósitos `GCO`/`PCP`)*
+- [ ] **Revisão Programada `R1 (+7d)` — `RLM-04` (`10q` inéditas):** **[[Dia-19-08.12-Rev-R1-RLM04|🔁 Caderno R1 — Raciocínio Lógico: Diagramas Lógicos (10q inéditas)]]** *(foco em negações de quantificadores, contrapositivas com `Todo` e silogismos)*
+- [ ] Enviar no fim do dia os gabaritos marcados e o tempo líquido para fechamento do Dia 19
 
 ---
 

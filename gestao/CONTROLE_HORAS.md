@@ -22,7 +22,7 @@
 | 16 | sábado | 5/12 | | | | | | 0 | |
 | 17 | domingo | 6/12 | Revisões Programadas: LTI-01 (R2 +15d — 10q: 8/10) + DC-01 (R2 +15d — 10q: 9/10) | 07:00 | | | 12:42 | 05:42 | `03:45` *(5h em ciclos 15/5 = 15×15min)* |
 | 18 | segunda-feira | 7/12 | Bloco 1: LP-05 (Pronomes e Colocação Pronominal — adiantada de 08/12: 7/10) • Bloco 2: Rev. R1 ES-01 (10q: 7/10) + Rev. R1 LP-03 (10q: 7/10) | 07:00 | 11:00 | 14:00 | 15:30 | 05:30 | `04:08` *(75% de `05:30` = `04:07:30`)* |
-| 19 | terça-feira | 8/12 | | | | | | 0 | |
+| 19 | terça-feira | 8/12 | Bloco 1: RLM-05 (Lógica de Argumentação — adiantada de 09/12) • Bloco 2: Caderno RLM-05 (10q) + Rev. R2 GTI-04 (MPS.BR — 10q) + Rev. R1 RLM-04 (Diagramas Lógicos — 10q) | 06:55 | | | | | |
 | 20 | quarta-feira | 9/12 | | | | | | 0 | |
 | 21 | quinta-feira | 10/12 | | | | | | 0 | |
 | 22 | sexta-feira | 11/12 | | | | | | 0 | |

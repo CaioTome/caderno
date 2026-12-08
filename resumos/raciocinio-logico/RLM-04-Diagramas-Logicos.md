@@ -1,7 +1,7 @@
 # 🚀 Ramp-Up & Guia de Decorebas — Dia 12 (`01/12/2026`) *(Dia 13 do Cronograma — Adiantado)*
 ## 📐 Raciocínio Lógico-Matemático (RLM) — Aula 04: Diagramas Lógicos e Proposições Quantificadas
 
-> **🔗 Navegação Rápida:** [[Dia-12-01.12-Diagramas-Logicos|📝 Caderno de Questões (Dia 12)]] • [[RLM-03-Equivalencias-Logicas|🚀 Anterior: RLM-03 (Equivalências)]] • [[CRONOGRAMA_ESTUDOS|📅 Cronograma]] • [[PAINEL_QUESTOES|📊 Painel de Questões]]
+> **🔗 Navegação Rápida:** [[Dia-12-01.12-Diagramas-Logicos|📝 Caderno de Questões (Dia 12)]] • [[Dia-19-08.12-Rev-R1-RLM04|🔁 Revisão R1 (Dia 19)]] • [[RLM-03-Equivalencias-Logicas|🚀 Anterior: RLM-03 (Equivalências)]] • [[CRONOGRAMA_ESTUDOS|📅 Cronograma]] • [[PAINEL_QUESTOES|📊 Painel de Questões]]
 
 > 🎯 **Foco Estratégico (`TIER S` — Lógica 4/5):** Modo **`🎯 Fast-Track (68 págs) + Questões`** • PDF principal enxuto com **68 páginas** (`págs. 3–22` Teoria de Proposições Quantificadas, `págs. 23–38` Questões Comentadas 4.2, `págs. 39–46` Teoria de Diagramas Lógicos e Validade de Argumentos, `págs. 46–67` Questões Comentadas 4.4) + **Mapa Mental** de apoio (`4 págs`).
 >
