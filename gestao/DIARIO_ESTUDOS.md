@@ -160,6 +160,6 @@
 
 
 ### `Dias 19–24 — 08/12 a 13/12/2026` (Fechamento da Semana 4)
-- **Feito:** `15` cadernos corrigidos (`138/150` = **`92,0%`**). Perfeitos (`10/10`): `RLM-04 R1`, `ES-03`, `RLM-01/02/03 R2`, `ES-05`, `L8112 R2`, `LP-15 R2`.
+- **Feito:** `15` cadernos corrigidos (`135/150` = **`90,0%`**). Perfeitos (`10/10`): `RLM-04 R1`, `ES-03`, `RLM-01/02/03 R2`, `ES-05`, `L8112 R2`, `LP-15 R2`.
 - **Problemas:** `RLM-05` com `5/10` (`Q06–Q10` em branco); `LP-06` com `Q04` em branco e `Q07` com marcação inválida; `L9784 R1` `8/10`.
 - **Pendências:** Caderno `R1 — ING-01` (`Dia-23-12.12-Rev-R1-ING01`) **sem gabarito enviado**; Caderno de Erros #4.
