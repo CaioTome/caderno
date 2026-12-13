@@ -1,7 +1,7 @@
 # 🚀 Ramp-Up & Guia de Decorebas — Dia 16 Real (`05/12/2026`) | Cronograma: Dia 19 (`08/12/2026`)
 ## 📘 Língua Portuguesa (LP): Aula 05 — Classes de Palavras: Pronomes e Colocação Pronominal
 
-> **🔗 Navegação Rápida:** [[Dia-16-05.12-Pronomes-e-Colocacao-Pronominal|📝 Caderno LP-05 (Dia 16)]] • [[LP-04-Conjuncao-e-Preposicao|⬅️ Anterior: LP-04]] • [[CRONOGRAMA_ESTUDOS|📅 Cronograma]] • [[PAINEL_QUESTOES|📊 Painel de Questões]]
+> **🔗 Navegação Rápida:** [[Dia-16-05.12-Pronomes-e-Colocacao-Pronominal|📝 Caderno LP-05 (Dia 16)]] • [[Dia-25-14.12-Rev-R1-LP05|🔁 Revisão R1 (Dia 25)]] • [[LP-04-Conjuncao-e-Preposicao|⬅️ Anterior: LP-04]] • [[CRONOGRAMA_ESTUDOS|📅 Cronograma]] • [[PAINEL_QUESTOES|📊 Painel de Questões]]
 
 > **🎯 Foco Estratégico (`⚡ TIER A — Cadeia Gramatical 3/9`):** O PDF tem **156 páginas**, divididas em: **Noções Iniciais & Pronomes (`págs. 3–36`, teoria + questões comentadas intercaladas)**, **Questões Comentadas — Pronomes Multibancas (`págs. 37–70`, 30 questões de 2026)**, **Seção `5.4 Resumo` (`págs. 71–87` — ⚠️ ver alerta abaixo!)**, **Colocação Pronominal (`págs. 88–103`, teoria + locuções verbais)**, **Questões Comentadas — Colocação Pronominal Multibancas (`págs. 104–151`, 30 questões)** e **Resumo Oficial de Colocação Pronominal (`págs. 152–156`)**.  
 > **Auditoria de Bancas:** **0 questões da Fundação de Apoio à Pesquisa, ao Ensino e à Cultura (FAPEC)** no PDF, mas excelente acervo `A–E` recente (`2026` e clássicas) da **VUNESP, CEBRASPE, FGV, CESGRANRIO, FUNDATEC, FEPESE e AVANÇA SP**.  

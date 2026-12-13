@@ -72,7 +72,8 @@
 | **`10/12`** | **Qui** | **`GTI-02` Processos/BPM (`R1 +7d` — 10q, [caderno pronto](../questoes/revisoes/Dia-21-10.12-Rev-R1-GTI02.md))** | **Adiantada (de `11/12`):** `LP-06` Tempos e Modos Verbais *(material pronto!)* |
 | **`11/12`** | **Sex** | **`LP-04` (`R1 +7d` — 10q, [caderno pronto](../questoes/revisoes/Dia-22-11.12-Rev-R1-LP04.md))** • **`L9784-02` (`R1 +7d` — ⚠️ sem consulta!, [caderno pronto](../questoes/revisoes/Dia-22-11.12-Rev-R1-L9784.md))** • **`ES-07` Scrum (`R1 +7d` — 10q, [caderno pronto](../questoes/revisoes/Dia-22-11.12-Rev-R1-ES07.md))** | **Adiantada (de `12/12`):** `LP-08` Sintaxe da Oração *(material pronto!)* |
 | **`12/12`** | **Sáb** | 🔴 **`L8112-01` (`R2 +14d` — 10q, [caderno pronto](../questoes/revisoes/Dia-23-12.12-Rev-R2-L8112.md))** • **`ING-01` (`R1 +7d` — 10q, [caderno pronto](../questoes/revisoes/Dia-23-12.12-Rev-R1-ING01.md))** | `ES-05` TDD *(material pronto!)* • *`LP-08` já adiantada p/ `11/12`* |
-| **`13/12`** | **Dom** | **`LP-15` Coesão e Coerência (`R2 +14d` — 10q, [caderno pronto](../questoes/revisoes/Dia-24-13.12-Rev-R2-LP15.md))** + Active Recall Semana 4 + Caderno de Erros #4 | *Revisão Espaçada #4 (somente revisões)* |
+| **`13/12`** | **Dom** | ✅ **`LP-15` Coesão e Coerência (`R2 +14d`: `10/10`)** • *Saldo de erros da Semana 4 absorvido nas próximas `R1`/`R2`* | *Revisão Espaçada #4 concluída* |
+| **`14/12`** | **Seg** | **`LP-05` Pronomes (`R1 +7d` — 10q, [caderno pronto](../questoes/revisoes/Dia-25-14.12-Rev-R1-LP05.md))** • **⭐ Extra (se sobrar tempo):** Releitura + 🔴 **`L8112-01` (10q SEM consulta, [caderno pronto](../questoes/revisoes/Dia-25-14.12-Reforco-L8112.md))** | **`RLM-09` Conjuntos Numéricos** *(material pronto!)* |
 
 ---
 
