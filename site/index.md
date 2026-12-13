@@ -74,7 +74,7 @@ title: 📚 Caderno de Estudos — UFMS (Analista de TI)
 ## Bloco 2
 - [x] **Assunto Novo (`10q` A–E):** **[[Dia-23-12.12-TDD|📝 Caderno ES-05 — TDD (10q)]]**
 - [x] **🔴 Revisão Prioritária `R2 (+14d)` (`10q` inéditas — SEM CONSULTA!):** **[[Dia-23-12.12-Rev-R2-L8112|🔁 Caderno R2 — Lei nº 8.112/1990 (10q)]]** *(foco cirúrgico nos pontos fracos `56,0%`: Licenças, Diárias, Remoção, Proibições/Advertência, Abandono/PAD e Prazos)*
-- [ ] **Revisão `R1 (+7d)` (`10q` inéditas):** **[[Dia-23-12.12-Rev-R1-ING01|🔁 Caderno R1 — ING-01: Noções Iniciais de Inglês (10q)]]**
+- [x] **Revisão `R1 (+7d)` (`10q` inéditas):** **[[Dia-23-12.12-Rev-R1-ING01|🔁 Caderno R1 — ING-01: Noções Iniciais de Inglês (10q)]]**
 
 ---
 

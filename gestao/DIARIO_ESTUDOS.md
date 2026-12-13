@@ -160,6 +160,7 @@
 
 
 ### `Dias 19–24 — 08/12 a 13/12/2026` (Fechamento da Semana 4)
-- **Feito:** `15` cadernos corrigidos (`135/150` = **`90,0%`**). Perfeitos (`10/10`): `RLM-04 R1`, `ES-03`, `RLM-01/02/03 R2`, `ES-05`, `L8112 R2`, `LP-15 R2`.
-- **Problemas:** `RLM-05` com `5/10` (`Q06–Q10` em branco); `LP-06` com `Q04` em branco e `Q07` com marcação inválida; `L9784 R1` `8/10`.
-- **Pendências:** Caderno `R1 — ING-01` (`Dia-23-12.12-Rev-R1-ING01`) **sem gabarito enviado**; Caderno de Erros #4.
+- **Feito:** `15` cadernos corrigidos (`140/145` contabilizando `RLM-05` com 5q e `ING-01` `10/10` (**`96,6%`**, mas inflado — ver abaixo)). Perfeitos (`10/10`): `RLM-04 R1`, `ES-03`, `RLM-01/02/03 R2`, `ES-05`, `L8112 R2`, `LP-15 R2`.
+- **Problemas:** `RLM-05`: só `Q01–Q05` feitas (`5/5`), pois o caderno foi longo e cansativo; `L8112 R2` `10/10` **feito com consulta ao resumo** (não vale como memória); `LP-06` com `Q04` em branco e `Q07` com marcação inválida; `L9784 R1` `8/10`.
+- **Pendências:** Caderno de Erros #4; refazer `L8112` sem consulta.
+- **Autodiagnóstico do candidato:** conteúdos de **TI são fáceis** (≈`100%`); **dificuldade real em Legislação e Português (PT-BR)** → priorizar tempo e revisões nessas áreas, reduzir TI a manutenção leve.
