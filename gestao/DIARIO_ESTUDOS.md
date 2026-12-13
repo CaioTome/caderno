@@ -158,3 +158,8 @@
   - **Revisão `R1 (+7d)` — `ES-01` (Conceitos e Requisitos):** [Dia-18-07.12-Rev-R1-ES01.md](../questoes/revisoes/Dia-18-07.12-Rev-R1-ES01.md) com **`7/10` (`70,0%` 🟡)** — consolidado em **`17/20` (`85,0%` 🟢)**. Erros em **`Q02`** (*rastreabilidade em Casos de Uso sem cenários alternativos/exceções*), **`Q05`** (*contestada pelo candidato, gab. `B`: na literatura de Sommerville e na FGV, validação abrange todos os `stakeholders`, dos quais os usuários finais são subconjunto*) e **`Q06`** (***Card Sorting*** *fornece informações estruturadas*).
   - **Revisão `R1 (+7d)` — `LP-03` (Classes de Palavras):** [Dia-18-07.12-Rev-R1-LP03.md](../questoes/revisoes/Dia-18-07.12-Rev-R1-LP03.md) com **`7/10` (`70,0%` 🟡)** — consolidado em **`16/20` (`80,0%` 🟢)**. Gabaritou `Q04–Q10` (`7/7`), mas errou **`Q01`** (*plural de substantivos compostos*), **`Q02`** (*plural de adjetivos compostos*) e **`Q03 (D)`** (*reincidência em inversão Subst.+Adj.: `verdadeiro produto` × `produto verdadeiro`*). `R1` marcada `[x]` para `ES-01` e `LP-03` em `PLANO_REVISAO.md`.
 
+
+### `Dias 19–24 — 08/12 a 13/12/2026` (Fechamento da Semana 4)
+- **Feito:** `15` cadernos corrigidos (`138/150` = **`92,0%`**). Perfeitos (`10/10`): `RLM-04 R1`, `ES-03`, `RLM-01/02/03 R2`, `ES-05`, `L8112 R2`, `LP-15 R2`.
+- **Problemas:** `RLM-05` com `5/10` (`Q06–Q10` em branco); `LP-06` com `Q04` em branco e `Q07` com marcação inválida; `L9784 R1` `8/10`.
+- **Pendências:** Caderno `R1 — ING-01` (`Dia-23-12.12-Rev-R1-ING01`) **sem gabarito enviado**; Caderno de Erros #4.

@@ -13,12 +13,12 @@ title: 📚 Caderno de Estudos — UFMS (Analista de TI)
 > **Dia 19 Real** • **Meta:** `30` questões `A–E` (`RLM-05` + `GTI-04 R2` + `RLM-04 R1`) • **Início:** `06:55`
 
 ## Bloco 1
-- [ ] **Raciocínio Lógico (`RLM-05` — adiantada de `09/12` • `🔥 TIER S`):** Ler o Ramp-Up **[[RLM-05-Logica-de-Argumentacao|🚀 RLM-05 — Lógica de Argumentação]]** (`226 págs` • *Estudo Reverso + Questões*) + conferir Mapa Mental (`5 págs`)
+- [x] **Raciocínio Lógico (`RLM-05` — adiantada de `09/12` • `🔥 TIER S`):** Ler o Ramp-Up **[[RLM-05-Logica-de-Argumentacao|🚀 RLM-05 — Lógica de Argumentação]]** (`226 págs` • *Estudo Reverso + Questões*) + conferir Mapa Mental (`5 págs`)
 
 ## Bloco 2
-- [ ] **Assunto Novo (`10q` A–E):** **[[Dia-19-08.12-Logica-de-Argumentacao|📝 Caderno RLM-05 — Lógica de Argumentação (10q)]]**
-- [ ] **Revisão `R2 (+15d)` (`10q` inéditas):** **[[Dia-19-08.12-Rev-R2-GTI04|🔁 Caderno R2 — GTI-04: MPS.BR (10q)]]** *(foco: `CP-F`/`AP 2.2`, `Nível B`/`AP 4.1–4.2`, `G→F` e `GCO`/`PCP`)*
-- [ ] **Revisão `R1 (+7d)` (`10q` inéditas):** **[[Dia-19-08.12-Rev-R1-RLM04|🔁 Caderno R1 — RLM-04: Diagramas Lógicos (10q)]]** *(foco: negações de quantificadores, contrapositivas e silogismos)*
+- [x] **Assunto Novo (`10q` A–E):** **[[Dia-19-08.12-Logica-de-Argumentacao|📝 Caderno RLM-05 — Lógica de Argumentação (10q)]]**
+- [x] **Revisão `R2 (+15d)` (`10q` inéditas):** **[[Dia-19-08.12-Rev-R2-GTI04|🔁 Caderno R2 — GTI-04: MPS.BR (10q)]]** *(foco: `CP-F`/`AP 2.2`, `Nível B`/`AP 4.1–4.2`, `G→F` e `GCO`/`PCP`)*
+- [x] **Revisão `R1 (+7d)` (`10q` inéditas):** **[[Dia-19-08.12-Rev-R1-RLM04|🔁 Caderno R1 — RLM-04: Diagramas Lógicos (10q)]]** *(foco: negações de quantificadores, contrapositivas e silogismos)*
 
 ---
 
@@ -27,12 +27,12 @@ title: 📚 Caderno de Estudos — UFMS (Analista de TI)
 > **Dia 20 Real** • **Meta:** `30` questões `A–E` (`ES-03` + `RLM-01/02/03 R2` + `GTI-01 R2`)
 
 ## Bloco 1
-- [ ] **Engenharia de Software (`ES-03` — adiantada de `10/12` • `🔥 TIER S`):** Ler o Ramp-Up **[[ES-03-Testes-de-Software|🚀 ES-03 — Testes de Software]]** (`431 págs` • *Fast-Track Eng. Software: Níveis, Caixa-Preta × Branca, Ciclomática, Top-Down/Bottom-Up, Regressão e IEEE 829*)
+- [x] **Engenharia de Software (`ES-03` — adiantada de `10/12` • `🔥 TIER S`):** Ler o Ramp-Up **[[ES-03-Testes-de-Software|🚀 ES-03 — Testes de Software]]** (`431 págs` • *Fast-Track Eng. Software: Níveis, Caixa-Preta × Branca, Ciclomática, Top-Down/Bottom-Up, Regressão e IEEE 829*)
 
 ## Bloco 2
-- [ ] **Assunto Novo (`10q` A–E):** **[[Dia-20-09.12-Testes-de-Software|📝 Caderno ES-03 — Testes de Software (10q)]]**
-- [ ] **Revisão `R2 (+15d)` (`10q` inéditas):** **[[Dia-20-09.12-Rev-R2-RLM01-02-03|🔁 Caderno R2 — RLM-01/02/03: Lógica Proposicional (10q)]]** *(5 `RLM-01` + 2 `RLM-02` + 3 `RLM-03`)*
-- [ ] **Revisão `R2 (+15d)` (`10q` inéditas):** **[[Dia-20-09.12-Rev-R2-GTI01|🔁 Caderno R2 — GTI-01: PMBOK 6 (10q)]]** *(foco: estruturas organizacionais, processos, EAC/EVA e riscos)*
+- [x] **Assunto Novo (`10q` A–E):** **[[Dia-20-09.12-Testes-de-Software|📝 Caderno ES-03 — Testes de Software (10q)]]**
+- [x] **Revisão `R2 (+15d)` (`10q` inéditas):** **[[Dia-20-09.12-Rev-R2-RLM01-02-03|🔁 Caderno R2 — RLM-01/02/03: Lógica Proposicional (10q)]]** *(5 `RLM-01` + 2 `RLM-02` + 3 `RLM-03`)*
+- [x] **Revisão `R2 (+15d)` (`10q` inéditas):** **[[Dia-20-09.12-Rev-R2-GTI01|🔁 Caderno R2 — GTI-01: PMBOK 6 (10q)]]** *(foco: estruturas organizacionais, processos, EAC/EVA e riscos)*
 
 ---
 
@@ -41,11 +41,11 @@ title: 📚 Caderno de Estudos — UFMS (Analista de TI)
 > **Dia 21 Real** • **Meta:** `20` questões `A–E` (`LP-06` + `GTI-02 R1`)
 
 ## Bloco 1
-- [ ] **Língua Portuguesa (`LP-06` — adiantada de `11/12` • `⚡ TIER A`):** Ler o Ramp-Up **[[LP-06-Tempos-e-Modos-Verbais|🚀 LP-06 — Tempos e Modos Verbais]]** (`185 págs` • *Correlação verbal, Imperativo, Verbos Irregulares/Derivados e Vozes Verbais*)
+- [x] **Língua Portuguesa (`LP-06` — adiantada de `11/12` • `⚡ TIER A`):** Ler o Ramp-Up **[[LP-06-Tempos-e-Modos-Verbais|🚀 LP-06 — Tempos e Modos Verbais]]** (`185 págs` • *Correlação verbal, Imperativo, Verbos Irregulares/Derivados e Vozes Verbais*)
 
 ## Bloco 2
-- [ ] **Assunto Novo (`10q` A–E — 100% Gramática):** **[[Dia-21-10.12-Tempos-e-Modos-Verbais|📝 Caderno LP-06 — Tempos e Modos Verbais (10q)]]**
-- [ ] **Revisão `R1 (+7d)` (`10q` inéditas):** **[[Dia-21-10.12-Rev-R1-GTI02|🔁 Caderno R1 — GTI-02: Gestão de Processos / BPM (10q)]]** *(foco: CBOK, ciclo de vida, tipos de processos e modelagem)*
+- [x] **Assunto Novo (`10q` A–E — 100% Gramática):** **[[Dia-21-10.12-Tempos-e-Modos-Verbais|📝 Caderno LP-06 — Tempos e Modos Verbais (10q)]]**
+- [x] **Revisão `R1 (+7d)` (`10q` inéditas):** **[[Dia-21-10.12-Rev-R1-GTI02|🔁 Caderno R1 — GTI-02: Gestão de Processos / BPM (10q)]]** *(foco: CBOK, ciclo de vida, tipos de processos e modelagem)*
 
 ---
 
@@ -54,13 +54,13 @@ title: 📚 Caderno de Estudos — UFMS (Analista de TI)
 > **Dia 22 Real** • **Meta:** `40` questões `A–E` (`LP-08` + `LP-04 R1` + `L9784-02 R1` + `ES-07 R1`)
 
 ## Bloco 1
-- [ ] **Língua Portuguesa (`LP-08` — adiantada de `12/12` • `🧱 Base Crítica`):** Ler o Ramp-Up **[[LP-08-Sintaxe-da-Oracao|🚀 LP-08 — Sintaxe da Oração]]** (`95 págs` • *Sujeito, Predicado, `Haver` × `Existir`, `AA` × `CN`, Agente da Passiva, `SE` e `QUE`*)
+- [x] **Língua Portuguesa (`LP-08` — adiantada de `12/12` • `🧱 Base Crítica`):** Ler o Ramp-Up **[[LP-08-Sintaxe-da-Oracao|🚀 LP-08 — Sintaxe da Oração]]** (`95 págs` • *Sujeito, Predicado, `Haver` × `Existir`, `AA` × `CN`, Agente da Passiva, `SE` e `QUE`*)
 
 ## Bloco 2
-- [ ] **Assunto Novo (`10q` A–E — 100% Gramática):** **[[Dia-22-11.12-Sintaxe-da-Oracao|📝 Caderno LP-08 — Sintaxe da Oração (10q)]]**
-- [ ] **Revisão `R1 (+7d)` (`10q` inéditas):** **[[Dia-22-11.12-Rev-R1-LP04|🔁 Caderno R1 — LP-04: Conjunções e Preposições (10q)]]** *(meta: subir de `66,7%` para ≥ `80%`!)*
-- [ ] **Revisão `R1 (+7d)` (`10q` inéditas — ⚠️ SEM CONSULTA!):** **[[Dia-22-11.12-Rev-R1-L9784|🔁 Caderno R1 — Lei nº 9.784/1999 (10q)]]** *(validação real de memória sem o resumo aberto!)*
-- [ ] **Revisão `R1 (+7d)` (`10q` inéditas):** **[[Dia-22-11.12-Rev-R1-ES07|🔁 Caderno R1 — ES-07: Metodologia Scrum (10q)]]** *(foco: PO, Sprint Planning, eventos e impedimentos)*
+- [x] **Assunto Novo (`10q` A–E — 100% Gramática):** **[[Dia-22-11.12-Sintaxe-da-Oracao|📝 Caderno LP-08 — Sintaxe da Oração (10q)]]**
+- [x] **Revisão `R1 (+7d)` (`10q` inéditas):** **[[Dia-22-11.12-Rev-R1-LP04|🔁 Caderno R1 — LP-04: Conjunções e Preposições (10q)]]** *(meta: subir de `66,7%` para ≥ `80%`!)*
+- [x] **Revisão `R1 (+7d)` (`10q` inéditas — ⚠️ SEM CONSULTA!):** **[[Dia-22-11.12-Rev-R1-L9784|🔁 Caderno R1 — Lei nº 9.784/1999 (10q)]]** *(validação real de memória sem o resumo aberto!)*
+- [x] **Revisão `R1 (+7d)` (`10q` inéditas):** **[[Dia-22-11.12-Rev-R1-ES07|🔁 Caderno R1 — ES-07: Metodologia Scrum (10q)]]** *(foco: PO, Sprint Planning, eventos e impedimentos)*
 
 ---
 
@@ -69,11 +69,11 @@ title: 📚 Caderno de Estudos — UFMS (Analista de TI)
 > **Dia 23 Real** • **Meta:** `30` questões (`ES-05` + 🔴 `L8112-01 R2` + `ING-01 R1`) • *🎯 Marco 1: Base Completa de Sintaxe + Lógica + Núcleo TIER S de TI!*
 
 ## Bloco 1
-- [ ] **Engenharia de Software (`ES-05` — `⚡ TIER A` • Fast-Track):** Ler o Ramp-Up **[[ES-05-TDD|🚀 ES-05 — Test-Driven Development (TDD)]]** (`59 págs` • *Red–Green–Refactor, FIRST, Benefícios/Limitações e ATDD*)
+- [x] **Engenharia de Software (`ES-05` — `⚡ TIER A` • Fast-Track):** Ler o Ramp-Up **[[ES-05-TDD|🚀 ES-05 — Test-Driven Development (TDD)]]** (`59 págs` • *Red–Green–Refactor, FIRST, Benefícios/Limitações e ATDD*)
 
 ## Bloco 2
-- [ ] **Assunto Novo (`10q` A–E):** **[[Dia-23-12.12-TDD|📝 Caderno ES-05 — TDD (10q)]]**
-- [ ] **🔴 Revisão Prioritária `R2 (+14d)` (`10q` inéditas — SEM CONSULTA!):** **[[Dia-23-12.12-Rev-R2-L8112|🔁 Caderno R2 — Lei nº 8.112/1990 (10q)]]** *(foco cirúrgico nos pontos fracos `56,0%`: Licenças, Diárias, Remoção, Proibições/Advertência, Abandono/PAD e Prazos)*
+- [x] **Assunto Novo (`10q` A–E):** **[[Dia-23-12.12-TDD|📝 Caderno ES-05 — TDD (10q)]]**
+- [x] **🔴 Revisão Prioritária `R2 (+14d)` (`10q` inéditas — SEM CONSULTA!):** **[[Dia-23-12.12-Rev-R2-L8112|🔁 Caderno R2 — Lei nº 8.112/1990 (10q)]]** *(foco cirúrgico nos pontos fracos `56,0%`: Licenças, Diárias, Remoção, Proibições/Advertência, Abandono/PAD e Prazos)*
 - [ ] **Revisão `R1 (+7d)` (`10q` inéditas):** **[[Dia-23-12.12-Rev-R1-ING01|🔁 Caderno R1 — ING-01: Noções Iniciais de Inglês (10q)]]**
 
 ---
@@ -83,10 +83,10 @@ title: 📚 Caderno de Estudos — UFMS (Analista de TI)
 > **Dia 24 Real** • **Revisão Espaçada #4** • **Meta:** `10` questões inéditas (`LP-15 R2`) + Active Recall + Caderno de Erros #4
 
 ## Bloco 1
-- [ ] **Active Recall da Semana 4:** Revisão rápida dos resumos e tabelas da semana (`ES-07`, `LP-05`, `RLM-05`, `ES-03`, `LP-06`, `LP-08`, `ES-05`)
+- [x] **Active Recall da Semana 4:** Revisão rápida dos resumos e tabelas da semana (`ES-07`, `LP-05`, `RLM-05`, `ES-03`, `LP-06`, `LP-08`, `ES-05`)
 
 ## Bloco 2
-- [ ] **Revisão `R2 (+14d)` (`10q` inéditas — 100% LP-15):** **[[Dia-24-13.12-Rev-R2-LP15|🔁 Caderno R2 — LP-15: Coesão e Coerência Textual (10q)]]**
+- [x] **Revisão `R2 (+14d)` (`10q` inéditas — 100% LP-15):** **[[Dia-24-13.12-Rev-R2-LP15|🔁 Caderno R2 — LP-15: Coesão e Coerência Textual (10q)]]**
 - [ ] **Caderno de Erros #4:** Refazer sem olhar o gabarito as questões erradas ao longo da Semana 4 (`07/12` a `12/12`) e zerar eventuais pendências
 
 ---

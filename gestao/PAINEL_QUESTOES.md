@@ -63,3 +63,18 @@
 | `07/12` | **Pronomes e Colocação Pronominal (`LP-05`)** | `7/10` *(70,0%)* | 🟡 **Base no limite (`70,0%`), forte na colocação avançada (`Q06–Q09` 100%):** revisar concordância de tratamento (gênero = sexo do interlocutor, possessivo 3ª pessoa — `Q02`), uniformidade `você` + `o` (`Q03`) e proibição absoluta de ênclise no futuro (`Seria-lhe` ❌ — `Q10`). |
 | `07/12` | **Revisão `R1 (+7d)`: Conceitos e Requisitos (`ES-01`)** | `7/10` *(70,0%)* | 🟢 **Consolidada em `85,0%` (`17/20`):** acertou Critérios de Aceitação, *Walkthrough*, Gerenciamento, MVP, *Brainstorm* e *Trade-offs*. Revisar rastreabilidade em **Casos de Uso** (cenários alternativos/exceções — `Q02`), ***Card Sorting*** (`Q06`) e escopo amplo de ***stakeholders*** na validação (`Q05`). |
 | `07/12` | **Revisão `R1 (+7d)`: Classes de Palavras (`LP-03`)** | `7/10` *(70,0%)* | 🟢 **Consolidada em `80,0%` (`16/20`), gabaritando `Q04–Q10` (`7/7` em Adjetivos/Advérbios/`bastante`/`"até"`):** erro nos **plurais compostos** (`Q01` `grão-senhores`/`caça-talentos` e `Q02` `explorações humano-robóticas`) e **reincidência em Inversão Subst.+Adj. (`Q03`)** (`verdadeiro produto` × `produto verdadeiro`). |
+| `08/12` | **Lógica de Argumentação (`RLM-05`)** | `5/10 (50,0%)` | 🔴 Acertou `Q01–Q05`; `Q06–Q10` ficaram em branco (`5/5` em branco) — verificar se foi falta de tempo ou desistência. |
+| `08/12` | **Revisão `R2`: MPS.BR (`GTI-04`)** | `9/10 (90,0%)` | 🟢 Único erro `Q10` (marcou A, gab. E). |
+| `08/12` | **Revisão `R1`: Diagramas Lógicos (`RLM-04`)** | `10/10 (100,0%)` | 🟢 Gabarito. |
+| `09/12` | **Testes de Software (`ES-03`)** | `10/10 (100,0%)` | 🟢 Gabarito na estreia. |
+| `09/12` | **Revisão `R2`: `RLM-01/02/03`** | `10/10 (100,0%)` | 🟢 Gabarito. |
+| `09/12` | **Revisão `R2`: PMBOK 6 (`GTI-01`)** | `9/10 (90,0%)` | 🟢 Erro `Q09` (B → A). |
+| `10/12` | **Tempos e Modos Verbais (`LP-06`)** | `8/10 (80,0%)` | 🟡 `Q04` em branco e `Q07` com marcação inválida (B, D, E marcadas) — revisar disciplina de marcação. |
+| `10/12` | **Revisão `R1`: BPM (`GTI-02`)** | `9/10 (90,0%)` | 🟢 Erro `Q02` (E → A). |
+| `11/12` | **Sintaxe da Oração (`LP-08`)** | `9/10 (90,0%)` | 🟢 Erro `Q05` (A → C). |
+| `11/12` | **Revisão `R1`: Conjunções e Preposições (`LP-04`)** | `9/10 (90,0%)` | 🟢 Meta ≥80% batida; `Q05` em branco (gab. C). |
+| `11/12` | **Revisão `R1`: Lei 9.784/1999 (sem consulta)** | `8/10 (80,0%)` | 🟡 Erros `Q07` (A → E) e `Q09` (C → B). |
+| `11/12` | **Revisão `R1`: Scrum (`ES-07`)** | `9/10 (90,0%)` | 🟢 Erro `Q09` (A → D). |
+| `12/12` | **TDD (`ES-05`)** | `10/10 (100,0%)` | 🟢 Gabarito na estreia. |
+| `12/12` | **Revisão `R2`: Lei 8.112/1990 (sem consulta)** | `10/10 (100,0%)` | 🟢 Ponto fraco histórico (`56,0%`) recuperado com `10/10`. |
+| `13/12` | **Revisão `R2`: Coesão e Coerência (`LP-15`)** | `10/10 (100,0%)` | 🟢 Gabarito. |
