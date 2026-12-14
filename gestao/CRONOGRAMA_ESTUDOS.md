@@ -214,7 +214,7 @@ Como os PDFs do curso trazem baterias divididas entre **CEBRASPE**, **FGV** e **
 ##### Dia 26 — 15/12/2026 (Terça-feira) • *[Acumulado: 26/53 aulas]*
 - [ ] **⚡ TIER A (Alta Incidência)** | **💻 TI - Específica — Engenharia de Software**: [📄 Aula 02 — Qualidade de Software (118 págs)](Mat%C3%A9rias/Engenharia%20de%20Software%20para%20UFMS%20%28Analista%20de%20Tecnologia%20da%20Informa%C3%A7%C3%A3o_Gest%C3%A3o%20de%20Projetos%20de%20Software%29/2%20Qualidade%20de%20Software.pdf)
   - 💡 **Modo `🎯 Foco em Normas ISO + Questões`:** Como Eng. de Software, pule a introdução e foque 100% na decoreba das características e subcaracterísticas das normas ISO/IEC 9126 e ISO/IEC 25010 (SQuaRE) + CMMI.
-  - [ ] **Checklist da Aula:** [📂 Pasta de Apoio (2 PDFs / 0 vídeos)](Mat%C3%A9rias/Engenharia%20de%20Software%20para%20UFMS%20%28Analista%20de%20Tecnologia%20da%20Informa%C3%A7%C3%A3o_Gest%C3%A3o%20de%20Projetos%20de%20Software%29/Qualidade%20de%20Software)
+  - [ ] **Checklist da Aula:** [🚀 Resumo de Ramp-Up (Dia 25 Real — Adiantado)](../resumos/engenharia-software/ES-02-Qualidade-de-Software.md) • [📂 Pasta de Apoio (2 PDFs / 0 vídeos)](Mat%C3%A9rias/Engenharia%20de%20Software%20para%20UFMS%20%28Analista%20de%20Tecnologia%20da%20Informa%C3%A7%C3%A3o_Gest%C3%A3o%20de%20Projetos%20de%20Software%29/Qualidade%20de%20Software)
 
 ##### Dia 27 — 16/12/2026 (Quarta-feira) • *[Acumulado: 27/53 aulas]*
 - [ ] **🔥 TIER S (Cadeia Gramatical 6/9 — após 04 e 08!)** | **📘 Básica — Língua Portuguesa**: [📄 Aula 09 — Período composto por coordenação e subordinação. (154 págs)](Mat%C3%A9rias/L%C3%ADngua%20Portuguesa%20para%20UFMS/9%20Per%C3%ADodo%20composto%20por%20coordena%C3%A7%C3%A3o%20e%20subordina%C3%A7%C3%A3o..pdf)
