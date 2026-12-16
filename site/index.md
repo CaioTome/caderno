@@ -2,35 +2,33 @@
 title: 📚 Caderno de Estudos — UFMS (Analista de TI)
 ---
 
-# 🎯 Estudo de Hoje — Dia 25 (`14/12/2026` • Segunda-feira + Adiantamento Dia 26)
+# 🎯 Estudo de Hoje — Dia 27 (`16/12/2026` • Quarta-feira)
 
-> *Painel diário de organização (reescrito a cada sessão; os resumos e cadernos de questões ficam salvos permanentemente em `resumos/` e `questoes/`). **Abertura da Sprint 2 — Semana 5 (com adiantamento de amanhã `15/12`)!***
+> *Painel diário de organização (reescrito a cada sessão; os resumos e cadernos de questões ficam salvos permanentemente em `resumos/` e `questoes/`). **Sprint 2 — Semana 5!***
 
 ### ⏱️ Registro Rápido do Dia
 - **Hora Início:** `—` | **Pausa Almoço:** `—` | **Retorno Tarde:** `—` | **Fim:** `—` | **Líquido:** `—`
-- **Conteúdos Novos (`20q`):** `RLM-09` (`10q` — Hoje) + `ES-02` (`10q` — Adiantamento de `15/12`)
-- **Revisões Programadas (`30q`):** `LP-05 R1` (`10q` — Hoje) + `ES-01 R2` (`10q` — `15/12`) + `LP-03 R2` (`10q` — `15/12`)
-- **Meta Extra (`10q`):** Releitura **`L8112-01`** + **`10` questões inéditas SEM consulta**
+- **Conteúdo Novo (`10q`):** `LP-09` — Período Composto por Coordenação e Subordinação (`10q` • 100% Gramática)
+- **Revisões de Hoje (`20q`):** `RLM-04 R2` (`10q`) + `RLM-05 R1` (`10q`)
+- **Meta Extra (`30q` — opcional):** Revisões atrasadas de PT-BR (`LP-05 R1` + `LP-03 R2`, reprogramadas p/ **Domingo `20/12`**) + `L8112-01` (releitura + `10q` sem consulta — para depois)
 
-### 📚 Bloco 1 — Conteúdo de Hoje (`14/12` • `RLM-09` • `🧊 Base Matemática 1/4` • Fast-Track)
-- [ ] **Raciocínio Lógico (`RLM-09`):** Ler o Ramp-Up **[[RLM-09-Conjuntos-Numericos|🚀 RLM-09 — Conjuntos Numéricos (ℕ, ℤ, ℚ, 𝕀, ℝ, Fechamento das Operações e Paridade)]]** (`65 págs` • *Fast-Track: pular teoria linear repetida nas págs. 3–11 e 18–27*) + passar o olho no Mapa Mental
-- [ ] **Prática `RLM-09` (`10q` A–E):** **[[Dia-25-14.12-Conjuntos-Numericos|📝 Caderno RLM-09 — Conjuntos Numéricos (10q A–E)]]** *(Inclusão, sucessor/antecessor, operações entre conjuntos, irracionais, fechamento, dízimas e paridade)*
+### 📚 Bloco 1 — Conteúdo de Hoje (`16/12` • `LP-09` • `🔥 TIER S` • Cadeia Gramatical 6/9)
+- [ ] **Língua Portuguesa (`LP-09`):** Ler o Ramp-Up **[[LP-09-Periodo-Composto|🚀 LP-09 — Período Composto por Coordenação e Subordinação (`QUE`, `SE`, `COMO`, Paralelismo e Reduzidas)]]** (`154 págs` • *Modo Estudo Reverso: focar no Ramp-Up + Resumo de Sintaxe nas págs. 142–153 do PDF*)
+- [ ] **Prática `LP-09` (`10q` A–E • 100% Gramática):** **[[Dia-27-16.12-Periodo-Composto|📝 Caderno LP-09 — Período Composto (10q A–E)]]** *(Coordenação × Subordinação, Substantivas, Adjetivas + vírgula, Adverbiais, Reduzidas de Infinitivo/Gerúndio, Paralelismo, `QUE`, `SE` e `COMO`)*
 
-### ⚡ Bloco 2 — Conteúdo de Amanhã (`15/12` Adiantado • `ES-02` • `⚡ TIER A`)
-- [ ] **Engenharia de Software (`ES-02`):** Ler o Ramp-Up **[[ES-02-Qualidade-de-Software|🚀 ES-02 — Qualidade de Software (SQA × SQC, ISO/IEC 9126 & 25010, McCall, FURPS+ e Erro/Defeito/Falha)]]** (`118 págs` • *Foco em decoreba `FCU-EMP`, `RTO` e pegadinha `FAPEC/UFMS 2022`*)
-- [ ] **Prática `ES-02` (`10q` A–E):** **[[Dia-25-14.12-Qualidade-de-Software|📝 Caderno ES-02 — Qualidade de Software (10q A–E)]]** *(SQA × SQC, ISO/IEC 9126 características/subcaracterísticas/Qualidade em Uso, McCall e FURPS)*
+### 🔁 Bloco 2 — Revisões de Hoje (`16/12`)
+- [ ] **`16/12` • `R2 (+15d)` — `RLM-04` (`10q` inéditas):** **[[Dia-27-16.12-Rev-R2-RLM04|🔁 Caderno R2 — RLM-04: Diagramas Lógicos (10q inéditas)]]** *(Sentenças abertas × fechadas, quantificadores `∀`/`∃`, negação de universais, inclusão e continência)*
+- [ ] **`16/12` • `R1 (+7d)` — `RLM-05` (`10q` inéditas `A–E`):** **[[Dia-27-16.12-Rev-R1-RLM05|🔁 Caderno R1 — RLM-05: Lógica de Argumentação (10q inéditas)]]** *(Bateria enxuta: cadeias de condicionais, Modus Tollens/Ponens, disjunções, validade de argumentos e dedução sem formato fácil)*
 
-### 🔁 Bloco 3 — Revisões Programadas (`14/12` + `15/12`)
-- [ ] **`14/12` • `R1 (+7d)` — `LP-05` (`10q` inéditas • 100% Gramática):** **[[Dia-25-14.12-Rev-R1-LP05|🔁 Caderno R1 — LP-05: Pronomes e Colocação Pronominal (10q inéditas)]]** *(foco nos erros do Dia 18: concordância de tratamento, `o/a` × `lhe`, relativo `cujo`, proibição de ênclise no futuro/particípio e fatores atrativos)*
-- [ ] **`15/12` • `R2 (+15d)` — `ES-01` (`10q` inéditas `A–E`):** **[[Dia-25-14.12-Rev-R2-ES01|🔁 Caderno R2 — ES-01: Conceitos e Engenharia de Requisitos (10q inéditas)]]** *(tarefas de ER, prototipação/observação in loco/etnografia, `INVEST`, critérios de aceitação e `RF × RNF`)*
-- [ ] **`15/12` • `R2 (+15d)` — `LP-03` (`10q` inéditas • 100% Gramática):** **[[Dia-25-14.12-Rev-R2-LP03|🔁 Caderno R2 — LP-03: Classes de Palavras (10q inéditas)]]** *(foco nos erros da R1: inversão Subst.+Adj., plural em `-ão`, substantivação, adjetivos, advérbios e numerais)*
+### ⭐ Bloco 3 — Meta Extra (Revisões Atrasadas de PT-BR → Domingo `20/12` + `L8112-01` para depois)
+> *Se sobrar tempo hoje, adiante os itens abaixo; caso contrário, as revisões de PT-BR ficam oficialmente programadas para **Domingo (`20/12`)** e a `8.112` fica para depois.*
 
-### ⭐ Bloco 4 — Meta Extra (Reforço Prioritário de Legislação — Lei nº 8.112/1990)
-- [ ] **Releitura Dirigida:** Reler o resumo **[[L8112-01-Regime-Juridico-Unico|🚀 L8112-01 — Lei nº 8.112/1990 (RJU)]]** *(foco em prazos, provimento/vacância, diárias/ajuda de custo, estágio probatório, deveres/penalidades e PAD sumário × ordinário)*
-- [ ] **Reforço `L8112-01` (`10q` inéditas — ⚠️ SEM CONSULTA!):** **[[Dia-25-14.12-Reforco-L8112|🔴 Caderno Extra — Lei nº 8.112/1990 (10q sem consulta)]]** *(validar retenção real em memória seca — nota seca atual: `56,0%` 🔴)*
+- [ ] **Atrasada PT-BR (`R1 +7d` → Dom `20/12`) — `LP-05` (`10q` inéditas • 100% Gramática):** **[[Dia-25-14.12-Rev-R1-LP05|🔁 Caderno R1 — LP-05: Pronomes e Colocação Pronominal (10q inéditas)]]** *(concordância de tratamento, `o/a` × `lhe`, relativo `cujo`, ênclise proibida no futuro/particípio e fatores atrativos)*
+- [ ] **Atrasada PT-BR (`R2 +15d` → Dom `20/12`) — `LP-03` (`10q` inéditas • 100% Gramática):** **[[Dia-25-14.12-Rev-R2-LP03|🔁 Caderno R2 — LP-03: Classes de Palavras (10q inéditas)]]** *(inversão Subst.+Adj., plural em `-ão`, substantivação, adjetivos, advérbios e numerais)*
+- [ ] **Para depois — `L8112-01` (Releitura + `10q` SEM consulta):** Reler **[[L8112-01-Regime-Juridico-Unico|🚀 L8112-01 — Lei nº 8.112/1990 (RJU)]]** + resolver **[[Dia-25-14.12-Reforco-L8112|🔴 Caderno Extra — Lei nº 8.112/1990 (10q sem consulta)]]** *(nota seca atual: `56,0%` 🔴)*
 
 ### ✅ Fechamento
-- [ ] Enviar no fim do dia os gabaritos marcados e o tempo líquido para fechamento do Dia 25 (e registrar o que foi adiantado do Dia 26)
+- [ ] Enviar no fim do dia os gabaritos marcados de hoje (`LP-09`, `RLM-04 R2`, `RLM-05 R1` — e, se ainda não corrigidos, os de ontem `RLM-09`, `ES-02`, `ES-01 R2`) + tempo líquido para fechamento do Dia 27
 
 ---
 

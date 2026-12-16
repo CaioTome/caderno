@@ -219,7 +219,7 @@ Como os PDFs do curso trazem baterias divididas entre **CEBRASPE**, **FGV** e **
 ##### Dia 27 — 16/12/2026 (Quarta-feira) • *[Acumulado: 27/53 aulas]*
 - [ ] **🔥 TIER S (Cadeia Gramatical 6/9 — após 04 e 08!)** | **📘 Básica — Língua Portuguesa**: [📄 Aula 09 — Período composto por coordenação e subordinação. (154 págs)](Mat%C3%A9rias/L%C3%ADngua%20Portuguesa%20para%20UFMS/9%20Per%C3%ADodo%20composto%20por%20coordena%C3%A7%C3%A3o%20e%20subordina%C3%A7%C3%A3o..pdf)
   - 💡 **Modo `🎯 Estudo Reverso + Questões`:** Agora com Conjunções (`04`), Pronomes (`05`) e Sintaxe (`08`) frescos! Classificação de orações coordenadas e subordinadas (substantivas, adjetivas restritivas vs explicativas e adverbiais).
-  - [ ] **Checklist da Aula:** [📂 Pasta de Apoio (0 PDFs / 33 vídeos)](Mat%C3%A9rias/L%C3%ADngua%20Portuguesa%20para%20UFMS/Per%C3%ADodo%20composto%20por%20coordena%C3%A7%C3%A3o%20e%20subordina%C3%A7%C3%A3o.)
+  - [ ] **Checklist da Aula:** [🚀 Resumo de Ramp-Up (Dia 27 Real)](../resumos/lingua-portuguesa/LP-09-Periodo-Composto.md) • [📂 Pasta de Apoio (0 PDFs / 33 vídeos)](Mat%C3%A9rias/L%C3%ADngua%20Portuguesa%20para%20UFMS/Per%C3%ADodo%20composto%20por%20coordena%C3%A7%C3%A3o%20e%20subordina%C3%A7%C3%A3o.)
 
 ##### Dia 28 — 17/12/2026 (Quinta-feira) • *[Acumulado: 28/53 aulas]*
 - [ ] **⚡ TIER A (Alta Incidência — após 09)** | **📐 Básica — Raciocínio Lógico**: [📄 Aula 08 — Teoria dos Conjuntos (122 págs)](Mat%C3%A9rias/Racioc%C3%ADnio%20L%C3%B3gico%20para%20UFMS/8%20Teoria%20dos%20Conjuntos.pdf)
