@@ -1,6 +1,6 @@
 # 📊 Painel Consolidado de Questões & Desempenho — Concurso UFMS (FAPEC)
 
-> **Última atualização:** `07/12/2026` • **Fonte:** varredura automática dos resumos em `resumos/` e do [CRONOGRAMA_ESTUDOS.md](CRONOGRAMA_ESTUDOS.md).
+> **Última atualização:** `16/12/2026` • **Fonte:** varredura automática dos resumos em `resumos/` e do [CRONOGRAMA_ESTUDOS.md](CRONOGRAMA_ESTUDOS.md).
 > *(Nota: amostras pequenas como 5–6 questões servem como termômetro inicial; o ideal é acumular 25–40 questões por tópico.)*
 
 ---
@@ -21,12 +21,14 @@
 | **Classes de Palavras (`LP-03`)** *(3 sessões)* | Língua Portuguesa | `16` | `20` | **80,0%** | [📄 Abrir](../resumos/lingua-portuguesa/LP-03-Classes-de-Palavras.md) |
 | **Conjunção e Preposição (`LP-04`)** *(2 sessões)* | Língua Portuguesa | `10` | `15` | **66,7%** | [📄 Abrir](../resumos/lingua-portuguesa/LP-04-Conjuncao-e-Preposicao.md) |
 | **Lei nº 8.112/1990 (Regime Jurídico Único — RJU)** *(3 sessões)* | Legislação | `14` | `25` | **56,0%** | [📄 Abrir](../resumos/legislacao/L8112-01-Regime-Juridico-Unico.md) |
-| **Conceitos e Engenharia de Requisitos (`ES-01`)** *(2 sessões)* | Eng. de Software | `17` | `20` | **85,0%** | [📄 Abrir](../resumos/engenharia-software/ES-01-Conceitos-e-Requisitos.md) |
+| **Conceitos e Engenharia de Requisitos (`ES-01`)** *(3 sessões)* | Eng. de Software | `27` | `30` | **90,0%** | [📄 Abrir](../resumos/engenharia-software/ES-01-Conceitos-e-Requisitos.md) |
 | **Lei nº 9.784/1999 (Processo Administrativo)** *(1 sessão — c/ resumo aberto)* | Legislação | `8` | `10` | **80,0%** | [📄 Abrir](../resumos/legislacao/L9784-02-Processo-Administrativo.md) |
 | **Língua Inglesa — Noções Iniciais (`ING-01`)** | Língua Inglesa | `10` | `10` | **100,0%** | [📄 Abrir](../resumos/lingua-inglesa/ING-01-Nocoes-Iniciais.md) |
 | **Metodologia Scrum (`ES-07`)** | Eng. de Software | `8` | `10` | **80,0%** | [📄 Abrir](../resumos/engenharia-software/ES-07-Metodologia-Scrum.md) |
 | **Pronomes e Colocação Pronominal (`LP-05`)** | Língua Portuguesa | `7` | `10` | **70,0%** | [📄 Abrir](../resumos/lingua-portuguesa/LP-05-Pronomes-e-Colocacao-Pronominal.md) |
-| **TOTAL (com placar registrado)** | **17 blocos/conteúdos** | **`256`** | **`323`** | **79,3%** | — |
+| **Conjuntos Numéricos (`RLM-09`)** | Raciocínio Lógico | `10` | `10` | **100,0%** | [📄 Abrir](../resumos/raciocinio-logico/RLM-09-Conjuntos-Numericos.md) |
+| **Qualidade de Software (`ES-02`)** | Eng. de Software | `10` | `10` | **100,0%** | [📄 Abrir](../resumos/engenharia-software/ES-02-Qualidade-de-Software.md) |
+| **TOTAL (com placar registrado)** | **19 blocos/conteúdos** | **`286`** | **`353`** | **81,0%** | — |
 
 ---
 
@@ -79,3 +81,6 @@
 | `12/12` | **Revisão `R2`: Lei 8.112/1990 (COM consulta)** | `10/10` *(100,0%)* | ⚠️ **Feita com o resumo aberto — não reflete memória real.** Refazer sem consulta. |
 | `13/12` | **Revisão `R2`: Coesão e Coerência (`LP-15`)** | `10/10 (100,0%)` | 🟢 Gabarito. |
 | `12/12` | **Revisão `R1`: Inglês (`ING-01`)** | `10/10` *(100,0%)* | 🟢 Gabarito. |
+| `14–15/12` | **Conjuntos Numéricos (`RLM-09`)** | `10/10` *(100,0%)* | 🟢 Gabarito na estreia! Base matemática fechada para `RLM-08` (Teoria dos Conjuntos). |
+| `14–15/12` | **Qualidade de Software (`ES-02` — adiantada de `15/12`)** | `10/10` *(100,0%)* | 🟢 Gabarito na estreia! `SQA × SQC`, `ISO/IEC 9126`, `McCall` e `FURPS` fechados. |
+| `14–15/12` | **Revisão `R2 (+15d)`: Conceitos e Requisitos (`ES-01`)** | `10/10` *(100,0%)* | 🟢 Gabarito (`27/30` = `90,0%` geral)! Corrigiu `INVEST`, observação *in loco*, critérios de aceitação e `RF × RNF`. |

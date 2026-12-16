@@ -73,8 +73,8 @@
 | **`11/12`** | **Sex** | **`LP-04` (`R1 +7d` — 10q, [caderno pronto](../questoes/revisoes/Dia-22-11.12-Rev-R1-LP04.md))** • **`L9784-02` (`R1 +7d` — ⚠️ sem consulta!, [caderno pronto](../questoes/revisoes/Dia-22-11.12-Rev-R1-L9784.md))** • **`ES-07` Scrum (`R1 +7d` — 10q, [caderno pronto](../questoes/revisoes/Dia-22-11.12-Rev-R1-ES07.md))** | **Adiantada (de `12/12`):** `LP-08` Sintaxe da Oração *(material pronto!)* |
 | **`12/12`** | **Sáb** | 🔴 **`L8112-01` (`R2 +14d` — 10q, [caderno pronto](../questoes/revisoes/Dia-23-12.12-Rev-R2-L8112.md))** • **`ING-01` (`R1 +7d` — 10q, [caderno pronto](../questoes/revisoes/Dia-23-12.12-Rev-R1-ING01.md))** | `ES-05` TDD *(material pronto!)* • *`LP-08` já adiantada p/ `11/12`* |
 | **`13/12`** | **Dom** | ✅ **`LP-15` Coesão e Coerência (`R2 +14d`: `10/10`)** • *Saldo de erros da Semana 4 absorvido nas próximas `R1`/`R2`* | *Revisão Espaçada #4 concluída* |
-| **`14/12`** | **Seg** | *`LP-05` (`R1 +7d`) → transferida p/ Domingo `20/12` (também listada como Meta Extra)* • *`L8112-01` (releitura + 10q sem consulta) → deixada p/ depois (Meta Extra)* | **`RLM-09` Conjuntos Numéricos** *(estudada; aguardando correção)* + **Adiantamento (`15/12`):** `ES-02` Qualidade de Software *(estudada; aguardando correção)* |
-| **`15/12`** | **Ter** | **`ES-01` Requisitos (`R2 +15d` — feita; aguardando correção)** • *`LP-03` (`R2 +15d`) → transferida p/ Domingo `20/12` (também listada como Meta Extra)* | **`ES-02` Qualidade de Software** *(já adiantada!)* |
+| **`14/12`** | **Seg** | *`LP-05` (`R1 +7d`) → transferida p/ Domingo `20/12` (Meta Extra)* • *`L8112-01` (releitura + 10q sem consulta) → deixada p/ depois (Meta Extra)* | ✅ **`RLM-09` Conjuntos Numéricos (`10/10`)** + **Adiantamento (`15/12`):** ✅ **`ES-02` Qualidade de Software (`10/10`)** |
+| **`15/12`** | **Ter** | ✅ **`ES-01` Requisitos (`R2 +15d`: `10/10`, acum. `90,0%`)** • *`LP-03` (`R2 +15d`) → transferida p/ Domingo `20/12` (Meta Extra)* | **`ES-02` Qualidade de Software** *(já concluída: `10/10`!)* |
 | **`16/12`** | **Qua** | **`RLM-04` Diagramas Lógicos (`R2 +15d` — 10q, [caderno pronto](../questoes/revisoes/Dia-27-16.12-Rev-R2-RLM04.md))** • **`RLM-05` Lógica de Argumentação (`R1 +7d` — 10q, [caderno pronto](../questoes/revisoes/Dia-27-16.12-Rev-R1-RLM05.md))** | **`LP-09` Período Composto** *(material pronto!)* |
 | **`20/12`** | **Dom** | **Saldo PT-BR (`14–15/12`):** **`LP-05` Pronomes (`R1 +7d` — 10q, [caderno pronto](../questoes/revisoes/Dia-25-14.12-Rev-R1-LP05.md))** • **`LP-03` Classes de Palavras (`R2 +15d` — 10q, [caderno pronto](../questoes/revisoes/Dia-25-14.12-Rev-R2-LP03.md))** • **`LTI-01` (`R3 +30d`)** • *(`L8112-01` mantida como Meta Extra p/ depois)* | *Revisão Espaçada #5 (somente revisões)* |
 
@@ -85,7 +85,7 @@
 ### 🟢 Bloco A — Ciclo Completo `7 / 15 / 30` Antes da Sprint 4 (`12` aulas: `30/11` a `11/12`)
 | Aula | Conteúdo | Dia 0 | `R1 (+7d)` | `R2 (+15d)` | `R3 (+30d)` |
 | :--- | :--- | :---: | :---: | :---: | :---: |
-| **ES-01** | Eng. Software — Conceitos e Requisitos | `30/11` | `07/12` ✅ *(7/10)* | `15/12` | `30/12` |
+| **ES-01** | Eng. Software — Conceitos e Requisitos | `30/11` | `07/12` ✅ *(7/10)* | `15/12` ✅ *(10/10)* | `30/12` |
 | **LP-03** | LP — Classes de Palavras *(adiantada!)* | `30/11` | `07/12` ✅ *(7/10)* | `15/12` | `30/12` |
 | **RLM-04** | RLM — Diagramas Lógicos *(adiantada!)* | `01/12` | `08/12` | `16/12` | `31/12` |
 | **GTI-02** | GTI — Análise/Gestão de Processos (BPM) *(adiantada!)* | `02/12` | `09/12` | `17/12` | `01/01` |

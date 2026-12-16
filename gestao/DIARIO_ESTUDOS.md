@@ -164,3 +164,10 @@
 - **Problemas:** `RLM-05`: só `Q01–Q05` feitas (`5/5`), pois o caderno foi longo e cansativo; `L8112 R2` `10/10` **feito com consulta ao resumo** (não vale como memória); `LP-06` com `Q04` em branco e `Q07` com marcação inválida; `L9784 R1` `8/10`.
 - **Pendências:** Caderno de Erros #4; refazer `L8112` sem consulta.
 - **Autodiagnóstico do candidato:** conteúdos de **TI são fáceis** (≈`100%`); **dificuldade real em Legislação e Português (PT-BR)** → priorizar tempo e revisões nessas áreas, reduzir TI a manutenção leve.
+
+### `Dias 25–26 — 14/12 e 15/12/2026` *(fechamento registrado em `16/12`)*
+- **Feito (`30/30` = `100,0%` 🟢):**
+  - **Raciocínio Lógico (`RLM-09` — Conjuntos Numéricos):** [RLM-09-Conjuntos-Numericos.md](../resumos/raciocinio-logico/RLM-09-Conjuntos-Numericos.md) + [Dia-25-14.12-Conjuntos-Numericos.md](../questoes/raciocinio-logico/Dia-25-14.12-Conjuntos-Numericos.md) com **`10/10` (`100,0%`)**. Aula 09 marcada `[x]` no cronograma (`25/53`).
+  - **Engenharia de Software (`ES-02` — Qualidade de Software, adiantada de `15/12`):** [ES-02-Qualidade-de-Software.md](../resumos/engenharia-software/ES-02-Qualidade-de-Software.md) + [Dia-25-14.12-Qualidade-de-Software.md](../questoes/engenharia-software/Dia-25-14.12-Qualidade-de-Software.md) com **`10/10` (`100,0%`)**. Aula 02 marcada `[x]` no cronograma (`26/53`).
+  - **Revisão `R2 (+15d)` — `ES-01` (Conceitos e Requisitos):** [Dia-25-14.12-Rev-R2-ES01.md](../questoes/revisoes/Dia-25-14.12-Rev-R2-ES01.md) com **`10/10` (`100,0%`)** — consolidado subiu para **`27/30` (`90,0%`)**. `R2` marcada `[x]` em `PLANO_REVISAO.md`.
+- **Pendências / Reprogramação:** Revisões de PT-BR (`LP-05 R1` e `LP-03 R2`) não feitas e transferidas para **Domingo (`20/12`)** (também disponíveis como Meta Extra no `site/index.md`); releitura + lista sem consulta de **`L8112-01`** deixadas para depois (Meta Extra).

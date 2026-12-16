@@ -165,3 +165,11 @@
   1. Ler este Ramp-Up + fixar os mnemônicos **`FCU-EMP`**, **`RTO` (`CC-EIU` / `MFT` / `PRI`)** e **`SQA × SQC`** (`10–15 min`).
   2. Resolver o caderno [[Dia-25-14.12-Qualidade-de-Software|📝 Caderno ES-02 — Qualidade de Software (10q A–E)]].
   3. Se quiser bateria extra no PDF: `2.8 VUNESP` (`págs. 94–98`) e `2.4 CEBRASPE` (`págs. 52–62`, modo *Flashcard de Velocidade*).
+
+---
+
+## 📊 Resultado da Prática de Questões (`14–15/12/2026`)
+
+- **Estreia (`14–15/12` — Dia 25, adiantada de `15/12`):** **`10/10` (`100,0%`)** no caderno [[Dia-25-14.12-Qualidade-de-Software|📝 Dia-25-14.12-Qualidade-de-Software]] *(corrigido em `16/12/2026`)*.
+- **Cobertura consolidada:** `SQA × SQC`, `ISO/IEC 9126-1` (características, subcaracterísticas como acurácia/maturidade/manutenibilidade e Qualidade em Uso), Fatores de `McCall` (`RTO`) e `FURPS`.
+- **Status:** Base fechada com `100%`! Próxima revisão: **`R1 (+7d)` em `22/12/2026`**.

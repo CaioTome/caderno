@@ -207,11 +207,12 @@ Concepção ──► Levantamento ──► Elaboração ──► Negociação
 
 ---
 
-## 📊 Resultado da Prática de Questões (`30/11/2026` e `07/12/2026`)
+## 📊 Resultado da Prática de Questões (`30/11`, `07/12` e `15/12/2026`)
 
 - **Estreia (`30/11` — Dia 11):** **`10/10` (`100,0%`)** no caderno [[Dia-11-30.11-Eng-Software-Requisitos|📝 Dia-11-30.11-Eng-Software-Requisitos]].
 - **Revisão `R1 (+7d)` (`07/12` — Dia 18):** **`7/10` (`70,0%`)** no caderno [[Dia-18-07.12-Rev-R1-ES01|🔁 Dia-18-07.12-Rev-R1-ES01]] *(acertos: Q01, Q03, Q04, Q07–Q10; erros: **Q02**, **Q05** [contestada], **Q06**)*.
-- **Consolidado `ES-01`:** **`17/20` (`85,0%`)** 🟢.
+- **Revisão `R2 (+15d)` (`15/12` — Dia 25/26):** **`10/10` (`100,0%`)** no caderno [[Dia-25-14.12-Rev-R2-ES01|🔁 Dia-25-14.12-Rev-R2-ES01]] *(corrigido em `16/12/2026`)*.
+- **Consolidado `ES-01`:** **`27/30` (`90,0%`)** 🟢.
 - **Cobertura consolidada:** RF × RNF, Origem dos RNF (Produto/Organizacionais/Externos), Métricas de Confiabilidade, Estudo de Viabilidade, Tarefas da Eng. de Requisitos, Entrevistas, Etnografia, Prototipação, Verificação de Completeza, Critérios de Aceitação, *Walkthrough*/Inspeção, Gerenciamento de Requisitos, MVP, *Brainstorm*, Negociação/*Trade-offs* e Dificuldades na Elicitação.
 
 ### 📌 Pontos para Próximas Revisões (`R2 +15d` em `15/12`)

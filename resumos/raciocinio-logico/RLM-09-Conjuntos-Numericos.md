@@ -167,3 +167,11 @@
   1. Ler este Ramp-Up + passar o olho no Mapa Mental (`10 min`).
   2. Resolver o caderno **[[Dia-25-14.12-Conjuntos-Numericos|📝 Caderno RLM-09 — Conjuntos Numéricos (10q A–E)]]** (`15–20 min`).
   3. Se errar algum ponto de paridade ou fechamento, consultar apenas as `págs. 28–36` do PDF.
+
+---
+
+## 📊 Resultado da Prática de Questões (`14–15/12/2026`)
+
+- **Estreia (`14–15/12` — Dia 25):** **`10/10` (`100,0%`)** no caderno [[Dia-25-14.12-Conjuntos-Numericos|📝 Dia-25-14.12-Conjuntos-Numericos]] *(corrigido em `16/12/2026`)*.
+- **Cobertura consolidada:** Relações de inclusão ($\mathbb{N} \subset \mathbb{Z} \subset \mathbb{Q} \subset \mathbb{R}$), sucessor/antecessor em $\mathbb{N}$, operações entre conjuntos, irracionais, fechamento em $\mathbb{R}$, dízimas periódicas, paridade e produto máximo.
+- **Status:** Base fechada sem erros! Próxima revisão: **`R1 (+7d)` em `21/12/2026`**.

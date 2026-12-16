@@ -28,7 +28,7 @@ title: 📚 Caderno de Estudos — UFMS (Analista de TI)
 - [ ] **Para depois — `L8112-01` (Releitura + `10q` SEM consulta):** Reler **[[L8112-01-Regime-Juridico-Unico|🚀 L8112-01 — Lei nº 8.112/1990 (RJU)]]** + resolver **[[Dia-25-14.12-Reforco-L8112|🔴 Caderno Extra — Lei nº 8.112/1990 (10q sem consulta)]]** *(nota seca atual: `56,0%` 🔴)*
 
 ### ✅ Fechamento
-- [ ] Enviar no fim do dia os gabaritos marcados de hoje (`LP-09`, `RLM-04 R2`, `RLM-05 R1` — e, se ainda não corrigidos, os de ontem `RLM-09`, `ES-02`, `ES-01 R2`) + tempo líquido para fechamento do Dia 27
+- [ ] Enviar no fim do dia os gabaritos marcados de hoje (`LP-09`, `RLM-04 R2`, `RLM-05 R1`) + tempo líquido para fechamento do Dia 27
 
 ---
 
