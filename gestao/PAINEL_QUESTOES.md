@@ -15,20 +15,22 @@
 | **Gestão de Processos / BPM (`GTI-02`)** | Governança de TI | `9` | `10` | **90,0%** | [📄 Abrir](../resumos/governanca-ti/GTI-02-Gestao-de-Processos-BPM.md) |
 | **Lógica Proposicional (`RLM-01/02/03` unificada)** *(I: `7/11` `63,6%` \| II: `14/17` `82,4%` \| III: `15/18` `83,3%`)* | Raciocínio Lógico | `36` | `46` | **78,3%** | [RLM-01](../resumos/raciocinio-logico/RLM-01-Estruturas-Logicas-I.md) • [02](../resumos/raciocinio-logico/RLM-02-Estruturas-Logicas-II.md) • [03](../resumos/raciocinio-logico/RLM-03-Equivalencias-Logicas.md) |
 | **Adm. Pública (Art. 37 a 41 CF/88)** *(3 sessões)* | Direito Const. | `23` | `30` | **76,7%** | [📄 Abrir](../resumos/legislacao/DC-01-Adm-Publica.md) |
-| **Diagramas Lógicos (`RLM-04`)** | Raciocínio Lógico | `10` | `10` | **100,0%** | [📄 Abrir](../resumos/raciocinio-logico/RLM-04-Diagramas-Logicos.md) |
+| **Diagramas Lógicos (`RLM-04`)** *(Dia 0 + R2 16/12; R1 10/10 no histórico)* | Raciocínio Lógico | `20` | `20` | **100,0%** | [📄 Abrir](../resumos/raciocinio-logico/RLM-04-Diagramas-Logicos.md) |
 | **Compreensão e Interpretação de Textos** *(4 sessões)* | Língua Portuguesa | `19` | `20` | **95,0%** | [📄 Abrir](../resumos/lingua-portuguesa/LP-17-Interpretacao-Textos.md) |
 | **Coesão e Coerência Textual** *(2 sessões)* | Língua Portuguesa | `9` | `10` | **90,0%** | [📄 Abrir](../resumos/lingua-portuguesa/LP-15-Coesao-e-Coerencia.md) |
-| **Classes de Palavras (`LP-03`)** *(3 sessões)* | Língua Portuguesa | `16` | `20` | **80,0%** | [📄 Abrir](../resumos/lingua-portuguesa/LP-03-Classes-de-Palavras.md) |
+| **Classes de Palavras (`LP-03`)** *(4 sessões)* | Língua Portuguesa | `24` | `30` | **80,0%** | [📄 Abrir](../resumos/lingua-portuguesa/LP-03-Classes-de-Palavras.md) |
 | **Conjunção e Preposição (`LP-04`)** *(2 sessões)* | Língua Portuguesa | `10` | `15` | **66,7%** | [📄 Abrir](../resumos/lingua-portuguesa/LP-04-Conjuncao-e-Preposicao.md) |
 | **Lei nº 8.112/1990 (Regime Jurídico Único — RJU)** *(3 sessões)* | Legislação | `14` | `25` | **56,0%** | [📄 Abrir](../resumos/legislacao/L8112-01-Regime-Juridico-Unico.md) |
 | **Conceitos e Engenharia de Requisitos (`ES-01`)** *(3 sessões)* | Eng. de Software | `27` | `30` | **90,0%** | [📄 Abrir](../resumos/engenharia-software/ES-01-Conceitos-e-Requisitos.md) |
 | **Lei nº 9.784/1999 (Processo Administrativo)** *(1 sessão — c/ resumo aberto)* | Legislação | `8` | `10` | **80,0%** | [📄 Abrir](../resumos/legislacao/L9784-02-Processo-Administrativo.md) |
 | **Língua Inglesa — Noções Iniciais (`ING-01`)** | Língua Inglesa | `10` | `10` | **100,0%** | [📄 Abrir](../resumos/lingua-inglesa/ING-01-Nocoes-Iniciais.md) |
 | **Metodologia Scrum (`ES-07`)** | Eng. de Software | `8` | `10` | **80,0%** | [📄 Abrir](../resumos/engenharia-software/ES-07-Metodologia-Scrum.md) |
-| **Pronomes e Colocação Pronominal (`LP-05`)** | Língua Portuguesa | `7` | `10` | **70,0%** | [📄 Abrir](../resumos/lingua-portuguesa/LP-05-Pronomes-e-Colocacao-Pronominal.md) |
+| **Pronomes e Colocação Pronominal (`LP-05`)** *(2 sessões)* | Língua Portuguesa | `14` | `20` | **70,0%** | [📄 Abrir](../resumos/lingua-portuguesa/LP-05-Pronomes-e-Colocacao-Pronominal.md) |
+| **Período Composto (`LP-09`)** | Língua Portuguesa | `7` | `10` | **70,0%** | [📄 Abrir](../resumos/lingua-portuguesa/LP-09-Periodo-Composto.md) |
+| **Lógica de Argumentação (`RLM-05`)** *(R1 16/12; Dia 0 teve 5/5)* | Raciocínio Lógico | `10` | `10` | **100,0%** | [📄 Abrir](../resumos/raciocinio-logico/RLM-05-Logica-de-Argumentacao.md) |
 | **Conjuntos Numéricos (`RLM-09`)** | Raciocínio Lógico | `10` | `10` | **100,0%** | [📄 Abrir](../resumos/raciocinio-logico/RLM-09-Conjuntos-Numericos.md) |
 | **Qualidade de Software (`ES-02`)** | Eng. de Software | `10` | `10` | **100,0%** | [📄 Abrir](../resumos/engenharia-software/ES-02-Qualidade-de-Software.md) |
-| **TOTAL (com placar registrado)** | **19 blocos/conteúdos** | **`286`** | **`353`** | **81,0%** | — |
+| **TOTAL (com placar registrado)** | **21 blocos/conteúdos** | **`328`** | **`403`** | **81,4%** | — |
 
 ---
 
@@ -84,3 +86,8 @@
 | `14–15/12` | **Conjuntos Numéricos (`RLM-09`)** | `10/10` *(100,0%)* | 🟢 Gabarito na estreia! Base matemática fechada para `RLM-08` (Teoria dos Conjuntos). |
 | `14–15/12` | **Qualidade de Software (`ES-02` — adiantada de `15/12`)** | `10/10` *(100,0%)* | 🟢 Gabarito na estreia! `SQA × SQC`, `ISO/IEC 9126`, `McCall` e `FURPS` fechados. |
 | `14–15/12` | **Revisão `R2 (+15d)`: Conceitos e Requisitos (`ES-01`)** | `10/10` *(100,0%)* | 🟢 Gabarito (`27/30` = `90,0%` geral)! Corrigiu `INVEST`, observação *in loco*, critérios de aceitação e `RF × RNF`. |
+| `16/12` | **Período Composto (`LP-09`)** | `7/10` *(70,0%)* | 🟡 **Base no limite (`70,0%`):** acertou coordenação, substantiva, adjetiva, concessiva, gerúndio e `SE`/`COMO`; revisar reduzida causal `por` × temporal `ao` (`Q05 E`), paralelismo infinitivo/desenvolvida (`Q07` dúvida) e `QUE` relativo = OD (`Q08 D`). |
+| `16/12` | **Revisão `R1 (+7d)`: Pronomes (`LP-05`)** | `7/10` *(70,0%)* | 🟡 **Estável (`14/20` = `70,0%`):** corrigiu tratamento (`Q01`), `eu×mim` (`Q02`), `cujo` (`Q04–Q05`) e futuro/particípio (`Q08–Q10`), mas errou ênclise `-lo`/`-no` (`Q03 C`, `Q06 B`, `Q07 B`). |
+| `16/12` | **Revisão `R2 (+15d)`: Classes de Palavras (`LP-03`)** | `8/10` *(80,0%)* | 🟢 **Consolidada em `80,0%` (`24/30`):** gabaritou `Q01` e `Q04–Q10`; revisar inversão sem mudança (`observação famosa`, `Q02 D`) e triplo plural em `-ão` (`Q03`). |
+| `16/12` | **Revisão `R2 (+15d)`: Diagramas Lógicos (`RLM-04`)** | `10/10` *(100,0%)* | 🟢 **Gabarito (`10/10`):** sentenças abertas/fechadas, quantificadores, negações e continência dominados. |
+| `16/12` | **Revisão `R1 (+7d)`: Lógica de Argumentação (`RLM-05`)** | `10/10` *(100,0%)* | 🟢 **Gabarito (`10/10`):** cadeias condicionais, *Modus Tollens/Ponens*, validade `I/II/III` e dedução de falsidade dominados. |

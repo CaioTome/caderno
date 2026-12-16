@@ -199,7 +199,13 @@ Estuda a posição dos pronomes oblíquos átonos (`me, te, se, o, a, lhe, nos, 
 
 ## 📊 Resultado da Prática de Questões (`07/12/2026` — Dia 18 Real)
 
-- **Pontuação:** **`7/10` (`70,0%`)** no caderno [[Dia-16-05.12-Pronomes-e-Colocacao-Pronominal|📝 Dia-16-05.12-Pronomes-e-Colocacao-Pronominal]] *(acertos: Q01, Q04–Q09; erros: **Q02 A**, **Q03 E**, **Q10 B**)*.
+- **Pontuação (`Dia 0` — `07/12`):** **`7/10` (`70,0%`)** no caderno [[Dia-16-05.12-Pronomes-e-Colocacao-Pronominal|📝 Dia-16-05.12-Pronomes-e-Colocacao-Pronominal]] *(acertos: Q01, Q04–Q09; erros: **Q02 A**, **Q03 E**, **Q10 B**)*.
+- **Revisão `R1 (+7d)` (`16/12` — Dia 27 Real):** **`7/10` (`70,0%`)** no caderno [[Dia-25-14.12-Rev-R1-LP05|🔁 Dia-25-14.12-Rev-R1-LP05]] *(acertos: Q01, Q02, Q04, Q05, Q08–Q10; erros: **Q03 C**, **Q06 B**, **Q07 B**)*. **Consolidado `LP-05`:** **`14/20` (`70,0%`)** 🟡.
+  - *Evolução positiva:* corrigiu **Pronomes de Tratamento (`Q01`)**, **`eu × mim` (`Q02`)**, **`cujo` + regência (`Q04–Q05`)** e **Colocação Pronominal no futuro/particípio/locução (`Q08–Q10`)**.
+  - *Novos focos de atenção:* **regência/ênclise com `-r/-s/-z` vs. terminação nasal (`Q03, Q06, Q07`)**:
+    1. **`Q03` (marcou `C`, gab. `B`):** Verbo terminado em `-r` + `o/a` **corta o `-r`** e vira **`-lo/-la`** (*abraçá-lo*, *julgá-lo*, nunca *"abraçar-lo"*); VTI (`pertencer`, `obedecer`, `contar algo a alguém`) exige **`lhe/lhes`**.
+    2. **`Q06` (marcou `B`, gab. `D`):** Em verbos com **ditongo nasal** (`supõe`, `põe`, `têm`), a ênclise pede **`-no/-na`** (`supõe-no` ✅, `supõe-lo` ❌); em infinitivo terminado em `-r` (*entender*), corta-se o `-r` (`entendê-los` ✅).
+    3. **`Q07` (marcou `B`, gab. `D`):** Verbo terminado em **`-m`** (`recebem`, `distribuem`) **exige `-no/-na/-nos/-nas`** (`recebem-nas`, `distribuem-na` ✅; `recebem-as` ❌).
 - **Diagnóstico por bloco:** Excelente desempenho em **Colocação Pronominal avançada** (`Q06–Q09`: `4/4` incluindo atração remota, particípio e `o × lhe`) e **Referenciação/Relativos** (`Q04–Q05`: `2/2`). Os 3 erros concentraram-se em regras literais de emprego/proibição:
   1. **Concordância de Pronome de Tratamento (`Q02`):** Gênero concorda com o **sexo do interlocutor**, nunca com o substantivo da locução (*Excelência/Senhoria*); possessivos e verbos ficam sempre na **3ª pessoa** (`seu`, nunca `vosso`).
   2. **Uniformidade de Tratamento (`Q03`):** `você` é pronome de tratamento (exige **3ª pessoa**: `o/a/lhe/seu`), proibido misturar com `te/ti/tu` (*"Quero você..., eu **o** admiro"*). Após preposição essencial (`entre`), usa-se **`entre mim e ti`**.

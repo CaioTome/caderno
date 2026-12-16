@@ -196,3 +196,16 @@
   2. Se quiser reforçar visualmente no PDF, vá direto ao **Resumo de Sintaxe (págs. 142–153)** e pule a leitura linear das 95 páginas de teoria extensa.
   3. Resolver o **[[Dia-27-16.12-Periodo-Composto|📝 Caderno de Questões LP-09 (10q A–E)]]** (100% gramática — `LP-17` pausada até a Sprint 4).
 - **Meta de Questões:** `10q` no caderno de hoje (+ `10q` na `R1` em `23/12` e `10q` na `R2` em `31/12`). Anotar todo erro de `QUE`/`SE` ou classificação de oração no **Caderno de Erros**.
+
+---
+
+## 📊 Resultado da Prática de Questões (`16/12/2026` — Dia 27 Real)
+
+- **Pontuação:** **`7/10` (`70,0%`)** no caderno [[Dia-27-16.12-Periodo-Composto|📝 Dia-27-16.12-Periodo-Composto]] *(acertos: Q01–Q04, Q06, Q09, Q10; erros: **Q05 E**, **Q08 D**; dúvida: **Q07**)*.
+- **Diagnóstico por bloco:** Bom domínio na classificação de **orações coordenadas (`Q01`), substantiva subjetiva (`Q02`), adjetiva explicativa (`Q03`), adverbial concessiva (`Q04`), gerúndio (`Q06`) e valores de `SE`/`COMO` (`Q09–Q10`)**. Os 3 pontos de perda concentraram-se em:
+  1. **Reduzida de Infinitivo (`Q05` — marcou `E`, gab. `D`):** `por` + infinitivo expressa **causa** (*"por ser..."* = *"porque é..."*), enquanto `ao` + infinitivo expressa **tempo** (*"quando é..."*).
+  2. **Paralelismo Sintático (`Q07` — dúvida, gab. `D`):** Não se coordena infinitivo com oração desenvolvida introduzida por `que` (*"economizar energia **e que preparassem** planos"* ❌ → *"economizar energia e preparar planos"* ✅).
+  3. **Função Sintática do `QUE` Relativo (`Q08` — marcou `D`, gab. `B`):** Técnica da substituição pelo antecedente dentro da oração adjetiva: *"nós geramos **o lixo**"* (`gerar` é VTD → `que` = **Objeto Direto**, nunca Complemento Nominal).
+
+### 📌 Pontos para Próxima Revisão (`R1 +7d` em `23/12`)
+- Treinar **função sintática do `QUE` relativo** (substituir pelo antecedente e perguntar ao verbo: sujeito × OD × OI × CN), **paralelismo entre infinitivo e desenvolvida** e **valores preposicionais em reduzidas (`por` = causa × `ao` = tempo × `para` = finalidade)**.

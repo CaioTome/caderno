@@ -136,5 +136,8 @@
 ## 📊 Resultado da Prática de Questões (`01/12/2026` — Dia 12 Real)
 
 - **Caderno:** [[Dia-12-01.12-Diagramas-Logicos|📝 Dia-12-01.12-Diagramas-Logicos]]
-- **Placar:** **`10/10` (`100,0%`)** — gabarito completo na estreia (`Q01–Q10` certas).
+- **Placar (`Dia 0` — `01/12`):** **`10/10` (`100,0%`)** — gabarito completo na estreia (`Q01–Q10` certas).
+- **Revisão `R1 (+7d)` (`08/12`):** **`10/10` (`100,0%`)** no caderno [[Dia-19-08.12-Rev-R1-RLM04|🔁 Dia-19-08.12-Rev-R1-RLM04]].
+- **Revisão `R2 (+15d)` (`16/12` — Dia 27 Real):** **`10/10` (`100,0%`)** no caderno [[Dia-27-16.12-Rev-R2-RLM04|🔁 Dia-27-16.12-Rev-R2-RLM04]] *(gabarito completo em sentenças abertas × fechadas, quantificadores `∀`/`∃`, negação de universais e continência/inclusão)*.
+- **Consolidado `RLM-04`:** **`30/30` (`100,0%`)** 🟢 — disciplina fechada com excelência até a `R3`.
 - **Próximo passo (`R1 +7d — 08/12`):** manter atenção em contrapositivas com quantificadores (`Q06`) e silogismos com *"nem todo"* (`Q09`) em baterias inéditas.

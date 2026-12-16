@@ -2,33 +2,32 @@
 title: 📚 Caderno de Estudos — UFMS (Analista de TI)
 ---
 
-# 🎯 Estudo de Hoje — Dia 27 (`16/12/2026` • Quarta-feira)
+# 🎯 Estudo de Hoje — Dia 28 (`17/12/2026` • Quinta-feira)
 
 > *Painel diário de organização (reescrito a cada sessão; os resumos e cadernos de questões ficam salvos permanentemente em `resumos/` e `questoes/`). **Sprint 2 — Semana 5!***
 
 ### ⏱️ Registro Rápido do Dia
 - **Hora Início:** `—` | **Pausa Almoço:** `—` | **Retorno Tarde:** `—` | **Fim:** `—` | **Líquido:** `—`
-- **Conteúdo Novo (`10q`):** `LP-09` — Período Composto por Coordenação e Subordinação (`10q` • 100% Gramática)
-- **Revisões de Hoje (`20q`):** `RLM-04 R2` (`10q`) + `RLM-05 R1` (`10q`)
-- **Meta Extra (`30q` — opcional):** Revisões atrasadas de PT-BR (`LP-05 R1` + `LP-03 R2`, reprogramadas p/ **Domingo `20/12`**) + `L8112-01` (releitura + `10q` sem consulta — para depois)
+- **Conteúdo Novo (`10q`):** `RLM-08` — Teoria dos Conjuntos (`10q` • conteúdo mais leve)
+- **Revisões de Hoje (`20q`):** `GTI-02 R2` (`10q`) + `ES-03 R1` (`10q`)
+- **Reforço Prioritário (`10q`):** `L8112-01` — Leitura do Ramp-Up + `10q` **SEM consulta** *(aproveitando o dia mais leve; nota seca atual: `56,0%` 🔴)*
 
-### 📚 Bloco 1 — Conteúdo de Hoje (`16/12` • `LP-09` • `🔥 TIER S` • Cadeia Gramatical 6/9)
-- [ ] **Língua Portuguesa (`LP-09`):** Ler o Ramp-Up **[[LP-09-Periodo-Composto|🚀 LP-09 — Período Composto por Coordenação e Subordinação (`QUE`, `SE`, `COMO`, Paralelismo e Reduzidas)]]** (`154 págs` • *Modo Estudo Reverso: focar no Ramp-Up + Resumo de Sintaxe nas págs. 142–153 do PDF*)
-- [ ] **Prática `LP-09` (`10q` A–E • 100% Gramática):** **[[Dia-27-16.12-Periodo-Composto|📝 Caderno LP-09 — Período Composto (10q A–E)]]** *(Coordenação × Subordinação, Substantivas, Adjetivas + vírgula, Adverbiais, Reduzidas de Infinitivo/Gerúndio, Paralelismo, `QUE`, `SE` e `COMO`)*
+### 📚 Bloco 1 — Conteúdo de Hoje (`17/12` • `RLM-08` • `⚡ TIER A`)
+- [ ] **Raciocínio Lógico (`RLM-08`):** Ler o Ramp-Up **[[RLM-08-Teoria-dos-Conjuntos|🚀 RLM-08 — Teoria dos Conjuntos]]** (`122 págs` • *Modo Estudo Reverso: ~10 min no Ramp-Up e direto para as questões*)
+- [ ] **Prática `RLM-08` (`10q` A–E):** **[[Dia-28-17.12-Teoria-dos-Conjuntos|📝 Caderno RLM-08 — Teoria dos Conjuntos (10q A–E)]]** *(Conjunto vazio, subconjuntos `2^n`, operações `∪/∩/-` e Inclusão-Exclusão)*
 
-### 🔁 Bloco 2 — Revisões de Hoje (`16/12`)
-- [ ] **`16/12` • `R2 (+15d)` — `RLM-04` (`10q` inéditas):** **[[Dia-27-16.12-Rev-R2-RLM04|🔁 Caderno R2 — RLM-04: Diagramas Lógicos (10q inéditas)]]** *(Sentenças abertas × fechadas, quantificadores `∀`/`∃`, negação de universais, inclusão e continência)*
-- [ ] **`16/12` • `R1 (+7d)` — `RLM-05` (`10q` inéditas `A–E`):** **[[Dia-27-16.12-Rev-R1-RLM05|🔁 Caderno R1 — RLM-05: Lógica de Argumentação (10q inéditas)]]** *(Bateria enxuta: cadeias de condicionais, Modus Tollens/Ponens, disjunções, validade de argumentos e dedução sem formato fácil)*
+### 🔁 Bloco 2 — Revisões de Hoje (`17/12`)
+- [ ] **`17/12` • `R2 (+15d)` — `GTI-02` (`10q` inéditas `A–E`):** **[[Dia-28-17.12-Rev-R2-GTI02|🔁 Caderno R2 — GTI-02: Gestão de Processos / BPM (10q inéditas)]]** *(Papel do analista, fluxo BPMN, `AS-IS`, reengenharia, gateways e ferramentas BPM)*
+- [ ] **`17/12` • `R1 (+7d)` — `ES-03` (`10q` inéditas `A–E`):** **[[Dia-28-17.12-Rev-R1-ES03|🔁 Caderno R1 — ES-03: Testes de Software (10q inéditas FCC)]]** *(Performance, CI/CD, regressão, JUnit/Mockito, beta, Bottom-Up, Big Bang e GUI)*
 
-### ⭐ Bloco 3 — Meta Extra (Revisões Atrasadas de PT-BR → Domingo `20/12` + `L8112-01` para depois)
-> *Se sobrar tempo hoje, adiante os itens abaixo; caso contrário, as revisões de PT-BR ficam oficialmente programadas para **Domingo (`20/12`)** e a `8.112` fica para depois.*
+### 🔴 Bloco 3 — Reforço Prioritário (`L8112-01`: Leitura + Questões Sem Consulta)
+> *Dia mais leve ideal para atacar a maior pendência do painel (`56,0%` 🔴): leia o resumo com calma e resolva as `10q` de memória seca.*
 
-- [ ] **Atrasada PT-BR (`R1 +7d` → Dom `20/12`) — `LP-05` (`10q` inéditas • 100% Gramática):** **[[Dia-25-14.12-Rev-R1-LP05|🔁 Caderno R1 — LP-05: Pronomes e Colocação Pronominal (10q inéditas)]]** *(concordância de tratamento, `o/a` × `lhe`, relativo `cujo`, ênclise proibida no futuro/particípio e fatores atrativos)*
-- [ ] **Atrasada PT-BR (`R2 +15d` → Dom `20/12`) — `LP-03` (`10q` inéditas • 100% Gramática):** **[[Dia-25-14.12-Rev-R2-LP03|🔁 Caderno R2 — LP-03: Classes de Palavras (10q inéditas)]]** *(inversão Subst.+Adj., plural em `-ão`, substantivação, adjetivos, advérbios e numerais)*
-- [ ] **Para depois — `L8112-01` (Releitura + `10q` SEM consulta):** Reler **[[L8112-01-Regime-Juridico-Unico|🚀 L8112-01 — Lei nº 8.112/1990 (RJU)]]** + resolver **[[Dia-25-14.12-Reforco-L8112|🔴 Caderno Extra — Lei nº 8.112/1990 (10q sem consulta)]]** *(nota seca atual: `56,0%` 🔴)*
+- [ ] **Leitura `L8112-01`:** Ler **[[L8112-01-Regime-Juridico-Unico|🚀 L8112-01 — Lei nº 8.112/1990 (RJU)]]** *(foco em prazos, licenças `Arts. 84/86/91`, Prefeito `Art. 94`, `Art. 96-A` e PAD `Arts. 143/147`)*
+- [ ] **Prática `L8112-01` (`10q` SEM consulta):** **[[Dia-25-14.12-Reforco-L8112|🔴 Caderno Extra — Lei nº 8.112/1990 (10q sem consulta)]]**
 
 ### ✅ Fechamento
-- [ ] Enviar no fim do dia os gabaritos marcados de hoje (`LP-09`, `RLM-04 R2`, `RLM-05 R1`) + tempo líquido para fechamento do Dia 27
+- [ ] Enviar no fim do dia os gabaritos marcados de hoje (`RLM-08`, `GTI-02 R2`, `ES-03 R1` e `L8112-01`) + tempo líquido para fechamento do Dia 28
 
 ---
 

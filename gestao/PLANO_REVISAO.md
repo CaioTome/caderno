@@ -75,8 +75,9 @@
 | **`13/12`** | **Dom** | ✅ **`LP-15` Coesão e Coerência (`R2 +14d`: `10/10`)** • *Saldo de erros da Semana 4 absorvido nas próximas `R1`/`R2`* | *Revisão Espaçada #4 concluída* |
 | **`14/12`** | **Seg** | *`LP-05` (`R1 +7d`) → transferida p/ Domingo `20/12` (Meta Extra)* • *`L8112-01` (releitura + 10q sem consulta) → deixada p/ depois (Meta Extra)* | ✅ **`RLM-09` Conjuntos Numéricos (`10/10`)** + **Adiantamento (`15/12`):** ✅ **`ES-02` Qualidade de Software (`10/10`)** |
 | **`15/12`** | **Ter** | ✅ **`ES-01` Requisitos (`R2 +15d`: `10/10`, acum. `90,0%`)** • *`LP-03` (`R2 +15d`) → transferida p/ Domingo `20/12` (Meta Extra)* | **`ES-02` Qualidade de Software** *(já concluída: `10/10`!)* |
-| **`16/12`** | **Qua** | **`RLM-04` Diagramas Lógicos (`R2 +15d` — 10q, [caderno pronto](../questoes/revisoes/Dia-27-16.12-Rev-R2-RLM04.md))** • **`RLM-05` Lógica de Argumentação (`R1 +7d` — 10q, [caderno pronto](../questoes/revisoes/Dia-27-16.12-Rev-R1-RLM05.md))** | **`LP-09` Período Composto** *(material pronto!)* |
-| **`20/12`** | **Dom** | **Saldo PT-BR (`14–15/12`):** **`LP-05` Pronomes (`R1 +7d` — 10q, [caderno pronto](../questoes/revisoes/Dia-25-14.12-Rev-R1-LP05.md))** • **`LP-03` Classes de Palavras (`R2 +15d` — 10q, [caderno pronto](../questoes/revisoes/Dia-25-14.12-Rev-R2-LP03.md))** • **`LTI-01` (`R3 +30d`)** • *(`L8112-01` mantida como Meta Extra p/ depois)* | *Revisão Espaçada #5 (somente revisões)* |
+| **`16/12`** | **Qua** | ✅ **`RLM-04` (`R2`: `10/10`)** • ✅ **`RLM-05` (`R1`: `10/10`)** • ✅ **Meta Extra PT-BR adiantada:** **`LP-05` (`R1`: `7/10`)** + **`LP-03` (`R2`: `8/10`)** | ✅ **`LP-09` Período Composto (`7/10`)** • *Releitura resumos PT-BR* |
+| **`17/12`** | **Qui** | **`GTI-02` BPM (`R2 +15d` — 10q, [caderno pronto](../questoes/revisoes/Dia-28-17.12-Rev-R2-GTI02.md))** • **`ES-03` Testes (`R1 +7d` — 10q, [caderno pronto](../questoes/revisoes/Dia-28-17.12-Rev-R1-ES03.md))** • 🔴 **`L8112-01` (Releitura + 10q sem consulta, [caderno pronto](../questoes/revisoes/Dia-25-14.12-Reforco-L8112.md))** | **`RLM-08` Teoria dos Conjuntos** *(material pronto!)* |
+| **`20/12`** | **Dom** | **`LTI-01` (`R3 +30d`)** | *Revisão Espaçada #5 (somente revisões)* |
 
 ---
 
@@ -86,15 +87,15 @@
 | Aula | Conteúdo | Dia 0 | `R1 (+7d)` | `R2 (+15d)` | `R3 (+30d)` |
 | :--- | :--- | :---: | :---: | :---: | :---: |
 | **ES-01** | Eng. Software — Conceitos e Requisitos | `30/11` | `07/12` ✅ *(7/10)* | `15/12` ✅ *(10/10)* | `30/12` |
-| **LP-03** | LP — Classes de Palavras *(adiantada!)* | `30/11` | `07/12` ✅ *(7/10)* | `15/12` | `30/12` |
-| **RLM-04** | RLM — Diagramas Lógicos *(adiantada!)* | `01/12` | `08/12` | `16/12` | `31/12` |
+| **LP-03** | LP — Classes de Palavras *(adiantada!)* | `30/11` | `07/12` ✅ *(7/10)* | `16/12` ✅ *(8/10)* | `30/12` |
+| **RLM-04** | RLM — Diagramas Lógicos *(adiantada!)* | `01/12` | `08/12` ✅ *(10/10)* | `16/12` ✅ *(10/10)* | `31/12` |
 | **GTI-02** | GTI — Análise/Gestão de Processos (BPM) *(adiantada!)* | `02/12` | `09/12` | `17/12` | `01/01` |
 | **LP-04** | LP — Conjunção e Preposição *(TIER S — `10/15` = `66,7%`)* | `03/12` | `10/12` *(reforço `8/10` em `03/12`)* | `18/12` | `02/01` |
 | **L9784-02** | Lei nº 9.784/1999 *(TIER S — `8/10` c/ resumo aberto)* | `04/12` | `11/12` *(⚠️ sem consulta!)* | `19/12` | `03/01` |
 | **ING-01** | Inglês — Noções Iniciais *(`10/10`)* | `04/12` | `11/12` | `19/12` | `03/01` |
 | **ES-07** | Eng. Software — Scrum *(TIER S — `8/10`)* | `04/12` | `11/12` | `19/12` | `03/01` |
-| **LP-05** | LP — Pronomes e Colocação Pronominal *(adiantada!)* | `07/12` | `14/12` | `22/12` | `06/01` |
-| **RLM-05** | RLM — Lógica de Argumentação *(TIER S)* | `09/12` | `16/12` | `24/12` | `08/01` |
+| **LP-05** | LP — Pronomes e Colocação Pronominal *(adiantada!)* | `07/12` | `16/12` ✅ *(7/10)* | `22/12` | `06/01` |
+| **RLM-05** | RLM — Lógica de Argumentação *(TIER S)* | `09/12` | `16/12` ✅ *(10/10)* | `24/12` | `08/01` |
 | **ES-03** | Eng. Software — Testes de Software *(TIER S)* | `10/12` | `17/12` | `25/12` | `09/01` |
 | **LP-06** | LP — Tempos e Modos Verbais | `11/12` | `18/12` | `26/12` | `10/01` |
 

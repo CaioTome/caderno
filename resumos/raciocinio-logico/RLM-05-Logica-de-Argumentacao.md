@@ -184,3 +184,11 @@ São questões que entregam um **conjunto de afirmações** com seus respectivos
    - **Pule** a leitura linear das `págs. 5–25` e `70–131` (o Ramp-Up + Mapa Mental condensam 100% da teoria; passe os olhos apenas nos **Resumos** das `págs. 3–4` e `64–69` se quiser revisar algo).
    - **Ataque direto (Bloco 2):** resolva as **10 questões inéditas `A–E`** em [[Dia-19-08.12-Logica-de-Argumentacao|📝 Caderno de Questões RLM-05 (Dia 19)]] **e** as **2 revisões programadas de hoje**: [[Dia-19-08.12-Rev-R2-GTI04|🔁 R2 MPS.BR (`GTI-04`)]] + [[Dia-19-08.12-Rev-R1-RLM04|🔁 R1 Diagramas Lógicos (`RLM-04`)]].
    - **Reforço no PDF (se necessário):** baterias `5.2` (`págs. 26–62`), `5.4` (`págs. 132–169`) e `5.5` (`págs. 170–226`).
+
+---
+
+## 📊 Resultado da Prática de Questões (`08/12` a `16/12/2026`)
+
+- **Dia 0 (`08/12`):** **`5/5` (`100,0%`)** (`Q01–Q05` do caderno inicial; bateria longa pausada).
+- **Revisão `R1 (+7d)` (`16/12` — Dia 27 Real):** **`10/10` (`100,0%`)** no caderno [[Dia-27-16.12-Rev-R1-RLM05|🔁 Dia-27-16.12-Rev-R1-RLM05]] *(gabarito completo em cadeias de condicionais, Modus Tollens/Ponens, disjunções, validade de argumentos `I/II/III` e dedução de falsidade)*.
+- **Consolidado `RLM-05`:** **`15/15` (`100,0%`)** 🟢.

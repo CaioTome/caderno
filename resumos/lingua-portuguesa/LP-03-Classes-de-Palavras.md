@@ -111,7 +111,9 @@
 - **Caderno 1 (`30/11`):** [[Dia-11-30.11-Classes-Palavras-Interpretacao|📝 Dia-11-30.11-Classes-Palavras-Interpretacao]] — **`9/10` (`90,0%`)** (`LP-03`: `4/5` = `80,0%` *(erro em **Q03**)* | `LP-17`: `5/5` = `100,0%`).
 - **Caderno 2 (`03/12` — Reforço `5q`):** [[Dia-14-03.12-Reforco-LP04-e-LP03|📝 Dia-14-03.12-Reforco-LP04-e-LP03]] — **`5/5` (`100,0%` 🟢)** (`Q11–Q15` gabaritadas).
 - **Revisão `R1 (+7d)` (`07/12` — Dia 18):** [[Dia-18-07.12-Rev-R1-LP03|🔁 Dia-18-07.12-Rev-R1-LP03]] — **`7/10` (`70,0%`)** *(acertos: Q04–Q10 gabaritando Advérbios, `bastante`, `"até"` e Adjetivo modal; erros: **Q01**, **Q02**, **Q03 D**)*.
-- **Consolidado `LP-03`:** **`16/20` (`80,0%`)** 🟢.
+- **Revisão `R2 (+15d)` (`16/12` — Dia 27 Real):** [[Dia-25-14.12-Rev-R2-LP03|🔁 Dia-25-14.12-Rev-R2-LP03]] — **`8/10` (`80,0%` 🟢)** *(acertos: Q01, Q04–Q10; erros: **Q02 D**, **Q03**)*.
+- **Consolidado `LP-03`:** **`24/30` (`80,0%`)** 🟢.
+  - *Nota `R2`:* Acertou `grande mudança × mudança grande` (`Q01`), substantivação (`Q04`), adjetivo subjetivo (`Q05`), locução adjetiva (`Q06`), grau (`Q07`), advérbios (`Q08`) e numerais (`Q09–Q10`). Revisar na `R3`: **inversão sem mudança de sentido** (`observação famosa` × `famosa observação` em `Q02`, vs. `simples mal-entendido` = mero × `mal-entendido simples` = fácil/básico) e **plurais em `-ão`** com tripla forma (`Q03`: *aldeãos/aldeões/aldeães* e *refrãos/refrões/refrães* têm as 3 formas; *vulcões/vulcãos* sem *vulcães*, *charlatães/charlatões* sem *charlatãos*).
 
 ### 📌 Pontos de Revisão Sugeridos (`R2 +15d` em `15/12`)
 1. **Plural de Substantivos Compostos (`Q01`):** `"Quem varia, varia; quem não varia, não varia"`. Em **`grão-senhor`** (`grão` apocopado invariável + `senhor`) e **`caça-talento`** (verbo + subst.), **só o 2º varia** (`grão-senhores`, `caça-talentos`). Cuidado com **`guarda-civil`** (`guarda` = agente/subst. + adj. → `guardas-civis`).
