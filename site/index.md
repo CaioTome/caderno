@@ -31,6 +31,21 @@ title: 📚 Caderno de Estudos — UFMS (Analista de TI)
 
 ---
 
+# 🎯 Estudo de Hoje — Dia 29 (`18/12/2026` • Sexta-feira)
+
+### 📚 Bloco 1 — Conteúdo de Hoje (`18/12` • `GTI-03` • `🔥 TIER S`)
+- [ ] **Governança de TI (`GTI-03`):** Ler o Ramp-Up **[[GTI-03-Notacao-BPMN|🚀 GTI-03 — Notação BPMN: Conceitos e Modelagem de Processos]]** (`180 págs` • *Modo Estudo Reverso: ~10 min no Ramp-Up + Mapa Mental pág. 66*)
+- [ ] **Prática `GTI-03` (`10q` A–E):** **[[Dia-29-18.12-Notacao-BPMN|📝 Caderno GTI-03 — Notação BPMN (10q A–E)]]** *(Gateways `XOR/OR/AND`, Eventos Timer/Mensagem/Boundary, Raias/Lanes e Boas Práticas)*
+
+### 🔁 Bloco 2 — Revisões de Hoje (`18/12`)
+- [ ] **`18/12` • `R2 (+15d)` — `LP-04` (`10q` inéditas `A–E` • 100% Gramática):** **[[Dia-29-18.12-Rev-R2-LP04|🔁 Caderno R2 — LP-04: Conjunção e Preposição (10q inéditas)]]** *(`🔥 TIER S`: conectivos polissêmicos, locuções prepositivas, `para`/`a despeito de`/`com`)*
+- [ ] **`18/12` • `R1 (+7d)` — `LP-06` (`10q` inéditas `A–E` • 100% Gramática):** **[[Dia-29-18.12-Rev-R1-LP06|🔁 Caderno R1 — LP-06: Tempos e Modos Verbais (10q inéditas)]]** *(modalizadores, voz passiva, verbos irregulares/defectivos `reaver/transpor/rever`, mais-que-perfeito)*
+
+### ✅ Fechamento Conjunto (Dias 28 + 29)
+- [ ] Enviar no fim do dia todos os gabaritos marcados (`Dia 28` + `Dia 29`) + tempo líquido para atualização completa
+
+---
+
 # 🗂️ Navegação Geral — UFMS (Analista de TI / Gestão de Projetos)
 
 Bem-vindo ao seu caderno de estudos no formato **Quartz (Obsidian)**. Use a barra lateral (**Explorer**) para navegar pelas pastas ou acesse os atalhos principais abaixo:

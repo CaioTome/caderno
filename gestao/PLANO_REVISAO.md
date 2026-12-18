@@ -77,6 +77,7 @@
 | **`15/12`** | **Ter** | ✅ **`ES-01` Requisitos (`R2 +15d`: `10/10`, acum. `90,0%`)** • *`LP-03` (`R2 +15d`) → transferida p/ Domingo `20/12` (Meta Extra)* | **`ES-02` Qualidade de Software** *(já concluída: `10/10`!)* |
 | **`16/12`** | **Qua** | ✅ **`RLM-04` (`R2`: `10/10`)** • ✅ **`RLM-05` (`R1`: `10/10`)** • ✅ **Meta Extra PT-BR adiantada:** **`LP-05` (`R1`: `7/10`)** + **`LP-03` (`R2`: `8/10`)** | ✅ **`LP-09` Período Composto (`7/10`)** • *Releitura resumos PT-BR* |
 | **`17/12`** | **Qui** | **`GTI-02` BPM (`R2 +15d` — 10q, [caderno pronto](../questoes/revisoes/Dia-28-17.12-Rev-R2-GTI02.md))** • **`ES-03` Testes (`R1 +7d` — 10q, [caderno pronto](../questoes/revisoes/Dia-28-17.12-Rev-R1-ES03.md))** • 🔴 **`L8112-01` (Releitura + 10q sem consulta, [caderno pronto](../questoes/revisoes/Dia-25-14.12-Reforco-L8112.md))** | **`RLM-08` Teoria dos Conjuntos** *(material pronto!)* |
+| **`18/12`** | **Sex** | **`LP-04` Conjunção e Preposição (`R2 +15d` — 10q, [caderno pronto](../questoes/revisoes/Dia-29-18.12-Rev-R2-LP04.md))** • **`LP-06` Tempos e Modos Verbais (`R1 +7d` — 10q, [caderno pronto](../questoes/revisoes/Dia-29-18.12-Rev-R1-LP06.md))** | **`GTI-03` Notação BPMN** *(material pronto!)* |
 | **`20/12`** | **Dom** | **`LTI-01` (`R3 +30d`)** | *Revisão Espaçada #5 (somente revisões)* |
 
 ---

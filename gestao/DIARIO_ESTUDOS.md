@@ -180,5 +180,8 @@
   - **Meta Extra adiantada — `LP-05` (`R1 +7d`) & `LP-03` (`R2 +15d`):** [Dia-25-14.12-Rev-R1-LP05.md](../questoes/revisoes/Dia-25-14.12-Rev-R1-LP05.md) com **`7/10` (`70,0%` 🟡)** *(erros em `Q03 C`, `Q06 B`, `Q07 B` — ênclise `-lo`/`-no`)* e [Dia-25-14.12-Rev-R2-LP03.md](../questoes/revisoes/Dia-25-14.12-Rev-R2-LP03.md) com **`8/10` (`80,0%` 🟢)** *(consolidado `24/30 = 80,0%`; erros em `Q02 D` e `Q03`)*.
 - **Em andamento / Reprogramação:** Releitura dos **resumos de PT-BR** prevista para hoje; por cansaço no fim do dia, a leitura + `10q` sem consulta da **Lei nº 8.112/1990 (`L8112-01`)** foram transferidas integralmente para **amanhã (`17/12` — Dia 28)**, aproveitando que o conteúdo novo (`RLM-08`) é mais leve.
 
-### `Dia 28 — 17/12/2026 (Quinta-feira)` *(Material Preparado)*
+### `Dia 28 — 17/12/2026 (Quinta-feira)` *(Aguardando gabaritos)*
 - **Preparado:** [RLM-08-Teoria-dos-Conjuntos.md](../resumos/raciocinio-logico/RLM-08-Teoria-dos-Conjuntos.md) + [Dia-28-17.12-Teoria-dos-Conjuntos.md](../questoes/raciocinio-logico/Dia-28-17.12-Teoria-dos-Conjuntos.md) (`10q`), [Dia-28-17.12-Rev-R2-GTI02.md](../questoes/revisoes/Dia-28-17.12-Rev-R2-GTI02.md) (`10q`), [Dia-28-17.12-Rev-R1-ES03.md](../questoes/revisoes/Dia-28-17.12-Rev-R1-ES03.md) (`10q`) e reforço `L8112-01` ([Dia-25-14.12-Reforco-L8112.md](../questoes/revisoes/Dia-25-14.12-Reforco-L8112.md)) no `site/index.md`.
+
+### `Dia 29 — 18/12/2026 (Sexta-feira)` *(Material Preparado)*
+- **Preparado:** [GTI-03-Notacao-BPMN.md](../resumos/governanca-ti/GTI-03-Notacao-BPMN.md) + [Dia-29-18.12-Notacao-BPMN.md](../questoes/governanca-ti/Dia-29-18.12-Notacao-BPMN.md) (`10q`), [Dia-29-18.12-Rev-R2-LP04.md](../questoes/revisoes/Dia-29-18.12-Rev-R2-LP04.md) (`10q`) e [Dia-29-18.12-Rev-R1-LP06.md](../questoes/revisoes/Dia-29-18.12-Rev-R1-LP06.md) (`10q`), anexados ao `site/index.md` para fechamento conjunto no fim do dia.
