@@ -152,3 +152,11 @@
 1. **PDF Principal (`431 págs`):** [3 Teste de software.pdf](file:///home/caio/Documentos/github/00.caderno/materias/Engenharia%20de%20Software%20para%20UFMS%20%28Analista%20de%20Tecnologia%20da%20Informa%C3%A7%C3%A3o_Gest%C3%A3o%20de%20Projetos%20de%20Software%29/3%20Teste%20de%20software%20%28funcional%20e%20de%20unidade%29_%20estrat%C3%A9gias%20de%20testes_%20ambiente%20de%20testes_%20planejamento%20de%20testes_%20execu%C3%A7%C3%A3o%20de%20testes.pdf)
 2. **Mapa Mental (`8 págs`):** [3.2 Testes de Software — Mapa Mental.pdf](file:///home/caio/Documentos/github/00.caderno/materias/Engenharia%20de%20Software%20para%20UFMS%20%28Analista%20de%20Tecnologia%20da%20Informa%C3%A7%C3%A3o_Gest%C3%A3o%20de%20Projetos%20de%20Software%29/Teste%20de%20software%20%28funcional%20e%20de%20unidade%29_%20estrat%C3%A9gias%20de%20testes_%20ambiente%20de%20testes_%20planejamento%20de%20testes_%20execu%C3%A7%C3%A3o%20de%20testes/3.2%20Testes%20de%20Software%20-%20Mapa%20Mental%20-%20Tecnologia%20da%20Informa%C3%A7%C3%A3o%20-%20Diego%20Carvalho%20-%20Testes%20de%20Software.pdf)
 3. **O que ler / pular:** **Proibido ler as `págs. 4–150` linearmente!** Passe os olhos no Mapa Mental (`5 min`) e ataque direto o [[Dia-20-09.12-Testes-de-Software|📝 Caderno de Questões ES-03 (Dia 20)]]. Use o Resumo (`págs. 151–197`) apenas para consultar pontos específicos de dúvida.
+
+---
+
+## 📊 Resultado da Prática de Questões (`09/12` a `18/12/2026`)
+
+- **Dia 0 (`09/12`):** **`10/10` (`100,0%` 🟢)** no caderno [[Dia-20-09.12-Testes-de-Software|📝 Dia-20-09.12-Testes-de-Software]].
+- **Revisão `R1 (+7d)` (`18/12` — ref. Dia 28):** **`10/10` (`100,0%` 🟢)** no caderno [[Dia-28-17.12-Rev-R1-ES03|🔁 Dia-28-17.12-Rev-R1-ES03]] *(gabarito completo em 10 questões da FCC)*.
+- **Consolidado `ES-03`:** **`20/20` (`100,0%` 🟢)**.

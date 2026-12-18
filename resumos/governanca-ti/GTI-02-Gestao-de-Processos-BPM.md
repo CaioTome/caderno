@@ -209,7 +209,10 @@ Diagrama (baixo detalhe)  <  Mapa (médio detalhe)  <  Modelo (máximo detalhe)
 ## 📊 Resultado da Prática de Questões (`02/12/2026` — Dia 13 Real)
 
 - **Caderno:** [[Dia-13-02.12-Gestao-de-Processos-BPM|📝 Dia-13-02.12-Gestao-de-Processos-BPM]]
-- **Placar:** **`9/10` (`90,0%`)** — acertos: `Q01–Q05`, `Q07–Q10`; erro único: **`Q06`** (`E` × Gabarito `B`).
+- **Placar (`Dia 0` — `02/12`):** **`9/10` (`90,0%`)** — acertos: `Q01–Q05`, `Q07–Q10`; erro único: **`Q06`** (`E` × Gabarito `B`).
+- **Revisão `R1 (+7d)` (`10/12`):** **`9/10` (`90,0%`)** no caderno [[Dia-21-10.12-Rev-R1-GTI02|🔁 Dia-21-10.12-Rev-R1-GTI02]].
+- **Revisão `R2 (+15d)` (`18/12` — ref. Dia 28):** **`10/10` (`100,0%` 🟢)** no caderno [[Dia-28-17.12-Rev-R2-GTI02|🔁 Dia-28-17.12-Rev-R2-GTI02]] *(gabarito completo em papel do analista, BPMN, `AS-IS`, reengenharia, gateways e ferramentas BPM)*.
+- **Consolidado `GTI-02`:** **`28/30` (`93,3%` 🟢)** *(ou `19/20 = 95,0%` no painel)*.
 - **Ponto de Revisão (`Q06` — `V/F` de Indicadores):**
   1. **Eficiência × Eficácia × Efetividade:** *Eficiência* mede **uso de recursos**; *Eficácia* mede **atingimento de objetivos** (independentemente dos recursos); *Efetividade* mede o **impacto real**.
   2. **Construção de indicadores:** Todo `KPI` eficaz precisa de fórmula bem definida, relevância e **metas claras** (sem meta não há parâmetro de desempenho!).

@@ -105,3 +105,10 @@ $$n(A \cup B \cup C) = n(A) + n(B) + n(C) - n(A \cap B) - n(A \cap C) - n(B \cap
   1. Leia este **Ramp-Up** (~10 min) e pule a leitura linear das `págs. 3–15`, `31–56` e `84–94`.
   2. Ataque direto o **[[Dia-28-17.12-Teoria-dos-Conjuntos|📝 Caderno de Questões RLM-08 (10q A–E)]]**!
   3. Se errar algum subtópico, vá direto às baterias comentadas correspondentes no PDF (`8.2` págs. 16–30, `8.4` págs. 57–83 ou `8.6` págs. 95–122).
+
+---
+
+## 📊 Resultado da Prática de Questões (`18/12/2026` — Dia 28 Real)
+
+- **Pontuação:** **`10/10` (`100,0%` 🟢)** no caderno [[Dia-28-17.12-Teoria-dos-Conjuntos|📝 Dia-28-17.12-Teoria-dos-Conjuntos]] *(gabarito completo: Q01–Q10)*.
+- **Diagnóstico:** Domínio total de conjunto vazio, subconjuntos próprios não vazios ($2^n - 2$), operações (`∩`, `∪`), inclusão e Princípio da Inclusão-Exclusão para 2 conjuntos. Na `R1 (+7d)`, incluir 1–2 questões de **3 conjuntos** para manter a precisão.

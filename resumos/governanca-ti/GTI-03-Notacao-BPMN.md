@@ -99,3 +99,10 @@
 - **O que ler / pular:**
   1. Leia este **Ramp-Up** (~10 min) e confira o Mapa Mental (`pág. 66`) para fixar os ícones visuais. Pule a leitura linear das `págs. 3–58`.
   2. Resolva o **[[Dia-29-18.12-Notacao-BPMN|📝 Caderno de Questões GTI-03 (10q A–E)]]**!
+
+---
+
+## 📊 Resultado da Prática de Questões (`18/12/2026` — Dia 29 Real)
+
+- **Pontuação:** **`10/10` (`100,0%` 🟢)** no caderno [[Dia-29-18.12-Notacao-BPMN|📝 Dia-29-18.12-Notacao-BPMN]] *(gabarito completo: Q01–Q10)*.
+- **Diagnóstico:** Domínio sólido de *Gateways* (`XOR`, `AND`), eventos (*Timer*, Mensagem, *Boundary* não-interruptivo), *Lanes* e boas práticas BPMN 2.0. Manter revisão espaçada leve na `R1` (`25/12`).

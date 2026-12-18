@@ -2,47 +2,27 @@
 title: 📚 Caderno de Estudos — UFMS (Analista de TI)
 ---
 
-# 🎯 Estudo de Hoje — Dia 28 (`17/12/2026` • Quinta-feira)
+# 🎯 Estudo de Hoje — Dia 30 (`19/12/2026` • Sábado)
 
-> *Painel diário de organização (reescrito a cada sessão; os resumos e cadernos de questões ficam salvos permanentemente em `resumos/` e `questoes/`). **Sprint 2 — Semana 5!***
+> *Painel diário de organização (reescrito a cada sessão; os resumos e cadernos de questões ficam salvos permanentemente em `resumos/` e `questoes/`). **Sprint 2 — Semana 5 • Pausa de PT-BR & Legislação ativa até `27/12` (100% TI, RLM & Inglês)!***
 
 ### ⏱️ Registro Rápido do Dia
 - **Hora Início:** `—` | **Pausa Almoço:** `—` | **Retorno Tarde:** `—` | **Fim:** `—` | **Líquido:** `—`
-- **Conteúdo Novo (`10q`):** `RLM-08` — Teoria dos Conjuntos (`10q` • conteúdo mais leve)
-- **Revisões de Hoje (`20q`):** `GTI-02 R2` (`10q`) + `ES-03 R1` (`10q`)
-- **Reforço Prioritário (`10q`):** `L8112-01` — Leitura do Ramp-Up + `10q` **SEM consulta** *(aproveitando o dia mais leve; nota seca atual: `56,0%` 🔴)*
+- **Conteúdo Novo (`14q`):** `ING-02` (`10q`) + `ES-04` Integração Contínua (`4q` Fast-Track)
+- **Revisões de Hoje (`20q`):** `ING-01 R2` (`10q`) + `ES-07 R2` Scrum (`10q`)
 
-### 📚 Bloco 1 — Conteúdo de Hoje (`17/12` • `RLM-08` • `⚡ TIER A`)
-- [ ] **Raciocínio Lógico (`RLM-08`):** Ler o Ramp-Up **[[RLM-08-Teoria-dos-Conjuntos|🚀 RLM-08 — Teoria dos Conjuntos]]** (`122 págs` • *Modo Estudo Reverso: ~10 min no Ramp-Up e direto para as questões*)
-- [ ] **Prática `RLM-08` (`10q` A–E):** **[[Dia-28-17.12-Teoria-dos-Conjuntos|📝 Caderno RLM-08 — Teoria dos Conjuntos (10q A–E)]]** *(Conjunto vazio, subconjuntos `2^n`, operações `∪/∩/-` e Inclusão-Exclusão)*
+### 📚 Bloco 1 — Conteúdo de Hoje (`19/12` • `ING-02` + `ES-04` • `⚡ TIER A`)
+- [ ] **Língua Inglesa (`ING-02`):** Ler o Ramp-Up **[[ING-02-Formacao-de-Frases-Pronomes-Preposicoes|🚀 ING-02 — Formação de Frases, Pronomes e Preposições]]** (`130 págs` • *Modo Estudo Reverso: ~8 min no Ramp-Up*)
+- [ ] **Prática `ING-02` (`10q` A–E):** **[[Dia-30-19.12-Formacao-de-Frases-Pronomes-Preposicoes|📝 Caderno ING-02 — Pronomes, Preposições e Leitura (10q A–E)]]** *(Referência pronominal, `like`, sinônimos, voz passiva e interpretação)*
+- [ ] **Engenharia de Software (`ES-04`):** Ler o Ramp-Up **[[ES-04-Integracao-Continua|🚀 ES-04 — Integração Contínua (CI/CD)]]** (`12 págs` • *Modo Fast-Track: 5 min no Ramp-Up*)
+- [ ] **Prática `ES-04` (`4q` reais do PDF):** **[[Dia-30-19.12-Integracao-Continua|📝 Caderno ES-04 — Integração Contínua (4q C/E)]]** *(CI × Entrega × Implantação Contínua, Build, XP e Gerência de Configuração)*
 
-### 🔁 Bloco 2 — Revisões de Hoje (`17/12`)
-- [ ] **`17/12` • `R2 (+15d)` — `GTI-02` (`10q` inéditas `A–E`):** **[[Dia-28-17.12-Rev-R2-GTI02|🔁 Caderno R2 — GTI-02: Gestão de Processos / BPM (10q inéditas)]]** *(Papel do analista, fluxo BPMN, `AS-IS`, reengenharia, gateways e ferramentas BPM)*
-- [ ] **`17/12` • `R1 (+7d)` — `ES-03` (`10q` inéditas `A–E`):** **[[Dia-28-17.12-Rev-R1-ES03|🔁 Caderno R1 — ES-03: Testes de Software (10q inéditas FCC)]]** *(Performance, CI/CD, regressão, JUnit/Mockito, beta, Bottom-Up, Big Bang e GUI)*
-
-### 🔴 Bloco 3 — Reforço Prioritário (`L8112-01`: Leitura + Questões Sem Consulta)
-> *Dia mais leve ideal para atacar a maior pendência do painel (`56,0%` 🔴): leia o resumo com calma e resolva as `10q` de memória seca.*
-
-- [ ] **Leitura `L8112-01`:** Ler **[[L8112-01-Regime-Juridico-Unico|🚀 L8112-01 — Lei nº 8.112/1990 (RJU)]]** *(foco em prazos, licenças `Arts. 84/86/91`, Prefeito `Art. 94`, `Art. 96-A` e PAD `Arts. 143/147`)*
-- [ ] **Prática `L8112-01` (`10q` SEM consulta):** **[[Dia-25-14.12-Reforco-L8112|🔴 Caderno Extra — Lei nº 8.112/1990 (10q sem consulta)]]**
+### 🔁 Bloco 2 — Revisões de Hoje (`19/12` • Apenas TI & Inglês)
+- [ ] **`19/12` • `R2 (+15d)` — `ING-01` (`10q` inéditas `A–E`):** **[[Dia-30-19.12-Rev-R2-ING01|🔁 Caderno R2 — ING-01: Noções Iniciais, Leitura e Vocabulário (10q inéditas)]]** *(Plurais irregulares, conectivo `if`, *Skimming/Scanning* e inferência)*
+- [ ] **`19/12` • `R2 (+15d)` — `ES-07` (`10q` inéditas `A–E`):** **[[Dia-30-19.12-Rev-R2-ES07|🔁 Caderno R2 — ES-07: Metodologia Scrum (10q inéditas CEBRASPE)]]** *(Pilares, *Sprint*, *Product Backlog*, *Scrum Master*, *Retrospective* e Meta da *Sprint*)*
 
 ### ✅ Fechamento
-- [ ] Enviar no fim do dia os gabaritos marcados de hoje (`RLM-08`, `GTI-02 R2`, `ES-03 R1` e `L8112-01`) + tempo líquido para fechamento do Dia 28
-
----
-
-# 🎯 Estudo de Hoje — Dia 29 (`18/12/2026` • Sexta-feira)
-
-### 📚 Bloco 1 — Conteúdo de Hoje (`18/12` • `GTI-03` • `🔥 TIER S`)
-- [ ] **Governança de TI (`GTI-03`):** Ler o Ramp-Up **[[GTI-03-Notacao-BPMN|🚀 GTI-03 — Notação BPMN: Conceitos e Modelagem de Processos]]** (`180 págs` • *Modo Estudo Reverso: ~10 min no Ramp-Up + Mapa Mental pág. 66*)
-- [ ] **Prática `GTI-03` (`10q` A–E):** **[[Dia-29-18.12-Notacao-BPMN|📝 Caderno GTI-03 — Notação BPMN (10q A–E)]]** *(Gateways `XOR/OR/AND`, Eventos Timer/Mensagem/Boundary, Raias/Lanes e Boas Práticas)*
-
-### 🔁 Bloco 2 — Revisões de Hoje (`18/12`)
-- [ ] **`18/12` • `R2 (+15d)` — `LP-04` (`10q` inéditas `A–E` • 100% Gramática):** **[[Dia-29-18.12-Rev-R2-LP04|🔁 Caderno R2 — LP-04: Conjunção e Preposição (10q inéditas)]]** *(`🔥 TIER S`: conectivos polissêmicos, locuções prepositivas, `para`/`a despeito de`/`com`)*
-- [ ] **`18/12` • `R1 (+7d)` — `LP-06` (`10q` inéditas `A–E` • 100% Gramática):** **[[Dia-29-18.12-Rev-R1-LP06|🔁 Caderno R1 — LP-06: Tempos e Modos Verbais (10q inéditas)]]** *(modalizadores, voz passiva, verbos irregulares/defectivos `reaver/transpor/rever`, mais-que-perfeito)*
-
-### ✅ Fechamento Conjunto (Dias 28 + 29)
-- [ ] Enviar no fim do dia todos os gabaritos marcados (`Dia 28` + `Dia 29`) + tempo líquido para atualização completa
+- [ ] Enviar no fim do dia os gabaritos marcados de hoje (`ING-02`, `ES-04`, `ING-01 R2`, `ES-07 R2`) + tempo líquido para fechamento do Dia 30
 
 ---
 

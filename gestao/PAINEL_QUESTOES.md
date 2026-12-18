@@ -12,7 +12,7 @@
 | **IN SGD/ME nº 94/2022** *(Dia 01 + R1 28/11 + R2 06/12)* | Legislação de TI | `34` | `42` | **81,0%** | [📄 Abrir](../resumos/legislacao-ti/LTI-01-IN-94-2022.md) |
 | **MPS.BR — MR-MPS-SW (Nível F + E/D/C)** *(3 sessões)* | Governança de TI | `15` | `20` | **75,0%** | [📄 Abrir](../resumos/governanca-ti/GTI-04-MPS-BR.md) |
 | **PMBOK 6ª Edição (Escopo, Cronograma, Riscos, PMO)** *(2 sessões)* | Governança de TI | `11` | `15` | **73,3%** | [📄 Abrir](../resumos/governanca-ti/GTI-01-PMBOK-6.md) |
-| **Gestão de Processos / BPM (`GTI-02`)** | Governança de TI | `9` | `10` | **90,0%** | [📄 Abrir](../resumos/governanca-ti/GTI-02-Gestao-de-Processos-BPM.md) |
+| **Gestão de Processos / BPM (`GTI-02`)** *(Dia 0 + R2 18/12; R1 9/10 no histórico)* | Governança de TI | `19` | `20` | **95,0%** | [📄 Abrir](../resumos/governanca-ti/GTI-02-Gestao-de-Processos-BPM.md) |
 | **Lógica Proposicional (`RLM-01/02/03` unificada)** *(I: `7/11` `63,6%` \| II: `14/17` `82,4%` \| III: `15/18` `83,3%`)* | Raciocínio Lógico | `36` | `46` | **78,3%** | [RLM-01](../resumos/raciocinio-logico/RLM-01-Estruturas-Logicas-I.md) • [02](../resumos/raciocinio-logico/RLM-02-Estruturas-Logicas-II.md) • [03](../resumos/raciocinio-logico/RLM-03-Equivalencias-Logicas.md) |
 | **Adm. Pública (Art. 37 a 41 CF/88)** *(3 sessões)* | Direito Const. | `23` | `30` | **76,7%** | [📄 Abrir](../resumos/legislacao/DC-01-Adm-Publica.md) |
 | **Diagramas Lógicos (`RLM-04`)** *(Dia 0 + R2 16/12; R1 10/10 no histórico)* | Raciocínio Lógico | `20` | `20` | **100,0%** | [📄 Abrir](../resumos/raciocinio-logico/RLM-04-Diagramas-Logicos.md) |
@@ -30,7 +30,10 @@
 | **Lógica de Argumentação (`RLM-05`)** *(R1 16/12; Dia 0 teve 5/5)* | Raciocínio Lógico | `10` | `10` | **100,0%** | [📄 Abrir](../resumos/raciocinio-logico/RLM-05-Logica-de-Argumentacao.md) |
 | **Conjuntos Numéricos (`RLM-09`)** | Raciocínio Lógico | `10` | `10` | **100,0%** | [📄 Abrir](../resumos/raciocinio-logico/RLM-09-Conjuntos-Numericos.md) |
 | **Qualidade de Software (`ES-02`)** | Eng. de Software | `10` | `10` | **100,0%** | [📄 Abrir](../resumos/engenharia-software/ES-02-Qualidade-de-Software.md) |
-| **TOTAL (com placar registrado)** | **21 blocos/conteúdos** | **`328`** | **`403`** | **81,4%** | — |
+| **Testes de Software (`ES-03`)** *(R1 18/12; Dia 0 teve 10/10)* | Eng. de Software | `10` | `10` | **100,0%** | [📄 Abrir](../resumos/engenharia-software/ES-03-Testes-de-Software.md) |
+| **Teoria dos Conjuntos (`RLM-08`)** | Raciocínio Lógico | `10` | `10` | **100,0%** | [📄 Abrir](../resumos/raciocinio-logico/RLM-08-Teoria-dos-Conjuntos.md) |
+| **Notação BPMN (`GTI-03`)** | Governança de TI | `10` | `10` | **100,0%** | [📄 Abrir](../resumos/governanca-ti/GTI-03-Notacao-BPMN.md) |
+| **TOTAL (com placar registrado)** | **24 blocos/conteúdos** | **`368`** | **`443`** | **83,1%** | — |
 
 ---
 
@@ -91,3 +94,7 @@
 | `16/12` | **Revisão `R2 (+15d)`: Classes de Palavras (`LP-03`)** | `8/10` *(80,0%)* | 🟢 **Consolidada em `80,0%` (`24/30`):** gabaritou `Q01` e `Q04–Q10`; revisar inversão sem mudança (`observação famosa`, `Q02 D`) e triplo plural em `-ão` (`Q03`). |
 | `16/12` | **Revisão `R2 (+15d)`: Diagramas Lógicos (`RLM-04`)** | `10/10` *(100,0%)* | 🟢 **Gabarito (`10/10`):** sentenças abertas/fechadas, quantificadores, negações e continência dominados. |
 | `16/12` | **Revisão `R1 (+7d)`: Lógica de Argumentação (`RLM-05`)** | `10/10` *(100,0%)* | 🟢 **Gabarito (`10/10`):** cadeias condicionais, *Modus Tollens/Ponens*, validade `I/II/III` e dedução de falsidade dominados. |
+| `18/12` | **Teoria dos Conjuntos (`RLM-08` — ref. Dia 28)** | `10/10` *(100,0%)* | 🟢 **Gabarito na estreia (`10/10`):** vazio, $2^n - 2$, operações e Inclusão-Exclusão dominados. |
+| `18/12` | **Revisão `R2 (+15d)`: Gestão de Processos / BPM (`GTI-02` — ref. Dia 28)** | `10/10` *(100,0%)* | 🟢 **Gabarito (`10/10`):** consolidada em `95,0%` (`19/20` no painel; `28/30` c/ R1). |
+| `18/12` | **Revisão `R1 (+7d)`: Testes de Software (`ES-03` — ref. Dia 28)** | `10/10` *(100,0%)* | 🟢 **Gabarito (`10/10`):** `100%` nas 10 questões da FCC (Performance, CI/CD, Regressão, JUnit/Mockito, Beta, Bottom-Up, Big Bang, GUI). |
+| `18/12` | **Notação BPMN (`GTI-03` — Dia 29)** | `10/10` *(100,0%)* | 🟢 **Gabarito na estreia (`10/10`):** Gateways `XOR/AND`, *Timer*, *Boundary* não-interruptivo e *Lanes* dominados. |
